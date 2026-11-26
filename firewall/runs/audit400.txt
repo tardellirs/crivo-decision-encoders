@@ -1,0 +1,205 @@
+suite_rows 3 files 796796 leaves 79140 states
+nd_battery 22 files 11162 leaves 4233 states
+ss_dev 17 files 21455 leaves 4308 states
+suite test index: 139569 items, 77764 distinctive states, 125574 long leaves
+suite_rows 3 files 796796 leaves 79140 states
+nd_battery 22 files 11162 leaves 4233 states
+ss_dev 17 files 21455 leaves 4308 states
+strict suite-leaf index: 796796 leaves
+mix400_s1.train.jsonl.gz: 638306 rows
+mix400_s1.dev.jsonl.gz: 4705 rows
+mix400_s2.train.jsonl.gz: 169437 rows
+mix400_s2.dev.jsonl.gz: 1293 rows
+mix400_s3.train.jsonl.gz: 24635 rows
+mix400_s3.dev.jsonl.gz: 1352 rows
+
+== production rule hits (should be 0) ==
+0
+
+== strict suite-leaf hits by src (report only) ==
+36067 rows
+   9898 /   10426  extra/cladder
+      ('mix400_s2.train.jsonl.gz', 'imagine a self contained hypothetical world with only the following conditions and without any unmentioned factors or causal relationships smoking has a direct effect on effort and lactose intolerance')
+      ('mix400_s2.train.jsonl.gz', 'imagine a self contained hypothetical world with only the following conditions and without any unmentioned factors or causal relationships rixq has a direct effect on xevu')
+      ('mix400_s2.train.jsonl.gz', 'will taking the elevator decrease the chance of penguin death')
+   9324 /   10651  extra/bfcl-toolace
+      ('mix400_s2.train.jsonl.gz', 'the location from where to find the nearest gas station e g los angeles berlin sydney')
+      ('mix400_s2.train.jsonl.gz', 'optional cursor for pagination')
+      ('mix400_s2.train.jsonl.gz', 'currency id to convert from')
+   4287 /    6158  pub/when2call
+      ('mix400_s1.train.jsonl.gz', 'the offset for pagination defaults to 0')
+      ('mix400_s1.train.jsonl.gz', 'converts a u s state license plate number to a vehicle identification number vin')
+      ('mix400_s1.train.jsonl.gz', 'piazza santa maria novella')
+   3923 /    5344  extra/bfcl-glaive
+      ('mix400_s2.train.jsonl.gz', 'calculate individual tip amount for a group based on total bill and number of people')
+      ('mix400_s2.train.jsonl.gz', 'the location of the event')
+      ('mix400_s2.train.jsonl.gz', 'the length of the password')
+   2235 /    4983  pub/newyorker
+      ('mix400_s1.train.jsonl.gz', 'https en wikipedia org wiki god')
+      ('mix400_s1.train.jsonl.gz', 'https en wikipedia org wiki dog')
+      ('mix400_s1.train.jsonl.gz', 'https en wikipedia org wiki meeting')
+   1478 /    5428  extra/home-appliance
+      ('mix400_s2.train.jsonl.gz', 'what s the thermostat set to right now')
+      ('mix400_s2.train.jsonl.gz', 'switch off the light in the back room')
+      ('mix400_s2.train.jsonl.gz', 'start the evening group please')
+   1441 /    5635  pub/anli
+      ('mix400_s1.train.jsonl.gz', 'it is a 143 year old business conglomerate and belongs to the legendary braj binani group')
+      ('mix400_s1.train.jsonl.gz', 'ludwin born may 27 1948 is an american television executive and former vice president at nbc television')
+      ('mix400_s1.train.jsonl.gz', 'the dindsenchas also mention a findabair that is the daughter of lugaid laigde')
+    633 /    4652  pub/contractnli
+      ('mix400_s1.train.jsonl.gz', 'non disclosure of confidential information')
+      ('mix400_s1.train.jsonl.gz', 'non disclosure of confidential information')
+      ('mix400_s1.train.jsonl.gz', 'non disclosure of confidential information')
+    568 /    2313  pub/nli4ct
+      ('mix400_s1.train.jsonl.gz', 'see disease characteristics')
+      ('mix400_s1.train.jsonl.gz', 'subjects who were confirmed to have a response after receiving at least two courses of weekly paclitaxel therapy and considered to need to continue the therapy by the investigator subinvestigator amon')
+      ('mix400_s1.train.jsonl.gz', 'see disease characteristics')
+    447 /    5350  pub/ragtruth
+      ('mix400_s1.train.jsonl.gz', 'cnn s jason hanna contributed to this report')
+      ('mix400_s1.train.jsonl.gz', 'crime statistics from the center s website show no killings assaults robberies or motor vehicle thefts between 2011 and 2013')
+      ('mix400_s1.train.jsonl.gz', 'cnn s greg botelho contributed to this report')
+    336 /    4441  pub/hover
+      ('mix400_s1.train.jsonl.gz', 'his death occurred two days after the release of his twenty fifth studio album blackstar which coincided with his 69th birthday')
+      ('mix400_s1.train.jsonl.gz', 'fungosa is commonly known as the allegheny vine climbing fumitory or mountain fringe')
+      ('mix400_s1.train.jsonl.gz', 'heather miriam watson born 19 may 1992 is a british tennis player and a wimbledon mixed doubles champion she is a former british no 1 and current british no 2 behind johanna konta')
+    336 /    1527  bekko/sgd
+      ('mix400_s1.train.jsonl.gz', 'where are you leaving from')
+      ('mix400_s1.train.jsonl.gz', 'what else can i assist you with today')
+      ('mix400_s1.train.jsonl.gz', 'will you be leaving on march 2nd')
+    184 /     187  pub/apibank
+      ('mix400_s2.dev.jsonl.gz', 'the date of the appointment in the format yyyy mm dd')
+      ('mix400_s2.dev.jsonl.gz', 'the gender of the patient')
+      ('mix400_s2.dev.jsonl.gz', 'the user s weight in kilograms')
+    139 /    1549  bekko/taskmaster
+      ('mix400_s1.train.jsonl.gz', 'thank you very much for your help')
+      ('mix400_s1.train.jsonl.gz', 'no problem have a great day')
+      ('mix400_s1.train.jsonl.gz', 'how many tickets do you need')
+    119 /   10084  extra/finent-sentfin
+      ('mix400_s2.train.jsonl.gz', 'classify the sentiment toward the supplied financial entity span the entity span is given explicitly as 0 9 citigroup do not extract or alter it choose exactly one of negative neutral or positive')
+      ('mix400_s2.train.jsonl.gz', 'classify the sentiment toward the supplied financial entity span the entity span is given explicitly as 0 13 goldman sachs do not extract or alter it choose exactly one of negative neutral or positive')
+      ('mix400_s2.train.jsonl.gz', 'classify the sentiment toward the supplied financial entity span the entity span is given explicitly as 0 5 banks do not extract or alter it choose exactly one of negative neutral or positive')
+    112 /    6027  pub/esci
+      ('mix400_s1.train.jsonl.gz', 'lbs screw on lid prevents accidental pellet spills')
+      ('mix400_s1.train.jsonl.gz', 'moving product after assembly is not included cleanup work area')
+      ('mix400_s1.train.jsonl.gz', 'br 1 manual de instrucciones idioma espa ol no garantizado')
+     86 /     347  t2/opaque/bekko/sgd
+      ('mix400_s1.train.jsonl.gz', 'in which city should i look')
+      ('mix400_s1.train.jsonl.gz', 'anything else you can find')
+      ('mix400_s1.train.jsonl.gz', 'what day would you like to return')
+     83 /      98  t2/opaque/extra/cladder
+      ('mix400_s1.train.jsonl.gz', 'imagine a self contained hypothetical world with only the following conditions and without any unmentioned factors or causal relationships jyka has a direct effect on zuph and glimx')
+      ('mix400_s1.train.jsonl.gz', 'kraz has a direct effect on hwax and rukz')
+      ('mix400_s1.train.jsonl.gz', 'imagine a self contained hypothetical world with only the following conditions and without any unmentioned factors or causal relationships gwet has a direct effect on yomx and xevu')
+     78 /     382  t2/distract/bekko/sgd
+      ('mix400_s1.train.jsonl.gz', 'what are my other options')
+      ('mix400_s1.train.jsonl.gz', 'do you want to buy tickets now')
+      ('mix400_s1.train.jsonl.gz', 'your reservation is successful')
+     52 /     244  t2/keyonly/bekko/sgd
+      ('mix400_s1.train.jsonl.gz', 'are there any other options')
+      ('mix400_s1.train.jsonl.gz', 'would you like me to make a reservation for you')
+      ('mix400_s1.train.jsonl.gz', 'are there any other salons')
+     35 /    4497  pub/hellaswag
+      ('mix400_s1.train.jsonl.gz', 'talks to the camera again')
+      ('mix400_s1.train.jsonl.gz', 'lob the ball back and forth over the net')
+      ('mix400_s1.train.jsonl.gz', 'ends with the closing captions shown on the screen')
+     34 /     319  t2/nota_present/bekko/taskmaster
+      ('mix400_s1.train.jsonl.gz', 'what type of food would you like')
+      ('mix400_s1.train.jsonl.gz', 'what type of food were you looking for')
+      ('mix400_s1.train.jsonl.gz', 'what kind of food would you like')
+     31 /     317  t2/nota_removed/bekko/taskmaster
+      ('mix400_s1.train.jsonl.gz', 'what type of food would you like')
+      ('mix400_s1.train.jsonl.gz', 'what type of food were you looking for')
+      ('mix400_s1.train.jsonl.gz', 'what kind of food would you like')
+     29 /      82  t2/opaque/pub/when2call
+      ('mix400_s1.train.jsonl.gz', 'retrieves the latitude and longitude coordinates of a given ip address using the ip api com api')
+      ('mix400_s1.train.jsonl.gz', 'the text to analyze for sentiment')
+      ('mix400_s1.train.jsonl.gz', 'the email address to be validated')
+     26 /     357  t2/keyonly/bekko/taskmaster
+      ('mix400_s1.train.jsonl.gz', 'what type of food were you looking for')
+      ('mix400_s1.train.jsonl.gz', 'great thanks for your help')
+      ('mix400_s1.train.jsonl.gz', 'thank you have a nice day')
+     25 /     316  t2/opaque/bekko/taskmaster
+      ('mix400_s1.train.jsonl.gz', 'what kind of food would you like')
+      ('mix400_s1.train.jsonl.gz', 'when would you like to return')
+      ('mix400_s1.train.jsonl.gz', 'you re welcome have a great day')
+     23 /      78  t2/distract/pub/when2call
+      ('mix400_s1.train.jsonl.gz', 'the hue component of the hsl color code')
+      ('mix400_s1.train.jsonl.gz', 'ocean conditions closest to latitude longitude')
+      ('mix400_s1.train.jsonl.gz', 'the tiktok url to shorten')
+     15 /    1364  bekko/esci
+      ('mix400_s1.train.jsonl.gz', 'createspace independent publishing platform')
+      ('mix400_s1.train.jsonl.gz', 'redemption instore and online no returns and no refunds on gift cards')
+      ('mix400_s1.train.jsonl.gz', 'due to the difference between different monitors the picture may not reflect the actual color of the item')
+     15 /    1626  bekko/nlupp
+      ('mix400_s1.train.jsonl.gz', 'that will be all thank you')
+      ('mix400_s1.train.jsonl.gz', 'that will be all thank you')
+      ('mix400_s1.train.jsonl.gz', 'that will be all thank you')
+     11 /      50  t2/nota_removed/pub/when2call
+      ('mix400_s1.train.jsonl.gz', 'search for a place using the busy and popular times api similar to how a location is searched on google returning the popular times graph if available')
+      ('mix400_s1.train.jsonl.gz', 'charge in coulombs producing the electric field')
+      ('mix400_s1.train.jsonl.gz', 'the ipv4 address for which geographical information is to be retrieved')
+     10 /      44  t2/nota_present/pub/when2call
+      ('mix400_s1.train.jsonl.gz', 'search for a place using the busy and popular times api similar to how a location is searched on google returning the popular times graph if available')
+      ('mix400_s1.train.jsonl.gz', 'charge in coulombs producing the electric field')
+      ('mix400_s1.train.jsonl.gz', 'the ipv4 address for which geographical information is to be retrieved')
+      9 /    3808  pub/banking77
+      ('mix400_s1.train.jsonl.gz', 'can you please check what s going on i don t want to be charged for money that i did not received')
+      ('mix400_s1.train.jsonl.gz', 'classify the banking intent of this user request hello')
+      ('mix400_s1.train.jsonl.gz', 'classify the banking intent of this user request hello i changed my mind and really need a refund on one of things i bought recently')
+      6 /    4013  pub/vast
+      ('mix400_s1.train.jsonl.gz', 'john determine the stance of the post toward the topic')
+      ('mix400_s1.train.jsonl.gz', 'topic christian post we also believe that a society that loses that vision of sex and marriage courts disaster and that the advance of l g b t')
+      ('mix400_s1.train.jsonl.gz', 'john determine the stance of the post toward the topic')
+      6 /     419  bekko/qasper
+      ('mix400_s3.train.jsonl.gz', 'visual question answering')
+      ('mix400_s3.train.jsonl.gz', 'neural machine translation')
+      ('mix400_s3.train.jsonl.gz', 'neural machine translation')
+      5 /     456  t2/keyonly/bekko/esci
+      ('mix400_s1.train.jsonl.gz', 'please note that measurements may vary by size')
+      ('mix400_s1.train.jsonl.gz', 'due to the difference between different monitors the picture may not reflect the actual color of the item')
+      ('mix400_s1.train.jsonl.gz', 'used book in good condition')
+      4 /     477  t2/opaque/bekko/esci
+      ('mix400_s1.train.jsonl.gz', 'lightweight classic fit double needle sleeve and bottom hem')
+      ('mix400_s1.train.jsonl.gz', 'lightweight classic fit double needle sleeve and bottom hem')
+      ('mix400_s1.train.jsonl.gz', 'lightweight classic fit double needle sleeve and bottom hem')
+      3 /    1324  bekko/minds14
+      ('mix400_s1.train.jsonl.gz', 'i would like to make a payment')
+      ('mix400_s1.train.jsonl.gz', 'i d like to make a payment')
+      ('mix400_s2.train.jsonl.gz', 'i d like to make a payment')
+      2 /     242  t2/nota_present/pub/esci
+      ('mix400_s1.train.jsonl.gz', 'non original hp ink 82 of hp ink cartridges are manufactured with recycled plastic')
+      ('mix400_s1.train.jsonl.gz', 'createspace independent publishing platform')
+      2 /     238  t2/nota_removed/pub/esci
+      ('mix400_s1.train.jsonl.gz', 'non original hp ink 82 of hp ink cartridges are manufactured with recycled plastic')
+      ('mix400_s1.train.jsonl.gz', 'createspace independent publishing platform')
+      2 /     547  t2/distract/bekko/oasst1
+      ('mix400_s1.train.jsonl.gz', 'is there anything else i could help you with')
+      ('mix400_s2.train.jsonl.gz', 'is there anything else i could help you with')
+      2 /    1620  bekko/oasst1
+      ('mix400_s1.train.jsonl.gz', 'is there anything else you would like help with')
+      ('mix400_s1.train.jsonl.gz', 'is there anything else i could help you with')
+      2 /    1654  bekko/hh_rlhf
+      ('mix400_s1.train.jsonl.gz', 'you re welcome have a nice day')
+      ('mix400_s1.train.jsonl.gz', 'you re welcome have a great day')
+      1 /     307  t2/opaque/pub/esci
+      ('mix400_s1.train.jsonl.gz', 'br br br br br br br br br br br')
+      1 /     319  t2/keyonly/bekko/minds14
+      ('mix400_s1.train.jsonl.gz', 'i d like to make a payment')
+      1 /     503  t2/distract/bekko/hh_rlhf
+      ('mix400_s1.train.jsonl.gz', 'where would you like to go')
+      1 /     972  t2/opaque/bekko/hwu64
+      ('mix400_s1.train.jsonl.gz', 'can you tell me today s date')
+      1 /     268  t3/CONDAQA
+      ('mix400_s1.train.jsonl.gz', 'a passage from mucante 1596 describes the wild ox as gray but is ambiguous and may refer to the wisent')
+      1 /     297  t3/race-c
+      ('mix400_s1.train.jsonl.gz', 'which of the following statements is true')
+      1 /    1402  bekko/trivia_qa
+      ('mix400_s1.train.jsonl.gz', 'while m battles political forces to keep the secret service alive bond peels back the layers of deceit to reveal the terrible truth behind spectre')
+      1 /    1674  bekko/laya__phishing
+      ('mix400_s1.train.jsonl.gz', 'and now for something completely different')
+      1 /    1403  bekko/bge-hn-msmarco
+      ('mix400_s1.train.jsonl.gz', 'before charles xavier and erik lensherr took the names professor x and magneto they were two young men discovering their powers for the first time')
+      1 /    1686  bekko/laya__enron_spam
+      ('mix400_s1.train.jsonl.gz', 'if you have any questions please feel free to contact us')
+      1 /    1670  bekko/helpsteer3
+      ('mix400_s2.train.jsonl.gz', 'is there anything else i can assist you with today')
