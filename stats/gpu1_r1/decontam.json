@@ -1,0 +1,100 @@
+{
+ "s1": {
+  "seen_tasks": 66,
+  "hit_items_in_seen": 612,
+  "crivo-17m": {
+   "seen_full": 0.46318202440548495,
+   "seen_decontam": 0.46394852721239993,
+   "tasks_kept": 66
+  },
+  "crivo-32m": {
+   "seen_full": 0.49458305159180777,
+   "seen_decontam": 0.49363363813490857,
+   "tasks_kept": 66
+  },
+  "crivo-68m": {
+   "seen_full": 0.5246794491656424,
+   "seen_decontam": 0.5238277514823407,
+   "tasks_kept": 66
+  },
+  "crivo-150m": {
+   "seen_full": 0.551288474934762,
+   "seen_decontam": 0.5504834188285181,
+   "tasks_kept": 66
+  },
+  "crivo-400m": {
+   "seen_full": 0.5909794003800206,
+   "seen_decontam": 0.5914203403033432,
+   "tasks_kept": 66
+  },
+  "crivo-1b": {
+   "seen_full": 0.6302552133461558,
+   "seen_decontam": 0.6302423049182763,
+   "tasks_kept": 66
+  },
+  "nli-deberta-v3-large-zs2": {
+   "seen_full": 0.4275771585502827,
+   "seen_decontam": 0.4281549205402134,
+   "tasks_kept": 66
+  },
+  "letter-qwen3-0.6b": {
+   "seen_full": 0.3969444496013594,
+   "seen_decontam": 0.3986485928051947,
+   "tasks_kept": 66
+  },
+  "letter-gemma-3-1b": {
+   "seen_full": 0.3406863237459105,
+   "seen_decontam": 0.340999789659469,
+   "tasks_kept": 66
+  },
+  "reranker-32m-raw": {
+   "seen_full": 0.38193511978987404,
+   "seen_decontam": 0.3792159815618515,
+   "tasks_kept": 66
+  }
+ },
+ "btzsc": {
+  "seen_datasets": 18,
+  "hit_items_in_seen": 512,
+  "crivo-17m": {
+   "seen_full": 0.5231895240124356,
+   "seen_decontam": 0.5224992743335972
+  },
+  "crivo-32m": {
+   "seen_full": 0.6229488558165392,
+   "seen_decontam": 0.6225072929515696
+  },
+  "crivo-68m": {
+   "seen_full": 0.6931804399652531,
+   "seen_decontam": 0.6923505660394293
+  },
+  "crivo-150m": {
+   "seen_full": 0.6956233137224221,
+   "seen_decontam": 0.6952867005760138
+  },
+  "crivo-400m": {
+   "seen_full": 0.7139424842161318,
+   "seen_decontam": 0.71361361388333
+  },
+  "crivo-1b": {
+   "seen_full": 0.7658760210777831,
+   "seen_decontam": 0.7653799033003447
+  },
+  "nli-deberta-v3-large-zs2": {
+   "seen_full": 0.8126224125494641,
+   "seen_decontam": 0.8125445331906782
+  },
+  "letter-qwen3-0.6b": {
+   "seen_full": 0.3193127586729583,
+   "seen_decontam": 0.319383575623762
+  },
+  "letter-gemma-3-1b": {
+   "seen_full": 0.3938824836822091,
+   "seen_decontam": 0.39389921536670924
+  },
+  "reranker-32m-raw": {
+   "seen_full": 0.349272893704163,
+   "seen_decontam": 0.34871615958857366
+  }
+ }
+}

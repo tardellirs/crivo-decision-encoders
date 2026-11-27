@@ -1,0 +1,27 @@
+targets 172,501, grams 12,329,900
+chunks 0 exact 24 contain 1
+chunks 200 exact 395 contain 324
+chunks 400 exact 559 contain 515
+chunks 600 exact 679 contain 650
+agnews                       n=  7600 exact=    1 substr=    0 c80=   45 c50=  150 any=   45 ['bekko/laya__ag_news', 'bekko/synthetic_relevance__agnews', 'bekko/agnews']
+amazonpolarity               n= 10000 exact=    0 substr=    0 c80=    0 c50=    0 any=    0 []
+appreviews                   n=  4000 exact=    5 substr=    0 c80=    5 c50=    5 any=    5 ['t3/app_reviews']
+banking77                    n=  3080 exact=   19 substr=  117 c80=   34 c50=  112 any=  163 ['pub/banking77', 'bekko/banking77', 'bekko/minds14']
+biasframes_intent            n=  3648 exact=   43 substr=    1 c80=   44 c50=   47 any=   46 ['t3/SBIC_Disagreement', 't3/hate_speech18', 't3/hate_speech_offensive']
+biasframes_offensive         n=  3838 exact=   46 substr=    1 c80=   47 c50=   50 any=   49 ['t3/SBIC_Disagreement', 't3/hate_speech18', 't3/hate_speech_offensive']
+biasframes_sex               n=  4404 exact=   51 substr=    1 c80=   52 c50=   56 any=   54 ['t3/SBIC_Disagreement', 't3/hate_speech18', 't3/hate_speech_offensive']
+capsotu                      n=  3355 exact=    0 substr=    0 c80=    0 c50=    0 any=    0 []
+emotiondair                  n=  2000 exact=    0 substr=    2 c80=    0 c50=    1 any=    2 ['extra/bfcl-glaive', 'bekko/helpsteer3']
+empathetic                   n=  2542 exact=    0 substr=    0 c80=    0 c50=    0 any=    0 []
+financialphrasebank          n=   690 exact=   77 substr=    1 c80=   76 c50=   77 any=   78 ['t3/auditor_review', 't3/financial_phrasebank/sentences_allagree', 'bekko/laya__ag_news']
+imdb                         n= 10000 exact=    0 substr=    0 c80=    1 c50=    1 any=    1 ['t3/imdb']
+manifesto                    n= 17018 exact=    0 substr=    2 c80=    5 c50=    9 any=    7 ['bekko/laya__phishing', 't3/Pol_NLI', 'bekko/synthetic_relevance__trivia_qa']
+massive                      n=  2974 exact=   12 substr=   77 c80=   17 c50=   34 any=  104 ['bekko/massive', 'bekko/hwu64', 'pub/clinc150']
+rottentomatoes               n=  1066 exact=    3 substr=    0 c80=    3 c50=    6 any=    3 ['t3/glue/sst2']
+trueteacher                  n=  8955 exact=    0 substr=    0 c80=    2 c50=    2 any=    2 ['t3/doc-nli']
+wikitoxic_insult             n=  8427 exact=    2 substr=    7 c80=   14 c50=   28 any=   22 ['t3/jigsaw_toxicity', 'bekko/hh_rlhf', 't3/liar']
+wikitoxic_obscene            n=  8691 exact=    3 substr=    4 c80=   14 c50=   25 any=   19 ['t3/jigsaw_toxicity', 'bekko/synthetic_relevance__trivia_qa', 'bekko/taskmaster']
+wikitoxic_threat             n=  5211 exact=    2 substr=    5 c80=    6 c50=   14 any=   11 ['t3/jigsaw_toxicity', 'bekko/taskmaster', 'bekko/synthetic_relevance__trivia_qa']
+wikitoxic_toxicaggregated    n= 10000 exact=    2 substr=    5 c80=   15 c50=   26 any=   21 ['t3/jigsaw_toxicity', 'bekko/sgd', 'bekko/hh_rlhf']
+yahootopics                  n= 45002 exact=    0 substr=    0 c80=    0 c50=    3 any=    0 []
+yelpreviews                  n= 10000 exact=    1 substr=    1 c80=    3 c50=    4 any=    4 ['t3/yelp_review_full/yelp_review_full', 'pub/ragtruth']

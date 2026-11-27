@@ -1,0 +1,20 @@
+{
+ "engine": "chat:google/gemma-3-1b-it@k2",
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "threads": 30,
+ "requests": 1000,
+ "timed": 929,
+ "unsupported": 71,
+ "load_s": 6.6,
+ "median_ms": 40.61493700282881,
+ "p95_ms": 314.88718400214566,
+ "mean_ms": 67.47237854259922,
+ "throughput_req_s": 14.804833369831357,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 3127.4375,
+ "cpu_model": "AMD EPYC 7J13 64-Core Processor",
+ "peak_alloc_mb": 4521.7080078125,
+ "peak_reserved_mb": 4730.0
+}

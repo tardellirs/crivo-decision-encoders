@@ -1,0 +1,19 @@
+{
+ "engine": "bekko:hotchpotch/bekko-system-one-v0-400m@1960df56",
+ "requests_file": "/home/ubuntu/req/btzsc_full.jsonl",
+ "questions": {
+  "fit": 172499,
+  "truncated": 2
+ },
+ "requests": {
+  "fit": 172499,
+  "truncated": 2
+ },
+ "requests_by_class": {},
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 108,
+ "tokens_p95": 392,
+ "seconds": 263.7
+}

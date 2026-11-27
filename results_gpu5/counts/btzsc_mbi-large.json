@@ -1,0 +1,19 @@
+{
+ "engine": "mbi:answerdotai/ModernBERT-Large-Instruct",
+ "requests_file": "/home/ubuntu/req/btzsc_full.jsonl",
+ "questions": {
+  "fit": 166445,
+  "unsupported": 6056
+ },
+ "requests": {
+  "fit": 166445,
+  "unsupported": 6056
+ },
+ "requests_by_class": {},
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 341,
+ "tokens_p95": 2042,
+ "seconds": 203.7
+}

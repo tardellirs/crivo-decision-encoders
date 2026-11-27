@@ -1,0 +1,5875 @@
+{
+ "systems": {
+  "btzsc_bekko-17m": {
+   "census": {
+    "requests": {
+     "fit": 172499,
+     "truncated": 2
+    },
+    "questions": {
+     "fit": 172499,
+     "truncated": 2
+    },
+    "requests_by_class": {},
+    "cost_multiplier": null
+   }
+  },
+  "btzsc_bekko-400m": {
+   "census": {
+    "requests": {
+     "fit": 172499,
+     "truncated": 2
+    },
+    "questions": {
+     "fit": 172499,
+     "truncated": 2
+    },
+    "requests_by_class": {},
+    "cost_multiplier": null
+   }
+  },
+  "btzsc_bekko-68m": {
+   "census": {
+    "requests": {
+     "fit": 172499,
+     "truncated": 2
+    },
+    "questions": {
+     "fit": 172499,
+     "truncated": 2
+    },
+    "requests_by_class": {},
+    "cost_multiplier": null
+   }
+  },
+  "btzsc_chat-gemma-3-1b-k2": {
+   "census": {
+    "requests": {
+     "fit": 172501
+    },
+    "questions": {
+     "fit": 172501
+    },
+    "requests_by_class": {},
+    "cost_multiplier": null
+   }
+  },
+  "btzsc_dinah-1": {
+   "census": {
+    "requests": {
+     "fit": 172499,
+     "unsupported": 2
+    },
+    "questions": {
+     "fit": 172499,
+     "unsupported": 2
+    },
+    "requests_by_class": {},
+    "cost_multiplier": null
+   }
+  },
+  "btzsc_gliclass-instruct-base": {
+   "census": {
+    "requests": {
+     "fit": 151377,
+     "truncated": 1026,
+     "unsupported": 20098
+    },
+    "questions": {
+     "fit": 151377,
+     "truncated": 1026,
+     "unsupported": 20098
+    },
+    "requests_by_class": {},
+    "cost_multiplier": null
+   }
+  },
+  "btzsc_gliclass-instruct-large": {
+   "census": {
+    "requests": {
+     "fit": 151377,
+     "truncated": 1026,
+     "unsupported": 20098
+    },
+    "questions": {
+     "fit": 151377,
+     "truncated": 1026,
+     "unsupported": 20098
+    },
+    "requests_by_class": {},
+    "cost_multiplier": null
+   }
+  },
+  "btzsc_mbi-large": {
+   "census": {
+    "requests": {
+     "fit": 166445,
+     "unsupported": 6056
+    },
+    "questions": {
+     "fit": 166445,
+     "unsupported": 6056
+    },
+    "requests_by_class": {},
+    "cost_multiplier": null
+   }
+  },
+  "btzsc_unimc-235m": {
+   "census": {
+    "requests": {
+     "fit": 138812,
+     "truncated": 33689
+    },
+    "questions": {
+     "fit": 138812,
+     "truncated": 33689
+    },
+    "requests_by_class": {},
+    "cost_multiplier": null
+   }
+  },
+  "s1_bekko-17m": {
+   "census": {
+    "requests": {
+     "fit": 40709,
+     "truncated": 474
+    },
+    "questions": {
+     "fit": 71879,
+     "truncated": 938
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 8493,
+      "truncated": 7
+     },
+     "unseen": {
+      "fit": 27856,
+      "truncated": 450
+     },
+     "seen-train-split": {
+      "fit": 4360,
+      "truncated": 17
+     }
+    },
+    "cost_multiplier": null
+   }
+  },
+  "s1_bekko-400m": {
+   "census": {
+    "requests": {
+     "fit": 40709,
+     "truncated": 474
+    },
+    "questions": {
+     "fit": 71879,
+     "truncated": 938
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 8493,
+      "truncated": 7
+     },
+     "unseen": {
+      "fit": 27856,
+      "truncated": 450
+     },
+     "seen-train-split": {
+      "fit": 4360,
+      "truncated": 17
+     }
+    },
+    "cost_multiplier": null
+   }
+  },
+  "s1_bekko-68m": {
+   "census": {
+    "requests": {
+     "fit": 40709,
+     "truncated": 474
+    },
+    "questions": {
+     "fit": 71879,
+     "truncated": 938
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 8493,
+      "truncated": 7
+     },
+     "unseen": {
+      "fit": 27856,
+      "truncated": 450
+     },
+     "seen-train-split": {
+      "fit": 4360,
+      "truncated": 17
+     }
+    },
+    "cost_multiplier": null
+   }
+  },
+  "s1_chat-gemma-3-1b-k2": {
+   "census": {
+    "requests": {
+     "fit": 40572,
+     "unsupported": 611
+    },
+    "questions": {
+     "fit": 72158,
+     "unsupported": 659
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 8250,
+      "unsupported": 250
+     },
+     "unseen": {
+      "fit": 27945,
+      "unsupported": 361
+     },
+     "seen-train-split": {
+      "fit": 4377
+     }
+    },
+    "cost_multiplier": null
+   }
+  },
+  "s1_dinah-1": {
+   "census": {
+    "requests": {
+     "fit": 40726,
+     "unsupported": 457
+    },
+    "questions": {
+     "fit": 71903,
+     "unsupported": 914
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 8494,
+      "unsupported": 6
+     },
+     "unseen": {
+      "fit": 27870,
+      "unsupported": 436
+     },
+     "seen-train-split": {
+      "fit": 4362,
+      "unsupported": 15
+     }
+    },
+    "cost_multiplier": null
+   }
+  },
+  "s1_gliclass-instruct-base": {
+   "census": {
+    "requests": {
+     "fit": 32458,
+     "unsupported": 1424,
+     "truncated": 7301
+    },
+    "questions": {
+     "fit": 59804,
+     "unsupported": 1424,
+     "truncated": 11589
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 7762,
+      "unsupported": 356,
+      "truncated": 382
+     },
+     "unseen": {
+      "fit": 21062,
+      "unsupported": 1068,
+      "truncated": 6176
+     },
+     "seen-train-split": {
+      "fit": 3634,
+      "truncated": 743
+     }
+    },
+    "cost_multiplier": null
+   }
+  },
+  "s1_gliclass-instruct-large": {
+   "census": {
+    "requests": {
+     "fit": 32458,
+     "unsupported": 1424,
+     "truncated": 7301
+    },
+    "questions": {
+     "fit": 59804,
+     "unsupported": 1424,
+     "truncated": 11589
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 7762,
+      "unsupported": 356,
+      "truncated": 382
+     },
+     "unseen": {
+      "fit": 21062,
+      "unsupported": 1068,
+      "truncated": 6176
+     },
+     "seen-train-split": {
+      "fit": 3634,
+      "truncated": 743
+     }
+    },
+    "cost_multiplier": null
+   }
+  },
+  "s1_mbi-large": {
+   "census": {
+    "requests": {
+     "unsupported": 2137,
+     "fit": 39046
+    },
+    "questions": {
+     "unsupported": 2594,
+     "fit": 70223
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "unsupported": 1007,
+      "fit": 7493
+     },
+     "unseen": {
+      "fit": 27360,
+      "unsupported": 946
+     },
+     "seen-train-split": {
+      "fit": 4193,
+      "unsupported": 184
+     }
+    },
+    "cost_multiplier": null
+   }
+  },
+  "s1_nli-bart-large-mnli-win": {
+   "census": {
+    "requests": {
+     "fit": 33860,
+     "truncated_in_original": 7234,
+     "unsupported": 89
+    },
+    "questions": {
+     "fit": 61367,
+     "truncated_in_original": 11361,
+     "unsupported": 89
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 8381,
+      "truncated_in_original": 119
+     },
+     "unseen": {
+      "fit": 21794,
+      "truncated_in_original": 6423,
+      "unsupported": 89
+     },
+     "seen-train-split": {
+      "fit": 3685,
+      "truncated_in_original": 692
+     }
+    },
+    "cost_multiplier": 1.5788295044204423
+   }
+  },
+  "s1_nli-deberta-v3-large-zs2-win": {
+   "census": {
+    "requests": {
+     "fit": 28667,
+     "truncated_in_original": 12346,
+     "unsupported": 170
+    },
+    "questions": {
+     "fit": 52660,
+     "truncated_in_original": 19987,
+     "unsupported": 170
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 7890,
+      "truncated_in_original": 603,
+      "unsupported": 7
+     },
+     "unseen": {
+      "fit": 17710,
+      "truncated_in_original": 10433,
+      "unsupported": 163
+     },
+     "seen-train-split": {
+      "fit": 3067,
+      "truncated_in_original": 1310
+     }
+    },
+    "cost_multiplier": 2.355274878011362
+   }
+  },
+  "s1_nliwin_bart": {
+   "census": {
+    "requests": {
+     "fit": 33860,
+     "truncated_in_original": 7234,
+     "unsupported": 89
+    },
+    "questions": {
+     "fit": 61367,
+     "truncated_in_original": 11361,
+     "unsupported": 89
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 8381,
+      "truncated_in_original": 119
+     },
+     "unseen": {
+      "fit": 21794,
+      "truncated_in_original": 6423,
+      "unsupported": 89
+     },
+     "seen-train-split": {
+      "fit": 3685,
+      "truncated_in_original": 692
+     }
+    },
+    "cost_multiplier": 1.5788295044204423
+   }
+  },
+  "s1_nliwin_deberta": {
+   "census": {
+    "requests": {
+     "fit": 28667,
+     "truncated_in_original": 12346,
+     "unsupported": 170
+    },
+    "questions": {
+     "fit": 52660,
+     "truncated_in_original": 19987,
+     "unsupported": 170
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 7890,
+      "truncated_in_original": 603,
+      "unsupported": 7
+     },
+     "unseen": {
+      "fit": 17710,
+      "truncated_in_original": 10433,
+      "unsupported": 163
+     },
+     "seen-train-split": {
+      "fit": 3067,
+      "truncated_in_original": 1310
+     }
+    },
+    "cost_multiplier": 2.355274878011362
+   }
+  },
+  "s1_nliwin_deberta_perreq": {
+   "census": {
+    "requests": {
+     "fit": 28667,
+     "truncated_in_original": 12346,
+     "unsupported": 170
+    },
+    "questions": {
+     "fit": 52660,
+     "truncated_in_original": 19987,
+     "unsupported": 170
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "fit": 7890,
+      "truncated_in_original": 603,
+      "unsupported": 7
+     },
+     "unseen": {
+      "fit": 17710,
+      "truncated_in_original": 10433,
+      "unsupported": 163
+     },
+     "seen-train-split": {
+      "fit": 3067,
+      "truncated_in_original": 1310
+     }
+    },
+    "cost_multiplier": 2.355274878011362
+   }
+  },
+  "s1_unimc-235m": {
+   "census": {
+    "requests": {
+     "truncated": 16951,
+     "fit": 24232
+    },
+    "questions": {
+     "truncated": 25103,
+     "fit": 47714
+    },
+    "requests_by_class": {
+     "seen-test-overlap": {
+      "truncated": 2301,
+      "fit": 6199
+     },
+     "unseen": {
+      "truncated": 13139,
+      "fit": 15167
+     },
+     "seen-train-split": {
+      "fit": 2866,
+      "truncated": 1511
+     }
+    },
+    "cost_multiplier": null
+   }
+  },
+  "bekko-17m": {
+   "latency_gpu": {
+    "median_ms": 13.964530498924432,
+    "p95_ms": 41.66043800069019,
+    "mean_ms": 17.27268728490162,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 57.75314622261894,
+    "peak_mem_gb": null
+   }
+  },
+  "bekko-400m": {
+   "latency_gpu": {
+    "median_ms": 45.669904498936376,
+    "p95_ms": 270.25595599843655,
+    "mean_ms": 70.77312119022099,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 14.121042931950104,
+    "peak_mem_gb": null
+   }
+  },
+  "bekko-68m": {
+   "latency_gpu": {
+    "median_ms": 32.14840099826688,
+    "p95_ms": 103.03705100523075,
+    "mean_ms": 40.72785941087932,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 24.52704570189416,
+    "peak_mem_gb": null
+   }
+  },
+  "chat-gemma-3-1b-k2": {
+   "latency_gpu": {
+    "median_ms": 40.61493700282881,
+    "p95_ms": 314.88718400214566,
+    "mean_ms": 67.47237854259922,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 14.804833369831357,
+    "peak_mem_gb": null
+   }
+  },
+  "dinah-1": {
+   "latency_gpu": {
+    "median_ms": 21.28781300416449,
+    "p95_ms": 114.20144400472054,
+    "mean_ms": 52.77878761218744,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 18.931295000164706,
+    "peak_mem_gb": null
+   }
+  },
+  "gliclass-instruct-base": {
+   "latency_gpu": {
+    "median_ms": 23.71524450063589,
+    "p95_ms": 34.203215000161435,
+    "mean_ms": 29.364877353161674,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 33.45467284629102,
+    "peak_mem_gb": null
+   }
+  },
+  "gliclass-instruct-large": {
+   "latency_gpu": {
+    "median_ms": 43.651697000314016,
+    "p95_ms": 56.85961900599068,
+    "mean_ms": 56.06776403796887,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 17.670192336094335,
+    "peak_mem_gb": null
+   }
+  },
+  "mbi-large": {
+   "latency_gpu": {
+    "median_ms": 21.475039000506513,
+    "p95_ms": 135.41538999561453,
+    "mean_ms": 33.41224993864346,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 29.861997784126423,
+    "peak_mem_gb": null
+   }
+  },
+  "nli-bart-large-mnli-win": {
+   "latency_gpu": {
+    "median_ms": 22.308368999802042,
+    "p95_ms": 2125.1427169991075,
+    "mean_ms": 238.87680515525025,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 4.17976417556687,
+    "peak_mem_gb": null
+   }
+  },
+  "nli-deberta-v3-large-zs2-win": {
+   "latency_gpu": {
+    "median_ms": 37.88253500169958,
+    "p95_ms": 7127.032415002759,
+    "mean_ms": 785.6076752114404,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 1.27087021104295,
+    "peak_mem_gb": null
+   }
+  },
+  "unimc-235m": {
+   "latency_gpu": {
+    "median_ms": 20.18913500069175,
+    "p95_ms": 55.32548899645917,
+    "mean_ms": 32.17559988906578,
+    "n": null,
+    "skipped": null,
+    "throughput_req_s": 31.03696526451574,
+    "peak_mem_gb": null
+   }
+  },
+  "throughput_joint": {
+   "batched": [
+    {
+     "pass": 0,
+     "batch": 1,
+     "seconds": 14.031,
+     "req_per_s": 71.27005987167806,
+     "q_per_s": 98.78030298214578,
+     "unsupported": 0,
+     "peak_mem_gb": 1.233738899230957
+    },
+    {
+     "pass": 0,
+     "batch": 8,
+     "seconds": 10.893,
+     "req_per_s": 91.80140668266098,
+     "q_per_s": 127.23674966216812,
+     "unsupported": 0,
+     "peak_mem_gb": 2.017650604248047
+    },
+    {
+     "pass": 0,
+     "batch": 32,
+     "seconds": 7.236,
+     "req_per_s": 138.20587161322013,
+     "q_per_s": 191.5533380559231,
+     "unsupported": 0,
+     "peak_mem_gb": 2.0656051635742188
+    },
+    {
+     "pass": 0,
+     "batch": 128,
+     "seconds": 5.82,
+     "req_per_s": 171.81166410794097,
+     "q_per_s": 238.1309664536062,
+     "unsupported": 0,
+     "peak_mem_gb": 2.3143534660339355
+    },
+    {
+     "pass": 1,
+     "batch": 128,
+     "seconds": 5.856,
+     "req_per_s": 170.7532640962338,
+     "q_per_s": 236.66402403738007,
+     "unsupported": 0,
+     "peak_mem_gb": 2.3143534660339355
+    },
+    {
+     "pass": 1,
+     "batch": 32,
+     "seconds": 7.156,
+     "req_per_s": 139.7391799646858,
+     "q_per_s": 193.67850343105454,
+     "unsupported": 0,
+     "peak_mem_gb": 2.0656051635742188
+    },
+    {
+     "pass": 1,
+     "batch": 8,
+     "seconds": 10.937,
+     "req_per_s": 91.43564349384822,
+     "q_per_s": 126.72980188247362,
+     "unsupported": 0,
+     "peak_mem_gb": 2.017650604248047
+    },
+    {
+     "pass": 1,
+     "batch": 1,
+     "seconds": 14.153,
+     "req_per_s": 70.65799337566699,
+     "q_per_s": 97.93197881867445,
+     "unsupported": 0,
+     "peak_mem_gb": 1.233738899230957
+    }
+   ]
+  },
+  "throughput_peropt": {
+   "batched": [
+    {
+     "pass": 0,
+     "batch": 1,
+     "seconds": 60.143,
+     "req_per_s": 16.62692426569075,
+     "q_per_s": 23.04491703224738,
+     "unsupported": 0,
+     "peak_mem_gb": 2.25046443939209
+    },
+    {
+     "pass": 0,
+     "batch": 8,
+     "seconds": 55.177,
+     "req_per_s": 18.12339800608859,
+     "q_per_s": 25.119029636438782,
+     "unsupported": 0,
+     "peak_mem_gb": 2.25046443939209
+    },
+    {
+     "pass": 0,
+     "batch": 32,
+     "seconds": 54.471,
+     "req_per_s": 18.35850612286407,
+     "q_per_s": 25.444889486289604,
+     "unsupported": 0,
+     "peak_mem_gb": 2.25046443939209
+    },
+    {
+     "pass": 0,
+     "batch": 128,
+     "seconds": 52.691,
+     "req_per_s": 18.978403891157633,
+     "q_per_s": 26.30406779314448,
+     "unsupported": 0,
+     "peak_mem_gb": 2.25046443939209
+    },
+    {
+     "pass": 1,
+     "batch": 128,
+     "seconds": 52.668,
+     "req_per_s": 18.986904455794075,
+     "q_per_s": 26.31584957573059,
+     "unsupported": 0,
+     "peak_mem_gb": 2.25046443939209
+    },
+    {
+     "pass": 1,
+     "batch": 32,
+     "seconds": 54.003,
+     "req_per_s": 18.517431126955184,
+     "q_per_s": 25.665159541959888,
+     "unsupported": 0,
+     "peak_mem_gb": 2.25046443939209
+    },
+    {
+     "pass": 1,
+     "batch": 8,
+     "seconds": 55.6,
+     "req_per_s": 17.98549538918709,
+     "q_per_s": 24.927896609413306,
+     "unsupported": 0,
+     "peak_mem_gb": 2.25046443939209
+    },
+    {
+     "pass": 1,
+     "batch": 1,
+     "seconds": 60.319,
+     "req_per_s": 16.578445081529253,
+     "q_per_s": 22.977724882999546,
+     "unsupported": 0,
+     "peak_mem_gb": 2.25046443939209
+    }
+   ]
+  }
+ },
+ "s1": {
+  "bekko-17m": {
+   "label": "Bekko v0 17M",
+   "unanswered_questions": 0,
+   "all": {
+    "macro": {
+     "value": 0.42257319847289404,
+     "ci95": [
+      0.41814224219425145,
+      0.4271357336783386
+     ]
+    },
+    "pooled": {
+     "value": 0.5064888693574303,
+     "ci95": [
+      0.5022570617360916,
+      0.5107905652926186
+     ]
+    },
+    "ece10": {
+     "value": 0.09069345359205183,
+     "ci95": [
+      0.08604260561865257,
+      0.0950803399983051
+     ]
+    },
+    "brier": {
+     "value": 0.6128254223689887,
+     "ci95": [
+      0.6099554810629,
+      0.6157863808965551
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.00527350113013092,
+      "ci95": [
+       -0.011134415576216795,
+       0.0004923351121141187
+      ],
+      "excludes_0": false
+     },
+     "crivo-32m": {
+      "diff": -0.025300467888619615,
+      "ci95": [
+       -0.030902513432132676,
+       -0.019561262555992963
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.04306013530225611,
+      "ci95": [
+       -0.04864307805000887,
+       -0.037208334001555925
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.05252276465145589,
+      "ci95": [
+       -0.05855322250667575,
+       -0.04611621262897953
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.0871243266649468,
+      "ci95": [
+       -0.09293058462282372,
+       -0.08128357266280228
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.006127573769221573,
+      "ci95": [
+       0.00042766967352407537,
+       0.01253224046231693
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.4008518279278202,
+     "ci95": [
+      0.395619215721322,
+      0.4059708691196397
+     ]
+    },
+    "pooled": {
+     "value": 0.4345074298293891,
+     "ci95": [
+      0.42958098838334835,
+      0.4395705001874164
+     ]
+    },
+    "ece10": {
+     "value": 0.08731728555735657,
+     "ci95": [
+      0.0823646813392643,
+      0.09243376416484021
+     ]
+    },
+    "brier": {
+     "value": 0.6267251031748141,
+     "ci95": [
+      0.623717239215156,
+      0.6296049912095691
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.010686260227915523,
+      "ci95": [
+       -0.0179098280498712,
+       -0.0034067111726680476
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.02546366063509614,
+      "ci95": [
+       -0.03239008062858037,
+       -0.018549291115758995
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.03752945259017981,
+      "ci95": [
+       -0.0443486530733497,
+       -0.030394432907221713
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.039078360514801125,
+      "ci95": [
+       -0.04639998945131697,
+       -0.031723796442506266
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.07133098555978379,
+      "ci95": [
+       -0.07856661477095062,
+       -0.06402875398421588
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.01045616576972469,
+      "ci95": [
+       -0.01770518289507797,
+       -0.003501587360235326
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.46963616798722074,
+     "ci95": [
+      0.4617999213100549,
+      0.4776897725063531
+     ]
+    },
+    "pooled": {
+     "value": 0.6139546030333116,
+     "ci95": [
+      0.606946627861903,
+      0.6210085855164578
+     ]
+    },
+    "ece10": {
+     "value": 0.09800848433389144,
+     "ci95": [
+      0.09016794660221887,
+      0.10576532073676956
+     ]
+    },
+    "brier": {
+     "value": 0.5827094472897004,
+     "ci95": [
+      0.57654982045412,
+      0.589393647150691
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.006454143581735794,
+      "ci95": [
+       -0.003195605432840829,
+       0.015894745309353264
+      ],
+      "excludes_0": false
+     },
+     "crivo-32m": {
+      "diff": -0.024946883604587022,
+      "ci95": [
+       -0.03430799705702886,
+       -0.01527165143422882
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.05504328117842161,
+      "ci95": [
+       -0.06461262331043477,
+       -0.045380098583942687
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.08165230694754122,
+      "ci95": [
+       -0.09107453810350515,
+       -0.07145145144666594
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.12134323239279998,
+      "ci95": [
+       -0.1315170743184905,
+       -0.11167548626421488
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.04205900943693813,
+      "ci95": [
+       0.03121130603105185,
+       0.05308090555621266
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "bekko-68m": {
+   "label": "Bekko v0 68M",
+   "unanswered_questions": 0,
+   "all": {
+    "macro": {
+     "value": 0.4696434456202175,
+     "ci95": [
+      0.4653371321432586,
+      0.473997767265367
+     ]
+    },
+    "pooled": {
+     "value": 0.5398876635950396,
+     "ci95": [
+      0.5355803881231359,
+      0.5442274603670497
+     ]
+    },
+    "ece10": {
+     "value": 0.11528870447154299,
+     "ci95": [
+      0.11110590702915052,
+      0.11943729529788961
+     ]
+    },
+    "brier": {
+     "value": 0.6068661573465375,
+     "ci95": [
+      0.6030008482074677,
+      0.6108044708184484
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.04179674601719252,
+      "ci95": [
+       0.03577160008878147,
+       0.047490322673862946
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.021769779258703825,
+      "ci95": [
+       0.016537175684737435,
+       0.02739769096347625
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": 0.004010111845067332,
+      "ci95": [
+       -0.00131814762987282,
+       0.009300986024782477
+      ],
+      "excludes_0": false
+     },
+     "crivo-150m": {
+      "diff": -0.005452517504132448,
+      "ci95": [
+       -0.011100898154193151,
+       0.0002731246106474197
+      ],
+      "excludes_0": false
+     },
+     "crivo-400m": {
+      "diff": -0.04005407951762335,
+      "ci95": [
+       -0.04547324590507442,
+       -0.03471064129314484
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.05319782091654501,
+      "ci95": [
+       0.04762619599548854,
+       0.059036592954879
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.4346044371931446,
+     "ci95": [
+      0.4292654859121586,
+      0.44002538292739724
+     ]
+    },
+    "pooled": {
+     "value": 0.47807741698770867,
+     "ci95": [
+      0.472855400652114,
+      0.4832625514318207
+     ]
+    },
+    "ece10": {
+     "value": 0.12962202600772116,
+     "ci95": [
+      0.1243383297843296,
+      0.1349885115755819
+     ]
+    },
+    "brier": {
+     "value": 0.6408307972984071,
+     "ci95": [
+      0.6363349376178296,
+      0.6454284768365421
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.023066349037408895,
+      "ci95": [
+       0.015638066159629694,
+       0.030025392768496206
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.008288948630228277,
+      "ci95": [
+       0.0017906921372765232,
+       0.015022686110344873
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.0037768433248553945,
+      "ci95": [
+       -0.010172304988511679,
+       0.0028056394153041187
+      ],
+      "excludes_0": false
+     },
+     "crivo-150m": {
+      "diff": -0.005325751249476707,
+      "ci95": [
+       -0.012330040543509314,
+       0.001385038259909746
+      ],
+      "excludes_0": false
+     },
+     "crivo-400m": {
+      "diff": -0.03757837629445937,
+      "ci95": [
+       -0.044220696964136996,
+       -0.03051154949223977
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.023296443495599728,
+      "ci95": [
+       0.016299370901814325,
+       0.030217107710734277
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.5455612972122085,
+     "ci95": [
+      0.5378960090225041,
+      0.5532079427197413
+     ]
+    },
+    "pooled": {
+     "value": 0.6321681673456812,
+     "ci95": [
+      0.6253296452121682,
+      0.6391090090015095
+     ]
+    },
+    "ece10": {
+     "value": 0.09012551081528211,
+     "ci95": [
+      0.08414905538041893,
+      0.09908737033562583
+     ]
+    },
+    "brier": {
+     "value": 0.5332761041174865,
+     "ci95": [
+      0.5260090138173932,
+      0.5409551710311777
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.08237927280672352,
+      "ci95": [
+       0.07249472839693387,
+       0.09252813237094076
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.05097824562040071,
+      "ci95": [
+       0.04194992633177988,
+       0.06023387443460079
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": 0.02088184804656612,
+      "ci95": [
+       0.012139848433490662,
+       0.030320301613092245
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.005727177722553489,
+      "ci95": [
+       -0.015096838257275327,
+       0.004414550386014085
+      ],
+      "excludes_0": false
+     },
+     "crivo-400m": {
+      "diff": -0.04541810316781225,
+      "ci95": [
+       -0.05449460354801343,
+       -0.03611034313259116
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.11798413866192586,
+      "ci95": [
+       0.10706003031791002,
+       0.12841251714172933
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "bekko-400m": {
+   "label": "Bekko v0 400M",
+   "unanswered_questions": 0,
+   "all": {
+    "macro": {
+     "value": 0.5255969023323565,
+     "ci95": [
+      0.5213008330309591,
+      0.5299147273013939
+     ]
+    },
+    "pooled": {
+     "value": 0.5969485147699026,
+     "ci95": [
+      0.5929471296959152,
+      0.6009798710675348
+     ]
+    },
+    "ece10": {
+     "value": 0.11744739643354767,
+     "ci95": [
+      0.11316534608691894,
+      0.12164614820939947
+     ]
+    },
+    "brier": {
+     "value": 0.5652815080709938,
+     "ci95": [
+      0.5609987824996638,
+      0.5697101278243131
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.09775020272933149,
+      "ci95": [
+       0.0920125932868064,
+       0.10350692701444374
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.0777232359708428,
+      "ci95": [
+       0.0720548733245019,
+       0.08353505045846384
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": 0.059963568557206304,
+      "ci95": [
+       0.054386407220443855,
+       0.06537120663471954
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": 0.05050093920800652,
+      "ci95": [
+       0.04526098417476959,
+       0.05598888339915885
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": 0.015899377194515618,
+      "ci95": [
+       0.011042161947403307,
+       0.020651646912851724
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.10915127762868398,
+      "ci95": [
+       0.10356525210162053,
+       0.11471718191272644
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.4827116290797875,
+     "ci95": [
+      0.4774564763531943,
+      0.4879180850248422
+     ]
+    },
+    "pooled": {
+     "value": 0.5370344890845716,
+     "ci95": [
+      0.5319468218356669,
+      0.542118408113114
+     ]
+    },
+    "ece10": {
+     "value": 0.13738375040270248,
+     "ci95": [
+      0.13237310774819647,
+      0.14262642375934817
+     ]
+    },
+    "brier": {
+     "value": 0.6169276839232102,
+     "ci95": [
+      0.611740522675701,
+      0.6222699094036002
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.07117354092405176,
+      "ci95": [
+       0.06384174256148549,
+       0.07827883062531589
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.05639614051687114,
+      "ci95": [
+       0.04917374070542928,
+       0.06302353463535017
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": 0.04433034856178747,
+      "ci95": [
+       0.037322896592582866,
+       0.05120185782834751
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": 0.04278144063716616,
+      "ci95": [
+       0.036138110905569884,
+       0.04941375580893687
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": 0.010528815592183494,
+      "ci95": [
+       0.004665675200383592,
+       0.01647228249572459
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.07140363538224259,
+      "ci95": [
+       0.0649646961709167,
+       0.07818261789066007
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.618514994379589,
+     "ci95": [
+      0.6110562750877093,
+      0.6263645801525868
+     ]
+    },
+    "pooled": {
+     "value": 0.6863980280050669,
+     "ci95": [
+      0.6796483365473228,
+      0.6931421903611301
+     ]
+    },
+    "ece10": {
+     "value": 0.07503021312183186,
+     "ci95": [
+      0.06866370783793868,
+      0.08309886726673218
+     ]
+    },
+    "brier": {
+     "value": 0.4533814603911915,
+     "ci95": [
+      0.4455735272307682,
+      0.4613410043478203
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.15533296997410406,
+      "ci95": [
+       0.1458101183358611,
+       0.1647975374417198
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.12393194278778125,
+      "ci95": [
+       0.11491107977993567,
+       0.13361100114272828
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": 0.09383554521394666,
+      "ci95": [
+       0.08505945234871896,
+       0.10290159807576409
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": 0.06722651944482705,
+      "ci95": [
+       0.05827032650839165,
+       0.07660099773602495
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": 0.027535593999568286,
+      "ci95": [
+       0.019833813790802995,
+       0.03540770475425531
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.1909378358293064,
+      "ci95": [
+       0.18085812663148484,
+       0.2016510505591628
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "dinah-1": {
+   "label": "Dinah-1 (150M + experts)",
+   "unanswered_questions": 915,
+   "all": {
+    "macro": {
+     "value": 0.44068977006962384,
+     "ci95": [
+      0.43637324361819785,
+      0.44498365133677986
+     ]
+    },
+    "pooled": {
+     "value": 0.4685718994190917,
+     "ci95": [
+      0.46390649158870356,
+      0.4731745963356817
+     ]
+    },
+    "ece10": {
+     "value": 0.24118468367803347,
+     "ci95": [
+      0.23682969610907914,
+      0.24562005519283783
+     ]
+    },
+    "brier": {
+     "value": 0.6918131019888996,
+     "ci95": [
+      0.686762450741109,
+      0.696793490361646
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.012843070466598883,
+      "ci95": [
+       0.007244289527402687,
+       0.01844535437701023
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.007183896291889813,
+      "ci95": [
+       -0.012701902856438586,
+       -0.0016211904953387965
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.024943563705526306,
+      "ci95": [
+       -0.0303423151672919,
+       -0.019414569375056333
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.034406193054726086,
+      "ci95": [
+       -0.04013391215113579,
+       -0.028792641818026113
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.06900775506821699,
+      "ci95": [
+       -0.07461773786095266,
+       -0.06321838321444341
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.024244145365951375,
+      "ci95": [
+       0.018310088242031064,
+       0.030437112160071243
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.41939030845071473,
+     "ci95": [
+      0.41398563262003396,
+      0.42453815924948857
+     ]
+    },
+    "pooled": {
+     "value": 0.460695285268758,
+     "ci95": [
+      0.4556336309097397,
+      0.4659721741978194
+     ]
+    },
+    "ece10": {
+     "value": 0.23718133953314777,
+     "ci95": [
+      0.23187095713442177,
+      0.2426139569718991
+     ]
+    },
+    "brier": {
+     "value": 0.7062783525623612,
+     "ci95": [
+      0.7007133062507216,
+      0.7118937163066069
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.007852220294979007,
+      "ci95": [
+       0.000755835626555975,
+       0.014765409615065148
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.006925180112201612,
+      "ci95": [
+       -0.01413110354474692,
+       6.960151261320705e-05
+      ],
+      "excludes_0": false
+     },
+     "crivo-68m": {
+      "diff": -0.018990972067285283,
+      "ci95": [
+       -0.025634485453229394,
+       -0.011980846670597619
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.020539879991906596,
+      "ci95": [
+       -0.0275091132195089,
+       -0.01386362887738302
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.05279250503688926,
+      "ci95": [
+       -0.059462584726411104,
+       -0.04611641728459672
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.00808231475316984,
+      "ci95": [
+       0.0007916093124400837,
+       0.014997615521077827
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.4868386035772602,
+     "ci95": [
+      0.47906656181873214,
+      0.4948450209498319
+     ]
+    },
+    "pooled": {
+     "value": 0.4803314047040296,
+     "ci95": [
+      0.47107440954734264,
+      0.4891371837333375
+     ]
+    },
+    "ece10": {
+     "value": 0.2498585959919539,
+     "ci95": [
+      0.2419010641803005,
+      0.25753635341667336
+     ]
+    },
+    "brier": {
+     "value": 0.6604717257463995,
+     "ci95": [
+      0.6505155577777182,
+      0.6706699219237051
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.02365657917177527,
+      "ci95": [
+       0.013819942524639016,
+       0.033515161082622875
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.007744448014547545,
+      "ci95": [
+       -0.01708211238696529,
+       0.0022880577473192096
+      ],
+      "excludes_0": false
+     },
+     "crivo-68m": {
+      "diff": -0.03784084558838213,
+      "ci95": [
+       -0.047535309259966865,
+       -0.028178161323575784
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.06444987135750174,
+      "ci95": [
+       -0.07412855112611617,
+       -0.054459475090370434
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.1041407968027605,
+      "ci95": [
+       -0.11391211779773575,
+       -0.09409504203761856
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.05926144502697761,
+      "ci95": [
+       0.0485651438303558,
+       0.06963414020518181
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "gliclass-instruct-large": {
+   "label": "GLiClass-instruct large",
+   "unanswered_questions": 1424,
+   "all": {
+    "macro": {
+     "value": 0.3943368880307927,
+     "ci95": [
+      0.3902099862693494,
+      0.3985544787218128
+     ]
+    },
+    "pooled": {
+     "value": 0.5010093796778224,
+     "ci95": [
+      0.49740653720557715,
+      0.5045794534704539
+     ]
+    },
+    "ece10": {
+     "value": 0.3333133263844961,
+     "ci95": [
+      0.3291129678244835,
+      0.3375638273058721
+     ]
+    },
+    "brier": {
+     "value": 0.847202485684126,
+     "ci95": [
+      0.8408010819162907,
+      0.8532758657195861
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.03350981157223226,
+      "ci95": [
+       -0.039092960272392306,
+       -0.027692305131635606
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.05353677833072096,
+      "ci95": [
+       -0.05933639261921028,
+       -0.04788487971199811
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.07129644574435745,
+      "ci95": [
+       -0.07673073500312616,
+       -0.06522841411366768
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.08075907509355723,
+      "ci95": [
+       -0.08649612644017043,
+       -0.07483044734973811
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.11536063710704814,
+      "ci95": [
+       -0.12102747203727376,
+       -0.10967862269454334
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.02210873667287977,
+      "ci95": [
+       -0.02792837494860122,
+       -0.016046599694087726
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.3919169422689577,
+     "ci95": [
+      0.38659217367791426,
+      0.39682960989656774
+     ]
+    },
+    "pooled": {
+     "value": 0.43503485598972663,
+     "ci95": [
+      0.43012893994499746,
+      0.43994425194914666
+     ]
+    },
+    "ece10": {
+     "value": 0.3418098435736804,
+     "ci95": [
+      0.33687919231546337,
+      0.3472529726836344
+     ]
+    },
+    "brier": {
+     "value": 0.864167314668595,
+     "ci95": [
+      0.8563335255531984,
+      0.8723407094329325
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.019621145886778046,
+      "ci95": [
+       -0.026630407390819937,
+       -0.01287920607484424
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.034398546293958665,
+      "ci95": [
+       -0.04154439885766417,
+       -0.027561453346950565
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.046464338249042336,
+      "ci95": [
+       -0.05309672206288244,
+       -0.039409278826266145
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.04801324617366365,
+      "ci95": [
+       -0.05492184387430295,
+       -0.041281001476635534
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.08026587121864631,
+      "ci95": [
+       -0.08724526718662722,
+       -0.07342909321588093
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.019391051428587214,
+      "ci95": [
+       -0.026630471646181115,
+       -0.012029604297695574
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.39958010384810166,
+     "ci95": [
+      0.39274197716802783,
+      0.4066811984139368
+     ]
+    },
+    "pooled": {
+     "value": 0.5995070012667328,
+     "ci95": [
+      0.5950700143830302,
+      0.604503220066123
+     ]
+    },
+    "ece10": {
+     "value": 0.3149042058079296,
+     "ci95": [
+      0.30754103671322286,
+      0.32178259357119454
+     ]
+    },
+    "brier": {
+     "value": 0.8104453562177771,
+     "ci95": [
+      0.7996532387321562,
+      0.8205592272666238
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.06360192055738328,
+      "ci95": [
+       -0.0731076231156157,
+       -0.053633260749545525
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.0950029477437061,
+      "ci95": [
+       -0.10540163806072192,
+       -0.08462579565113706
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.1250993453175407,
+      "ci95": [
+       -0.1349451560865921,
+       -0.11469867671486925
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.1517083710866603,
+      "ci95": [
+       -0.16211076925015344,
+       -0.14197270668392306
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.19139929653191906,
+      "ci95": [
+       -0.2014090594083929,
+       -0.18109598410551472
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.027997054702180946,
+      "ci95": [
+       -0.038038044643531894,
+       -0.018440175641786488
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "gliclass-instruct-base": {
+   "label": "GLiClass-instruct base",
+   "unanswered_questions": 1424,
+   "all": {
+    "macro": {
+     "value": 0.3923767943104505,
+     "ci95": [
+      0.38838978473054303,
+      0.3964073206976872
+     ]
+    },
+    "pooled": {
+     "value": 0.4980018402296167,
+     "ci95": [
+      0.4944984285125964,
+      0.5013863885544219
+     ]
+    },
+    "ece10": {
+     "value": 0.45498056789227714,
+     "ci95": [
+      0.45097079246329214,
+      0.4590638765218333
+     ]
+    },
+    "brier": {
+     "value": 0.9797189146108258,
+     "ci95": [
+      0.9724013834726969,
+      0.9869565466866945
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.03546990529257443,
+      "ci95": [
+       -0.04130400498193956,
+       -0.029720543549421302
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.05549687205106313,
+      "ci95": [
+       -0.06146067673186788,
+       -0.04969723495452878
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.07325653946469962,
+      "ci95": [
+       -0.0788376038177478,
+       -0.06769057619766496
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.0827191688138994,
+      "ci95": [
+       -0.08868272494764246,
+       -0.07697263122103078
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.11732073082739031,
+      "ci95": [
+       -0.12296320451734481,
+       -0.11173545777639982
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.02406883039322194,
+      "ci95": [
+       -0.02991877819043573,
+       -0.01834270327833981
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.39143976284147,
+     "ci95": [
+      0.38646943278439283,
+      0.3966512660691261
+     ]
+    },
+    "pooled": {
+     "value": 0.4282012474775271,
+     "ci95": [
+      0.4231411260625222,
+      0.4329501795511192
+     ]
+    },
+    "ece10": {
+     "value": 0.45411812034547144,
+     "ci95": [
+      0.44879498112685073,
+      0.4591523641868433
+     ]
+    },
+    "brier": {
+     "value": 0.9865230610782842,
+     "ci95": [
+      0.9774753541833332,
+      0.9951420131262881
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.020098325314265753,
+      "ci95": [
+       -0.02673370331543446,
+       -0.013256151821510052
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.03487572572144637,
+      "ci95": [
+       -0.04208293346320404,
+       -0.028160797415518433
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.04694151767653004,
+      "ci95": [
+       -0.05385775750049592,
+       -0.039966272683146925
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.048490425601151355,
+      "ci95": [
+       -0.05532937702902958,
+       -0.04156399892944926
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.08074305064613402,
+      "ci95": [
+       -0.08774116958180465,
+       -0.07404696687760244
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.01986823085607492,
+      "ci95": [
+       -0.02707198515822292,
+       -0.012797764391472028
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.39440702915990844,
+     "ci95": [
+      0.3872590988817458,
+      0.40171552961412543
+     ]
+    },
+    "pooled": {
+     "value": 0.6022116470950735,
+     "ci95": [
+      0.5976215730845786,
+      0.6069979211049608
+     ]
+    },
+    "ece10": {
+     "value": 0.45684920424369424,
+     "ci95": [
+      0.4494930308028748,
+      0.464041102902389
+     ]
+    },
+    "brier": {
+     "value": 0.9649765972646657,
+     "ci95": [
+      0.9523245453334686,
+      0.9773867508058436
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.06877499524557651,
+      "ci95": [
+       -0.07867498502459,
+       -0.058940528049112685
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.10017602243189933,
+      "ci95": [
+       -0.11106470331398699,
+       -0.0895214982561756
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.1302724200057339,
+      "ci95": [
+       -0.14002243983590243,
+       -0.11995655867760123
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.15688144577485352,
+      "ci95": [
+       -0.16725291511347815,
+       -0.14715194023625983
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.19657237122011229,
+      "ci95": [
+       -0.20671075514554593,
+       -0.18667233466936875
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.03317012939037417,
+      "ci95": [
+       -0.04353600134186842,
+       -0.02321216005318739
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "mbi-large": {
+   "label": "ModernBERT-Large-Instruct",
+   "unanswered_questions": 2595,
+   "all": {
+    "macro": {
+     "value": 0.40479629189901867,
+     "ci95": [
+      0.40043082355253934,
+      0.40884666674893655
+     ]
+    },
+    "pooled": {
+     "value": 0.42328027795707046,
+     "ci95": [
+      0.41878306642329177,
+      0.42772454665472276
+     ]
+    },
+    "ece10": {
+     "value": 0.15335034644232515,
+     "ci95": [
+      0.14933637017203727,
+      0.1576538800845785
+     ]
+    },
+    "brier": {
+     "value": 0.6402483023117325,
+     "ci95": [
+      0.6368912714026996,
+      0.6437741146839784
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.023050407704006293,
+      "ci95": [
+       -0.029282529128447022,
+       -0.016832425820838756
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.04307737446249499,
+      "ci95": [
+       -0.049310575357225134,
+       -0.03730114977888403
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.06083704187613148,
+      "ci95": [
+       -0.06681375738746699,
+       -0.054874260152981184
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.07029967122533126,
+      "ci95": [
+       -0.07663487830758917,
+       -0.06426840124334203
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.10490123323882217,
+      "ci95": [
+       -0.1111856739608858,
+       -0.09853264897121278
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.0116493328046538,
+      "ci95": [
+       -0.017363570536041602,
+       -0.005860465749634576
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.39295050309005497,
+     "ci95": [
+      0.3878775642457679,
+      0.39799792681567214
+     ]
+    },
+    "pooled": {
+     "value": 0.4151073197578426,
+     "ci95": [
+      0.410287292245269,
+      0.41994971292795275
+     ]
+    },
+    "ece10": {
+     "value": 0.15847515472392013,
+     "ci95": [
+      0.15352281199382006,
+      0.163534008076557
+     ]
+    },
+    "brier": {
+     "value": 0.6534870668010981,
+     "ci95": [
+      0.6497089979760207,
+      0.6576638941706832
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.018587585065680756,
+      "ci95": [
+       -0.026263229891413713,
+       -0.01090761505326863
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.033364985472861375,
+      "ci95": [
+       -0.040397715918666366,
+       -0.026482722334410798
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.045430777427945046,
+      "ci95": [
+       -0.05246954220890512,
+       -0.038223192680550785
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.04697968535256636,
+      "ci95": [
+       -0.054183905088739874,
+       -0.039650152212953996
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.07923231039754902,
+      "ci95": [
+       -0.08672548605793497,
+       -0.07137959089227934
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.018357490607489924,
+      "ci95": [
+       -0.024921385867564275,
+       -0.011763321566449656
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.43046216765177325,
+     "ci95": [
+      0.4225816865145889,
+      0.4379951322047565
+     ]
+    },
+    "pooled": {
+     "value": 0.43548221438597695,
+     "ci95": [
+      0.4270366015798993,
+      0.44397393861395085
+     ]
+    },
+    "ece10": {
+     "value": 0.14224659516553478,
+     "ci95": [
+      0.13482986948007641,
+      0.15010578310112058
+     ]
+    },
+    "brier": {
+     "value": 0.6115643125847734,
+     "ci95": [
+      0.6048446123858877,
+      0.618690958031578
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.032719856753711696,
+      "ci95": [
+       -0.04328076308536829,
+       -0.022344518003462127
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.06412088394003451,
+      "ci95": [
+       -0.07499904860615474,
+       -0.05324842998716006
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.0942172815138691,
+      "ci95": [
+       -0.10555401053672367,
+       -0.08391326163699468
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.12082630728298871,
+      "ci95": [
+       -0.13220168032461654,
+       -0.11023889697629587
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.16051723272824747,
+      "ci95": [
+       -0.17186329389311253,
+       -0.1505085123425119
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": 0.002885009101490643,
+      "ci95": [
+       -0.008754489654245398,
+       0.0138217248992141
+      ],
+      "excludes_0": false
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "unimc-235m": {
+   "label": "UniMC ALBERT-235M (en)",
+   "unanswered_questions": 0,
+   "all": {
+    "macro": {
+     "value": 0.3707670016702887,
+     "ci95": [
+      0.3665987337934306,
+      0.3747907702076564
+     ]
+    },
+    "pooled": {
+     "value": 0.3471442108298886,
+     "ci95": [
+      0.3435844904601301,
+      0.35081258737699683
+     ]
+    },
+    "ece10": {
+     "value": 0.27606827240596027,
+     "ci95": [
+      0.27205126462356227,
+      0.2803563762838449
+     ]
+    },
+    "brier": {
+     "value": 0.8000063126689125,
+     "ci95": [
+      0.7947700511310922,
+      0.8054467208277473
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.05707969793273626,
+      "ci95": [
+       -0.0633553532957131,
+       -0.05068440984932287
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.07710666469122496,
+      "ci95": [
+       -0.0831083517162996,
+       -0.07129616962586427
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.09486633210486145,
+      "ci95": [
+       -0.10079625623902601,
+       -0.08907538872596979
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.10432896145406123,
+      "ci95": [
+       -0.11041130578589307,
+       -0.09809174041993
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.13893052346755214,
+      "ci95": [
+       -0.14508807697042006,
+       -0.13296030921693827
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.04567862303338377,
+      "ci95": [
+       -0.0508893844101332,
+       -0.040381768051244146
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.374234886533269,
+     "ci95": [
+      0.36917632031933584,
+      0.37907719447673904
+     ]
+    },
+    "pooled": {
+     "value": 0.3962117042744451,
+     "ci95": [
+      0.3910948653647094,
+      0.4013665864349433
+     ]
+    },
+    "ece10": {
+     "value": 0.2730470675462879,
+     "ci95": [
+      0.2682328920473635,
+      0.278261649995548
+     ]
+    },
+    "brier": {
+     "value": 0.809487129349278,
+     "ci95": [
+      0.8028605852688385,
+      0.8162689080996527
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.03730320162246675,
+      "ci95": [
+       -0.04495631969910862,
+       -0.029708924761017056
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.05208060202964737,
+      "ci95": [
+       -0.05928019517144905,
+       -0.04526568647596402
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.06414639398473104,
+      "ci95": [
+       -0.07126125631417503,
+       -0.05696790622542726
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.06569530190935235,
+      "ci95": [
+       -0.07326174528049521,
+       -0.058362236035056386
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.09794792695433502,
+      "ci95": [
+       -0.1052689327647693,
+       -0.09051693963877037
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.03707310716427592,
+      "ci95": [
+       -0.04364702492798191,
+       -0.030688375996994092
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.3632532511338314,
+     "ci95": [
+      0.3561368159514474,
+      0.37057659721688063
+     ]
+    },
+    "pooled": {
+     "value": 0.2738881851484132,
+     "ci95": [
+      0.26867107292971487,
+      0.27884971396005465
+     ]
+    },
+    "ece10": {
+     "value": 0.28261421626858685,
+     "ci95": [
+      0.2752412763876373,
+      0.2897571352094406
+     ]
+    },
+    "brier": {
+     "value": 0.7794645431947873,
+     "ci95": [
+      0.7704664146808127,
+      0.788659824332593
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.09992877327165356,
+      "ci95": [
+       -0.11052986177254723,
+       -0.08905803450989755
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.13132980045797638,
+      "ci95": [
+       -0.1420713995348198,
+       -0.12108137989234044
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.16142619803181096,
+      "ci95": [
+       -0.17249663133521229,
+       -0.1504665780295661
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.18803522380093057,
+      "ci95": [
+       -0.1993417553554467,
+       -0.17689548041922876
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.22772614924618934,
+      "ci95": [
+       -0.23842757964954403,
+       -0.2170930145623605
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.06432390741645122,
+      "ci95": [
+       -0.07385042839008907,
+       -0.05484460611621632
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "nli-deberta-v3-large-zs2-win": {
+   "label": "DeBERTa-v3-large zs-v2, windows",
+   "unanswered_questions": 170,
+   "all": {
+    "macro": {
+     "value": 0.4138637146634999,
+     "ci95": [
+      0.409554333464559,
+      0.41793589235779677
+     ]
+    },
+    "pooled": {
+     "value": 0.44315201120617437,
+     "ci95": [
+      0.4389548936413313,
+      0.44696388197402853
+     ]
+    },
+    "ece10": {
+     "value": 0.08301462692968128,
+     "ci95": [
+      0.07927033840290794,
+      0.08751017565391547
+     ]
+    },
+    "brier": {
+     "value": 0.6265934156788115,
+     "ci95": [
+      0.623970428990075,
+      0.6293239793141402
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.013982984939525045,
+      "ci95": [
+       -0.020257204589172764,
+       -0.008010459452468904
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.03400995169801374,
+      "ci95": [
+       -0.03994522888863919,
+       -0.028279675939480133
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.051769619111650234,
+      "ci95": [
+       -0.05766609697066082,
+       -0.045934364580333994
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.061232248460850014,
+      "ci95": [
+       -0.06721402152065008,
+       -0.05520047065723921
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.09583381047434092,
+      "ci95": [
+       -0.10204304090774717,
+       -0.09005363657466459
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.0025819100401725525,
+      "ci95": [
+       -0.004678768415746345,
+       -0.0004729627756676375
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.4077210920032644,
+     "ci95": [
+      0.40273936702866436,
+      0.41279006887272973
+     ]
+    },
+    "pooled": {
+     "value": 0.47594478077416985,
+     "ci95": [
+      0.4709453606732854,
+      0.4810206945429063
+     ]
+    },
+    "ece10": {
+     "value": 0.08458275213802041,
+     "ci95": [
+      0.07980799701410117,
+      0.0898068119695879
+     ]
+    },
+    "brier": {
+     "value": 0.6343203604055776,
+     "ci95": [
+      0.631407267126138,
+      0.6373815174453754
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.0038169961524713303,
+      "ci95": [
+       -0.011262743120389742,
+       0.0032469780432702834
+      ],
+      "excludes_0": false
+     },
+     "crivo-32m": {
+      "diff": -0.01859439655965195,
+      "ci95": [
+       -0.025836629473993306,
+       -0.011705730081113667
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.03066018851473562,
+      "ci95": [
+       -0.03754253416098765,
+       -0.023889003812269362
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.03220909643935693,
+      "ci95": [
+       -0.03951195032002885,
+       -0.02497696475282527
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.0644617214843396,
+      "ci95": [
+       -0.07132670186992554,
+       -0.057406607506361805
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.0035869016942804977,
+      "ci95": [
+       -0.006515189559331641,
+       -0.0008274879575038353
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.42717273042734355,
+     "ci95": [
+      0.41997118951974305,
+      0.43477136265822425
+     ]
+    },
+    "pooled": {
+     "value": 0.39419357047485365,
+     "ci95": [
+      0.3877662974549507,
+      0.40024000222778017
+     ]
+    },
+    "ece10": {
+     "value": 0.08714036572426022,
+     "ci95": [
+      0.07963139366535667,
+      0.09469907301264474
+     ]
+    },
+    "brier": {
+     "value": 0.6098517021041518,
+     "ci95": [
+      0.6049540720023415,
+      0.6147579705129425
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.0360092939781414,
+      "ci95": [
+       -0.04649906926559573,
+       -0.025602221511486806
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.06741032116446422,
+      "ci95": [
+       -0.07805086080253777,
+       -0.056498723836091044
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.0975067187382988,
+      "ci95": [
+       -0.10795080663450642,
+       -0.08688130388761404
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.12411574450741841,
+      "ci95": [
+       -0.13501742310075585,
+       -0.11296692542197
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.16380666995267718,
+      "ci95": [
+       -0.1744124299741321,
+       -0.1536714035136575
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.00040442812293906005,
+      "ci95": [
+       -0.002486698445779462,
+       0.0017914162577182928
+      ],
+      "excludes_0": false
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "nli-bart-large-mnli-win": {
+   "label": "BART-large-MNLI, windows",
+   "unanswered_questions": 89,
+   "all": {
+    "macro": {
+     "value": 0.37339686084658963,
+     "ci95": [
+      0.3693793430936459,
+      0.3773110679755327
+     ]
+    },
+    "pooled": {
+     "value": 0.40252962907013473,
+     "ci95": [
+      0.3985866886989923,
+      0.40627263912852696
+     ]
+    },
+    "ece10": {
+     "value": 0.13325722467288026,
+     "ci95": [
+      0.128964203593049,
+      0.13730548680478113
+     ]
+    },
+    "brier": {
+     "value": 0.6656776903534103,
+     "ci95": [
+      0.6630165126848727,
+      0.6683781626354699
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.05444983875643533,
+      "ci95": [
+       -0.06015856591264555,
+       -0.04892467693165625
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.07447680551492403,
+      "ci95": [
+       -0.08029769721248242,
+       -0.06879504346279434
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.09223647292856052,
+      "ci95": [
+       -0.09793102442659654,
+       -0.08672882706525054
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.1016991022777603,
+      "ci95": [
+       -0.10756627266514975,
+       -0.09560865166143333
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.1363006642912512,
+      "ci95": [
+       -0.14215917476114223,
+       -0.13074619923106545
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.04304876385708284,
+      "ci95": [
+       -0.04834127608644134,
+       -0.03783339262264098
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": {
+      "diff": 0.0008925761481209937,
+      "ci95": [
+       -0.000629100889096594,
+       0.002426044414885621
+      ],
+      "excludes_0": false
+     },
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.3729651077313939,
+     "ci95": [
+      0.367992909918608,
+      0.3778874316582359
+     ]
+    },
+    "pooled": {
+     "value": 0.4297605943863511,
+     "ci95": [
+      0.4247743336035286,
+      0.43442645277030983
+     ]
+    },
+    "ece10": {
+     "value": 0.1202309854232533,
+     "ci95": [
+      0.11533873078616648,
+      0.1255145782650003
+     ]
+    },
+    "brier": {
+     "value": 0.6607004609028979,
+     "ci95": [
+      0.6578101465502844,
+      0.663754041817614
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.03857298042434182,
+      "ci95": [
+       -0.04568204293180842,
+       -0.03165183757872127
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.05335038083152244,
+      "ci95": [
+       -0.06057550035326537,
+       -0.04662045323767045
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.06541617278660611,
+      "ci95": [
+       -0.07228857518206937,
+       -0.058546760111135895
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.06696508071122742,
+      "ci95": [
+       -0.07405491739466193,
+       -0.059754697124221
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.09921770575621008,
+      "ci95": [
+       -0.10655525911360467,
+       -0.09208543737518227
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.038342885966150986,
+      "ci95": [
+       -0.04487768238071944,
+       -0.03188927111719897
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": {
+      "diff": 0.0013353553255836537,
+      "ci95": [
+       -0.0007102871956641055,
+       0.003478110166773412
+      ],
+      "excludes_0": false
+     },
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.37433232592951377,
+     "ci95": [
+      0.36693430826547824,
+      0.38114834190676783
+     ]
+    },
+    "pooled": {
+     "value": 0.36187476462734086,
+     "ci95": [
+      0.3556918001965915,
+      0.3682492554460881
+     ]
+    },
+    "ece10": {
+     "value": 0.15861693456614895,
+     "ci95": [
+      0.1516337039495025,
+      0.16568993387217137
+     ]
+    },
+    "brier": {
+     "value": 0.6764616874961872,
+     "ci95": [
+      0.6711004850241945,
+      0.6821527024303298
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.08884969847597118,
+      "ci95": [
+       -0.09921828499638481,
+       -0.07874738173331765
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.120250725662294,
+      "ci95": [
+       -0.13085852206599682,
+       -0.11052510673908084
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.1503471232361286,
+      "ci95": [
+       -0.16030520211154045,
+       -0.14048989548408528
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.1769561490052482,
+      "ci95": [
+       -0.18717846312298114,
+       -0.16610634515869008
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.21664707445050696,
+      "ci95": [
+       -0.22701150844693643,
+       -0.20636327567212315
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.053244832620768845,
+      "ci95": [
+       -0.06245354990240544,
+       -0.04444875259099114
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": {
+      "diff": -6.677873638127885e-05,
+      "ci95": [
+       -0.00166851348139498,
+       0.0014774438218406111
+      ],
+      "excludes_0": false
+     },
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "chat-gemma-3-1b-k2": {
+   "label": "Gemma-3-1B-it chat, 2 orders",
+   "unanswered_questions": 659,
+   "all": {
+    "macro": {
+     "value": 0.35883276690901317,
+     "ci95": [
+      0.3544863105766169,
+      0.36299746012405704
+     ]
+    },
+    "pooled": {
+     "value": 0.356729884504992,
+     "ci95": [
+      0.3530359857394058,
+      0.36047345843217676
+     ]
+    },
+    "ece10": {
+     "value": 0.36811962378590646,
+     "ci95": [
+      0.3638513852582932,
+      0.37270860710742354
+     ]
+    },
+    "brier": {
+     "value": 0.951254290236105,
+     "ci95": [
+      0.9445368517246675,
+      0.9579369252386882
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.06901393269401179,
+      "ci95": [
+       -0.07516768268847211,
+       -0.06282774071462216
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.08904089945250049,
+      "ci95": [
+       -0.09503836947911652,
+       -0.08319856118797565
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.10680056686613698,
+      "ci95": [
+       -0.11279107897606581,
+       -0.10091504417727956
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.11626319621533676,
+      "ci95": [
+       -0.12255807368124148,
+       -0.11002142036845831
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.15086475822882767,
+      "ci95": [
+       -0.15720711351561906,
+       -0.14485987690404398
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.0576128577946593,
+      "ci95": [
+       -0.06336257666889315,
+       -0.051885624190770495
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": {
+      "diff": 0.015774663918083687,
+      "ci95": [
+       0.011400900100393609,
+       0.020085024265365167
+      ],
+      "excludes_0": true
+     }
+    }
+   },
+   "unseen": {
+    "macro": {
+     "value": 0.36171007101074115,
+     "ci95": [
+      0.35650416809450525,
+      0.3666597796963937
+     ]
+    },
+    "pooled": {
+     "value": 0.4020133920381581,
+     "ci95": [
+      0.39697157475741995,
+      0.40685151086170823
+     ]
+    },
+    "ece10": {
+     "value": 0.36649467720004536,
+     "ci95": [
+      0.36133376898298314,
+      0.3720188473582702
+     ]
+    },
+    "brier": {
+     "value": 0.9532630294346954,
+     "ci95": [
+      0.9451741724342166,
+      0.961464950795674
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.049828017144994574,
+      "ci95": [
+       -0.05734771324989511,
+       -0.04235993235768752
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.06460541755217519,
+      "ci95": [
+       -0.07183895870909368,
+       -0.057814074354322814
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.07667120950725886,
+      "ci95": [
+       -0.08422635635547011,
+       -0.06930660160161525
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.07822011743188018,
+      "ci95": [
+       -0.08593930673027965,
+       -0.07054900788131463
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.11047274247686284,
+      "ci95": [
+       -0.11810478937518293,
+       -0.10283074880640511
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.04959792268680374,
+      "ci95": [
+       -0.056767084647897585,
+       -0.042859523250966855
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": {
+      "diff": 0.01755730067595679,
+      "ci95": [
+       0.012719201929773055,
+       0.0226027712308899
+      ],
+      "excludes_0": true
+     }
+    }
+   },
+   "seen": {
+    "macro": {
+     "value": 0.35259860802193604,
+     "ci95": [
+      0.3449744778477189,
+      0.35956337162171437
+     ]
+    },
+    "pooled": {
+     "value": 0.28912321544729364,
+     "ci95": [
+      0.28288412651068434,
+      0.2954760919605872
+     ]
+    },
+    "ece10": {
+     "value": 0.37164034138860674,
+     "ci95": [
+      0.3641242044632843,
+      0.37943285237057517
+     ]
+    },
+    "brier": {
+     "value": 0.9469020219724924,
+     "ci95": [
+      0.9360622176128379,
+      0.9585581021380238
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.1105834163835489,
+      "ci95": [
+       -0.1213483643563595,
+       -0.10032329495897918
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.14198444356987172,
+      "ci95": [
+       -0.1527183806554668,
+       -0.13184285063801204
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.1720808411437063,
+      "ci95": [
+       -0.18350773254399436,
+       -0.16125632129553752
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.19868986691282592,
+      "ci95": [
+       -0.2105711082566996,
+       -0.1880851121037077
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.23838079235808468,
+      "ci95": [
+       -0.2491857493073563,
+       -0.22778767241761277
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.07497855052834657,
+      "ci95": [
+       -0.08537199962322749,
+       -0.06537537207945375
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": {
+      "diff": 0.011912284276025475,
+      "ci95": [
+       0.003869720129321451,
+       0.01962974453031582
+      ],
+      "excludes_0": true
+     }
+    }
+   }
+  }
+ },
+ "btzsc": {
+  "bekko-17m": {
+   "label": "Bekko v0 17M",
+   "unanswered_questions": 0,
+   "all22": {
+    "macro": {
+     "value": 0.524868045733724,
+     "ci95": [
+      0.5210709177771364,
+      0.5277743730800522
+     ]
+    },
+    "pooled": {
+     "value": 0.5857528230140999,
+     "ci95": [
+      0.5825007484427438,
+      0.5888375844218041
+     ]
+    },
+    "ece10": {
+     "value": 0.057509364010683316,
+     "ci95": [
+      0.054407118739637106,
+      0.06106514269124251
+     ]
+    },
+    "brier": {
+     "value": 0.5255575470363343,
+     "ci95": [
+      0.5225281826298256,
+      0.5285031419228262
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.011928166599506795,
+      "ci95": [
+       0.007778942761933653,
+       0.016127215604461904
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.07785406084499347,
+      "ci95": [
+       -0.08197721688262236,
+       -0.07362780431037474
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.14237817120141638,
+      "ci95": [
+       -0.14679515178177976,
+       -0.13779331579744483
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.14635326508438695,
+      "ci95": [
+       -0.15082744656978064,
+       -0.14192379364169178
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.17437498657582662,
+      "ci95": [
+       -0.1791277029612753,
+       -0.16949252821831942
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.2752442315395197,
+      "ci95": [
+       -0.2797508585349966,
+       -0.2710912905377878
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen4": {
+    "macro": {
+     "value": 0.45358384387392964,
+     "ci95": [
+      0.44565298558229294,
+      0.45985633187189073
+     ]
+    },
+    "pooled": {
+     "value": 0.46995896165972356,
+     "ci95": [
+      0.4629370843500966,
+      0.4764614391440345
+     ]
+    },
+    "ece10": {
+     "value": 0.04326053592080544,
+     "ci95": [
+      0.03720576665368852,
+      0.050244105478438966
+     ]
+    },
+    "brier": {
+     "value": 0.6215235438844384,
+     "ci95": [
+      0.6171909947905917,
+      0.625985333083674
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.015225441910656445,
+      "ci95": [
+       -0.023827655492525576,
+       -0.006299647894296558
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.060642371129910944,
+      "ci95": [
+       -0.06885537541924466,
+       -0.0523458347234934
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.09978321097835813,
+      "ci95": [
+       -0.10883453337345625,
+       -0.09045873033980889
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.11061819966687542,
+      "ci95": [
+       -0.12030468278009741,
+       -0.10074628009791958
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.18237192255122486,
+      "ci95": [
+       -0.19177661793778372,
+       -0.17279268991610322
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.29023282465632344,
+      "ci95": [
+       -0.30064116231237764,
+       -0.2794503289447076
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen18": {
+    "macro": {
+     "value": 0.5407089794803449,
+     "ci95": [
+      0.5364130269668728,
+      0.5441175533631311
+     ]
+    },
+    "pooled": {
+     "value": 0.6114847922039615,
+     "ci95": [
+      0.6078342262282784,
+      0.6150311168683885
+     ]
+    },
+    "ece10": {
+     "value": 0.059932011820187696,
+     "ci95": [
+      0.05642036936573476,
+      0.06382898147050048
+     ]
+    },
+    "brier": {
+     "value": 0.5042317699589778,
+     "ci95": [
+      0.5006038989805142,
+      0.5076950315118554
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.017962301823987503,
+      "ci95": [
+       0.013236419701408,
+       0.022736928500033456
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.08167888078167851,
+      "ci95": [
+       -0.08636435850437077,
+       -0.07697587904024668
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.1518437179176515,
+      "ci95": [
+       -0.15698405140397967,
+       -0.14680696835649654
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.15429439073272277,
+      "ci95": [
+       -0.15943501282241304,
+       -0.14924032897866188
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.17259788969240486,
+      "ci95": [
+       -0.17804241602570609,
+       -0.16690532765266067
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.2719134330691192,
+      "ci95": [
+       -0.276801474105207,
+       -0.26730496931103326
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "bekko-68m": {
+   "label": "Bekko v0 68M",
+   "unanswered_questions": 0,
+   "all22": {
+    "macro": {
+     "value": 0.6642490539902197,
+     "ci95": [
+      0.6602092792646104,
+      0.6672725419481064
+     ]
+    },
+    "pooled": {
+     "value": 0.7062343263545444,
+     "ci95": [
+      0.702930852281692,
+      0.7092585469081185
+     ]
+    },
+    "ece10": {
+     "value": 0.016110072328665258,
+     "ci95": [
+      0.013966886015671337,
+      0.019687160593730525
+     ]
+    },
+    "brier": {
+     "value": 0.40068264238707824,
+     "ci95": [
+      0.39742882975185595,
+      0.4040323447651803
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.15130917485600248,
+      "ci95": [
+       0.14703223250603378,
+       0.15560648734546134
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.06152694741150222,
+      "ci95": [
+       0.057541282081676616,
+       0.0656497986556651
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.002997162944920695,
+      "ci95": [
+       -0.006728611746269963,
+       0.0007932479893804828
+      ],
+      "excludes_0": false
+     },
+     "crivo-150m": {
+      "diff": -0.0069722568278912656,
+      "ci95": [
+       -0.010807817921668942,
+       -0.0029680502165408823
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.03499397831933093,
+      "ci95": [
+       -0.03932689045611501,
+       -0.03044532357380389
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.13586322328302403,
+      "ci95": [
+       -0.14021102100400984,
+       -0.13177034456642514
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen4": {
+    "macro": {
+     "value": 0.5099021680099433,
+     "ci95": [
+      0.5019733286686109,
+      0.5165223572971244
+     ]
+    },
+    "pooled": {
+     "value": 0.5689658591662634,
+     "ci95": [
+      0.5621690562499588,
+      0.5760483079577433
+     ]
+    },
+    "ece10": {
+     "value": 0.07831897478626985,
+     "ci95": [
+      0.07272783622263142,
+      0.0852105295714445
+     ]
+    },
+    "brier": {
+     "value": 0.5545837893416287,
+     "ci95": [
+      0.5486789766689292,
+      0.5607214656331057
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.041092882225357175,
+      "ci95": [
+       0.03244684599922693,
+       0.04990508569826396
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.004324046993897324,
+      "ci95": [
+       -0.013004318475697007,
+       0.0039463623814443545
+      ],
+      "excludes_0": false
+     },
+     "crivo-68m": {
+      "diff": -0.04346488684234451,
+      "ci95": [
+       -0.05066376684985355,
+       -0.03592154580119407
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.054299875530861796,
+      "ci95": [
+       -0.06163226394713856,
+       -0.04627833709404511
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.12605359841521124,
+      "ci95": [
+       -0.134186137620405,
+       -0.11773724587763308
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.23391450052030982,
+      "ci95": [
+       -0.24357182835120908,
+       -0.2238791129914338
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen18": {
+    "macro": {
+     "value": 0.6985483619858367,
+     "ci95": [
+      0.6941877498277061,
+      0.7021523165652126
+     ]
+    },
+    "pooled": {
+     "value": 0.7367384301741624,
+     "ci95": [
+      0.7332299423363521,
+      0.740176765960247
+     ]
+    },
+    "ece10": {
+     "value": 0.030187504169092123,
+     "ci95": [
+      0.027039292439406816,
+      0.03378680374843794
+     ]
+    },
+    "brier": {
+     "value": 0.36648238750828926,
+     "ci95": [
+      0.36273801350889395,
+      0.37019595312620357
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.1758016843294793,
+      "ci95": [
+       0.17105930054199725,
+       0.18078301192187982
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.07616050172381328,
+      "ci95": [
+       0.07172041918068506,
+       0.08103507546644512
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": 0.005995664587840288,
+      "ci95": [
+       0.0015339469601904543,
+       0.010235190858497828
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": 0.003544991772769013,
+      "ci95": [
+       -0.0009660260989116373,
+       0.008010540873377329
+      ],
+      "excludes_0": false
+     },
+     "crivo-400m": {
+      "diff": -0.014758507186913072,
+      "ci95": [
+       -0.01993897849570835,
+       -0.009616526452252952
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.1140740505636274,
+      "ci95": [
+       -0.11892748555607416,
+       -0.10962955583219508
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "bekko-400m": {
+   "label": "Bekko v0 400M",
+   "unanswered_questions": 0,
+   "all22": {
+    "macro": {
+     "value": 0.7196441538331642,
+     "ci95": [
+      0.7155167170146521,
+      0.7224446550940169
+     ]
+    },
+    "pooled": {
+     "value": 0.7578837415975229,
+     "ci95": [
+      0.7549236485509527,
+      0.7607418695680492
+     ]
+    },
+    "ece10": {
+     "value": 0.0333377146750652,
+     "ci95": [
+      0.03067029364418389,
+      0.03617824655926496
+     ]
+    },
+    "brier": {
+     "value": 0.3358741063225626,
+     "ci95": [
+      0.3326967290515973,
+      0.3389757067314617
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.20670427469894692,
+      "ci95": [
+       0.20256265800882134,
+       0.21078485100819044
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.11692204725444666,
+      "ci95": [
+       0.11299234077415309,
+       0.12096787703572268
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": 0.052397936898023745,
+      "ci95": [
+       0.048470045593301765,
+       0.056295300479422286
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": 0.048422843015053174,
+      "ci95": [
+       0.04468066950519982,
+       0.052104473094431676
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": 0.020401121523613508,
+      "ci95": [
+       0.01649730271747813,
+       0.02431052241103238
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.08046812344007959,
+      "ci95": [
+       -0.08424547484185926,
+       -0.07677775881361769
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen4": {
+    "macro": {
+     "value": 0.5783023976493128,
+     "ci95": [
+      0.5687943955412328,
+      0.5856164008299689
+     ]
+    },
+    "pooled": {
+     "value": 0.6400801729123244,
+     "ci95": [
+      0.632957340845205,
+      0.6469039720400064
+     ]
+    },
+    "ece10": {
+     "value": 0.12611667432422022,
+     "ci95": [
+      0.11940289337556576,
+      0.13271153075307968
+     ]
+    },
+    "brier": {
+     "value": 0.50066031110781,
+     "ci95": [
+      0.4943647597000548,
+      0.5071564241403046
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.10949311186472671,
+      "ci95": [
+       0.09968886474134397,
+       0.11921267763448674
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.06407618264547221,
+      "ci95": [
+       0.05429592921314088,
+       0.07316975090091227
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": 0.02493534279702503,
+      "ci95": [
+       0.016308108790511092,
+       0.03312243058462053
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": 0.01410035410850774,
+      "ci95": [
+       0.006420535456520793,
+       0.02207406100968621
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.05765336877584171,
+      "ci95": [
+       -0.06510869830261654,
+       -0.050319303025758315
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.16551427088094028,
+      "ci95": [
+       -0.174657004001528,
+       -0.15570024843130967
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen18": {
+    "macro": {
+     "value": 0.7510534329851312,
+     "ci95": [
+      0.7465396719939247,
+      0.7544183106916184
+     ]
+    },
+    "pooled": {
+     "value": 0.7840623124164559,
+     "ci95": [
+      0.7807668807839524,
+      0.7872820239870516
+     ]
+    },
+    "ece10": {
+     "value": 0.01681567172710415,
+     "ci95": [
+      0.0147354543451143,
+      0.020458655117688924
+     ]
+    },
+    "brier": {
+     "value": 0.2992549497036187,
+     "ci95": [
+      0.2957062119436031,
+      0.3027807605732393
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.22830675532877376,
+      "ci95": [
+       0.2236677045600812,
+       0.23296592937641078
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.12866557272310775,
+      "ci95": [
+       0.1242867039168178,
+       0.13324786539440295
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": 0.058500735587134756,
+      "ci95": [
+       0.05419052989045276,
+       0.06291821813202522
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": 0.05605006277206348,
+      "ci95": [
+       0.05170324067144618,
+       0.060173859447350236
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": 0.037746563812381395,
+      "ci95": [
+       0.03319664118406838,
+       0.042203883609494064
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.06156897956433294,
+      "ci95": [
+       -0.06564537140219656,
+       -0.05749316914497447
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "dinah-1": {
+   "label": "Dinah-1 (150M + experts)",
+   "unanswered_questions": 2,
+   "all22": {
+    "macro": {
+     "value": 0.6123137624824293,
+     "ci95": [
+      0.6084723818497085,
+      0.615158390842721
+     ]
+    },
+    "pooled": {
+     "value": 0.6512315451291962,
+     "ci95": [
+      0.6480974615310625,
+      0.6542626931225827
+     ]
+    },
+    "ece10": {
+     "value": 0.16205328917434728,
+     "ci95": [
+      0.1592429969261885,
+      0.1651517372913875
+     ]
+    },
+    "brier": {
+     "value": 0.5122689344831507,
+     "ci95": [
+      0.5077191982555913,
+      0.5169432638491972
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.09937388334821207,
+      "ci95": [
+       0.09535756605893347,
+       0.10353423539872317
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.009591655903711804,
+      "ci95": [
+       0.0057404175077699965,
+       0.013384339729020594
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.05493245445271111,
+      "ci95": [
+       -0.05853890227183729,
+       -0.05113237063078147
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.05890754833568168,
+      "ci95": [
+       -0.062499679954601886,
+       -0.0549245889731856
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.08692926982712135,
+      "ci95": [
+       -0.09093249068310137,
+       -0.08263049135544852
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.18779851479081444,
+      "ci95": [
+       -0.19169597939827362,
+       -0.18385981772792145
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen4": {
+    "macro": {
+     "value": 0.5523090130492255,
+     "ci95": [
+      0.5434053175673466,
+      0.5598710445561077
+     ]
+    },
+    "pooled": {
+     "value": 0.5564411907736336,
+     "ci95": [
+      0.5489334120261319,
+      0.5635842066784748
+     ]
+    },
+    "ece10": {
+     "value": 0.1893805913849129,
+     "ci95": [
+      0.18267433648231596,
+      0.19623221855653386
+     ]
+    },
+    "brier": {
+     "value": 0.6181889028130758,
+     "ci95": [
+      0.6091477936974874,
+      0.6275276163976434
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.08349972726463945,
+      "ci95": [
+       0.0748422547067877,
+       0.09321684446500089
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.03808279804538495,
+      "ci95": [
+       0.02979284607610765,
+       0.04735695394479831
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.0010580418030622374,
+      "ci95": [
+       -0.009116341652512586,
+       0.007941064098343147
+      ],
+      "excludes_0": false
+     },
+     "crivo-150m": {
+      "diff": -0.011893030491579526,
+      "ci95": [
+       -0.019712300198946126,
+       -0.0028165066818327173
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.08364675337592897,
+      "ci95": [
+       -0.09239356581170975,
+       -0.07417966874908902
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.19150765548102755,
+      "ci95": [
+       -0.20107059536257463,
+       -0.18117413570080004
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen18": {
+    "macro": {
+     "value": 0.6256481512453632,
+     "ci95": [
+      0.6216372923435124,
+      0.6289027626417968
+     ]
+    },
+    "pooled": {
+     "value": 0.6722960683193212,
+     "ci95": [
+      0.6689474510167268,
+      0.6758268644277559
+     ]
+    },
+    "ece10": {
+     "value": 0.15598055534977612,
+     "ci95": [
+      0.1528508450696795,
+      0.15939946048381895
+     ]
+    },
+    "brier": {
+     "value": 0.4887311637431673,
+     "ci95": [
+      0.48354494099802364,
+      0.49409977811450906
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.10290147358900581,
+      "ci95": [
+       0.09829049747770145,
+       0.1075953762929515
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": 0.0032602909833397975,
+      "ci95": [
+       -0.000778073696902936,
+       0.00752350431703985
+      ],
+      "excludes_0": false
+     },
+     "crivo-68m": {
+      "diff": -0.06690454615263319,
+      "ci95": [
+       -0.07097616283582059,
+       -0.06275397259665105
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.06935521896770447,
+      "ci95": [
+       -0.07357612690519073,
+       -0.06511886050198813
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.08765871792738655,
+      "ci95": [
+       -0.09234155219437169,
+       -0.08287284684024954
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.18697426130410089,
+      "ci95": [
+       -0.1913955330041997,
+       -0.1828117669028061
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "gliclass-instruct-large": {
+   "label": "GLiClass-instruct large",
+   "unanswered_questions": 20098,
+   "all22": {
+    "macro": {
+     "value": 0.5329579628349491,
+     "ci95": [
+      0.5295071096690642,
+      0.5360415730224618
+     ]
+    },
+    "pooled": {
+     "value": 0.5793416803912127,
+     "ci95": [
+      0.576382934001122,
+      0.581941214962958
+     ]
+    },
+    "ece10": {
+     "value": 0.1389544099161957,
+     "ci95": [
+      0.13637838444791195,
+      0.14184830918435848
+     ]
+    },
+    "brier": {
+     "value": 0.5442261337126888,
+     "ci95": [
+      0.539776267597122,
+      0.5490226170335911
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.02001808370073188,
+      "ci95": [
+       0.015969715684289607,
+       0.02516132574518226
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.06976414374376838,
+      "ci95": [
+       -0.07366975193380007,
+       -0.0650774617905542
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.1342882541001913,
+      "ci95": [
+       -0.13823930009790605,
+       -0.12949970182959458
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.13826334798316187,
+      "ci95": [
+       -0.14218401440095912,
+       -0.1333232372688265
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.16628506947460153,
+      "ci95": [
+       -0.1702349307437546,
+       -0.16141819772383284
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.2671543144382946,
+      "ci95": [
+       -0.2709680505579767,
+       -0.26258028062694116
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen4": {
+    "macro": {
+     "value": 0.338544949316378,
+     "ci95": [
+      0.3334228840320436,
+      0.3437264033454809
+     ]
+    },
+    "pooled": {
+     "value": 0.37719130178196875,
+     "ci95": [
+      0.37204598568177,
+      0.3823106044004325
+     ]
+    },
+    "ece10": {
+     "value": 0.18774871175218252,
+     "ci95": [
+      0.18266787310793126,
+      0.1927702621894712
+     ]
+    },
+    "brier": {
+     "value": 0.7594656812804419,
+     "ci95": [
+      0.7528233393268698,
+      0.7666011174468882
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.13026433646820806,
+      "ci95": [
+       -0.13822676522841204,
+       -0.12087914323078407
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.17568126568746256,
+      "ci95": [
+       -0.18337699799654428,
+       -0.1665528343013017
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.21482210553590975,
+      "ci95": [
+       -0.22284319588790613,
+       -0.20497443138325655
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.22565709422442704,
+      "ci95": [
+       -0.2339077665489236,
+       -0.21440614067898203
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.2974108171087765,
+      "ci95": [
+       -0.305298321573916,
+       -0.2870785772285216
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.40527171921387506,
+      "ci95": [
+       -0.4144361235236375,
+       -0.39397718266218296
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen18": {
+    "macro": {
+     "value": 0.576160854727965,
+     "ci95": [
+      0.572104685919553,
+      0.5799090118132683
+     ]
+    },
+    "pooled": {
+     "value": 0.6242639867488224,
+     "ci95": [
+      0.6208477885256006,
+      0.6273191482005107
+     ]
+    },
+    "ece10": {
+     "value": 0.1281112317304233,
+     "ci95": [
+      0.1250216741476138,
+      0.13137769326916532
+     ]
+    },
+    "brier": {
+     "value": 0.4963951231420769,
+     "ci95": [
+      0.491063748036314,
+      0.5020918157211571
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.05341417707160756,
+      "ci95": [
+       0.048750452150642366,
+       0.05923676135666696
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.04622700553405845,
+      "ci95": [
+       -0.05086890258536657,
+       -0.040993291824467065
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.11639184267003144,
+      "ci95": [
+       -0.12106097892538292,
+       -0.1109719688736374
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.11884251548510272,
+      "ci95": [
+       -0.12342192412839209,
+       -0.11356110005053467
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.1371460144447848,
+      "ci95": [
+       -0.14190467445944935,
+       -0.13166844693079321
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.23646155782149914,
+      "ci95": [
+       -0.24086717225620685,
+       -0.23175569771850948
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "gliclass-instruct-base": {
+   "label": "GLiClass-instruct base",
+   "unanswered_questions": 20098,
+   "all22": {
+    "macro": {
+     "value": 0.5189631701122935,
+     "ci95": [
+      0.5154839535673434,
+      0.5220053967225956
+     ]
+    },
+    "pooled": {
+     "value": 0.5748794776300586,
+     "ci95": [
+      0.5718897038295406,
+      0.5778688651238274
+     ]
+    },
+    "ece10": {
+     "value": 0.19543483099091513,
+     "ci95": [
+      0.19243025364224212,
+      0.19847145390204726
+     ]
+    },
+    "brier": {
+     "value": 0.6162175974278256,
+     "ci95": [
+      0.6112097337095695,
+      0.6212265003704875
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.006023290978076301,
+      "ci95": [
+       0.0019508128384024403,
+       0.010738734417738278
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.08375893646642396,
+      "ci95": [
+       -0.0878769613172844,
+       -0.07911622958147482
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.14828304682284688,
+      "ci95": [
+       -0.1520614266578523,
+       -0.1435048775323952
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.15225814070581745,
+      "ci95": [
+       -0.15616031028414867,
+       -0.14744195445033834
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.1802798621972571,
+      "ci95": [
+       -0.18453482858791442,
+       -0.17518513262620006
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.2811491071609502,
+      "ci95": [
+       -0.285000698341164,
+       -0.2766612450097484
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen4": {
+    "macro": {
+     "value": 0.37707542756028156,
+     "ci95": [
+      0.3687420144399892,
+      0.38455420186319245
+     ]
+    },
+    "pooled": {
+     "value": 0.42566101001652384,
+     "ci95": [
+      0.41885187918660527,
+      0.43249611404996524
+     ]
+    },
+    "ece10": {
+     "value": 0.22919922474179363,
+     "ci95": [
+      0.22292658877149146,
+      0.2362268905230053
+     ]
+    },
+    "brier": {
+     "value": 0.8155117113256397,
+     "ci95": [
+      0.806247753127398,
+      0.8249281126114553
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.09173385822430452,
+      "ci95": [
+       -0.10110021745146765,
+       -0.0821259470425913
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.13715078744355902,
+      "ci95": [
+       -0.14593468255546344,
+       -0.12781745732638514
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.1762916272920062,
+      "ci95": [
+       -0.18556508286184847,
+       -0.16657980442875084
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.1871266159805235,
+      "ci95": [
+       -0.1964790828256684,
+       -0.1766420660006545
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.25888033886487294,
+      "ci95": [
+       -0.2686265766071981,
+       -0.24828555361969035
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.3667412409699715,
+      "ci95": [
+       -0.37773671667276515,
+       -0.35558654247807847
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen18": {
+    "macro": {
+     "value": 0.5504937795682961,
+     "ci95": [
+      0.5466428456418466,
+      0.5537339110374003
+     ]
+    },
+    "pooled": {
+     "value": 0.608039137099733,
+     "ci95": [
+      0.6044867566112263,
+      0.6114075323135791
+     ]
+    },
+    "ece10": {
+     "value": 0.18912027479090082,
+     "ci95": [
+      0.18574791788194892,
+      0.19266231933742875
+     ]
+    },
+    "brier": {
+     "value": 0.5719300165616447,
+     "ci95": [
+      0.566229301355827,
+      0.5779171517497225
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.027747101911938743,
+      "ci95": [
+       0.0231518732393719,
+       0.033076971429048876
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.07189408069372727,
+      "ci95": [
+       -0.07650132497648265,
+       -0.06675758097000868
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.14205891782970026,
+      "ci95": [
+       -0.1463248191546116,
+       -0.13682168083405308
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.14450959064477154,
+      "ci95": [
+       -0.1488942730679322,
+       -0.1393550221435345
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.16281308960445362,
+      "ci95": [
+       -0.16763716575254284,
+       -0.15736942020517725
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.26212863298116795,
+      "ci95": [
+       -0.26611128885943797,
+       -0.2574125401963867
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "mbi-large": {
+   "label": "ModernBERT-Large-Instruct",
+   "unanswered_questions": 6056,
+   "all22": {
+    "macro": {
+     "value": 0.5333832796387011,
+     "ci95": [
+      0.5302978040012906,
+      0.5361516756666824
+     ]
+    },
+    "pooled": {
+     "value": 0.5677484602630116,
+     "ci95": [
+      0.5651021701883541,
+      0.5704315171222996
+     ]
+    },
+    "ece10": {
+     "value": 0.039720918935041725,
+     "ci95": [
+      0.03664723821435836,
+      0.04276299483601866
+     ]
+    },
+    "brier": {
+     "value": 0.5396468650672872,
+     "ci95": [
+      0.5374817531044394,
+      0.5418989787341502
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.0204434005044839,
+      "ci95": [
+       0.016542342387107452,
+       0.025237856769823312
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.06933882694001636,
+      "ci95": [
+       -0.0730748724846047,
+       -0.06477339489504898
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.13386293729643928,
+      "ci95": [
+       -0.1373896208592573,
+       -0.1294534183313795
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.13783803117940985,
+      "ci95": [
+       -0.141384702274308,
+       -0.1334253558985944
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.16585975267084951,
+      "ci95": [
+       -0.16960145995264767,
+       -0.161233048026174
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.2667289976345426,
+      "ci95": [
+       -0.2701641308241793,
+       -0.262686427912917
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen4": {
+    "macro": {
+     "value": 0.4295403363333845,
+     "ci95": [
+      0.4232378806433903,
+      0.43489736170314797
+     ]
+    },
+    "pooled": {
+     "value": 0.46674962256575203,
+     "ci95": [
+      0.4610865859507116,
+      0.4726002426236922
+     ]
+    },
+    "ece10": {
+     "value": 0.1354206570560816,
+     "ci95": [
+      0.12991838394076194,
+      0.14064807001994692
+     ]
+    },
+    "brier": {
+     "value": 0.6541797500232494,
+     "ci95": [
+      0.648636325167804,
+      0.659762774218165
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.039268949451201574,
+      "ci95": [
+       -0.047381587686639276,
+       -0.030355979649997363
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.08468587867045607,
+      "ci95": [
+       -0.0922844087615555,
+       -0.07659071340729394
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.12382671851890326,
+      "ci95": [
+       -0.13154359324755815,
+       -0.11527845839420127
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.13466170720742054,
+      "ci95": [
+       -0.14310547162503534,
+       -0.1254127157993408
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.20641543009177,
+      "ci95": [
+       -0.2147403145673355,
+       -0.19755163884781618
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.31427633219686857,
+      "ci95": [
+       -0.3237733941133452,
+       -0.3039458165791615
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen18": {
+    "macro": {
+     "value": 0.5564594892621048,
+     "ci95": [
+      0.5529494401964656,
+      0.5596861824294475
+     ]
+    },
+    "pooled": {
+     "value": 0.5901926464179583,
+     "ci95": [
+      0.5871969633482458,
+      0.5932774792241257
+     ]
+    },
+    "ece10": {
+     "value": 0.044951269232985896,
+     "ci95": [
+      0.04182190719951629,
+      0.048222342842479865
+     ]
+    },
+    "brier": {
+     "value": 0.5141951128548512,
+     "ci95": [
+      0.5117749120131053,
+      0.5165802648599922
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.03371281160574735,
+      "ci95": [
+       0.029255711834106368,
+       0.038974119983550805
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.06592837099991866,
+      "ci95": [
+       -0.07012598133770288,
+       -0.0609995822996379
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.13609320813589165,
+      "ci95": [
+       -0.14004903956339465,
+       -0.13106272082374035
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.13854388095096293,
+      "ci95": [
+       -0.1425633064356556,
+       -0.13372065881040576
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.156847379910645,
+      "ci95": [
+       -0.16137566428493702,
+       -0.15168339460921312
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.25616292328735935,
+      "ci95": [
+       -0.2599020853811507,
+       -0.2519004389752557
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "unimc-235m": {
+   "label": "UniMC ALBERT-235M (en)",
+   "unanswered_questions": 0,
+   "all22": {
+    "macro": {
+     "value": 0.5576590829030069,
+     "ci95": [
+      0.5542920642640969,
+      0.5604357995127576
+     ]
+    },
+    "pooled": {
+     "value": 0.6112158575339522,
+     "ci95": [
+      0.6085407342849447,
+      0.6143574625256661
+     ]
+    },
+    "ece10": {
+     "value": 0.06005926158317346,
+     "ci95": [
+      0.05713352397727986,
+      0.0629590690637219
+     ]
+    },
+    "brier": {
+     "value": 0.4847485750100527,
+     "ci95": [
+      0.4820592419318699,
+      0.4873159163829919
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.044719203768789684,
+      "ci95": [
+       0.04092666766141173,
+       0.04929814690139522
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.04506302367571058,
+      "ci95": [
+       -0.04865156782794755,
+       -0.04076048264802701
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.10958713403213349,
+      "ci95": [
+       -0.11326202475567615,
+       -0.10518687448518987
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.11356222791510406,
+      "ci95": [
+       -0.11715592378110126,
+       -0.10912838371868555
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.14158394940654373,
+      "ci95": [
+       -0.14538772397067942,
+       -0.13701774142957632
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.24245319437023682,
+      "ci95": [
+       -0.24602025951583348,
+       -0.23825105897993468
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "unseen4": {
+    "macro": {
+     "value": 0.4851261554125188,
+     "ci95": [
+      0.47744910269188456,
+      0.49211958149036583
+     ]
+    },
+    "pooled": {
+     "value": 0.5290984654994618,
+     "ci95": [
+      0.5224637558595446,
+      0.5356609477546229
+     ]
+    },
+    "ece10": {
+     "value": 0.1086026622195536,
+     "ci95": [
+      0.10218772826708421,
+      0.11509276330062658
+     ]
+    },
+    "brier": {
+     "value": 0.5839137727128383,
+     "ci95": [
+      0.5808157375721188,
+      0.5872564798619551
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.016316869627932717,
+      "ci95": [
+       0.006672211927761444,
+       0.027539889654664012
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.02910005959132178,
+      "ci95": [
+       -0.038434144838304846,
+       -0.01914184178360085
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.06824089943976896,
+      "ci95": [
+       -0.07740497687286728,
+       -0.05732259955317546
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.07907588812828625,
+      "ci95": [
+       -0.08795115845839123,
+       -0.06760827169802809
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.1508296110126357,
+      "ci95": [
+       -0.16023263435636598,
+       -0.13925923973461082
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.2586905131177343,
+      "ci95": [
+       -0.2689311307995278,
+       -0.24643644992717453
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   },
+   "seen18": {
+    "macro": {
+     "value": 0.5737775112342264,
+     "ci95": [
+      0.5701345217164668,
+      0.5769245785082788
+     ]
+    },
+    "pooled": {
+     "value": 0.6294641668749501,
+     "ci95": [
+      0.6263682552724615,
+      0.6328684971973096
+     ]
+    },
+    "ece10": {
+     "value": 0.04854042090184172,
+     "ci95": [
+      0.045143138688306446,
+      0.051596293623095535
+     ]
+    },
+    "brier": {
+     "value": 0.4627118644094337,
+     "ci95": [
+      0.45958192488895633,
+      0.46579707639524387
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": 0.05103083357786897,
+      "ci95": [
+       0.04675650706214075,
+       0.05616822352826456
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.04861034902779704,
+      "ci95": [
+       -0.05278929844521724,
+       -0.043638648543355654
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.11877518616377003,
+      "ci95": [
+       -0.12291653748077855,
+       -0.11395174117818943
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.1212258589788413,
+      "ci95": [
+       -0.12544599805809717,
+       -0.11666166847571575
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.1395293579385234,
+      "ci95": [
+       -0.14387657936137618,
+       -0.1346934372923929
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.23884490131523772,
+      "ci95": [
+       -0.2427868655566669,
+       -0.23429679018186292
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": null
+    }
+   }
+  },
+  "chat-gemma-3-1b-k2": {
+   "label": "Gemma-3-1B-it chat, 2 orders",
+   "unanswered_questions": 0,
+   "all22": {
+    "macro": {
+     "value": 0.4798744260954029,
+     "ci95": [
+      0.47663798954216907,
+      0.48268433451202936
+     ]
+    },
+    "pooled": {
+     "value": 0.5178980400372082,
+     "ci95": [
+      0.5149247108186208,
+      0.5208176825425442
+     ]
+    },
+    "ece10": {
+     "value": 0.21637132161312722,
+     "ci95": [
+      0.21349659268135335,
+      0.219628762295491
+     ]
+    },
+    "brier": {
+     "value": 0.704076890212467,
+     "ci95": [
+      0.6994501214739808,
+      0.7087245991865534
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.03306545303881436,
+      "ci95": [
+       -0.03680593328453178,
+       -0.028393216256775725
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.12284768048331463,
+      "ci95": [
+       -0.12632164907358653,
+       -0.11829560186141962
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.18737179083973754,
+      "ci95": [
+       -0.19088193529730402,
+       -0.18293621348735245
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.1913468847227081,
+      "ci95": [
+       -0.19509288588246107,
+       -0.18669724993724038
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.21936860621414778,
+      "ci95": [
+       -0.2235091832952121,
+       -0.21437733397297523
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.32023785117784087,
+      "ci95": [
+       -0.3238521106723656,
+       -0.3159495366304227
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": {
+      "diff": 0.10939803113778773,
+      "ci95": [
+       0.10612388964995746,
+       0.11272295924995177
+      ],
+      "excludes_0": true
+     }
+    }
+   },
+   "unseen4": {
+    "macro": {
+     "value": 0.3457798939968973,
+     "ci95": [
+      0.3412902332604243,
+      0.35058907617173435
+     ]
+    },
+    "pooled": {
+     "value": 0.4172191091484635,
+     "ci95": [
+      0.4117135145172116,
+      0.4229239383202092
+     ]
+    },
+    "ece10": {
+     "value": 0.2037566845658125,
+     "ci95": [
+      0.19775256157118634,
+      0.20900196082342265
+     ]
+    },
+    "brier": {
+     "value": 0.8005344351113484,
+     "ci95": [
+      0.7946972661463096,
+      0.8063347909164287
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.12302939178768879,
+      "ci95": [
+       -0.13114930294205884,
+       -0.11329948473290834
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.1684463210069433,
+      "ci95": [
+       -0.17540369701974823,
+       -0.15973286055172745
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.20758716085539047,
+      "ci95": [
+       -0.21502656594440495,
+       -0.1976331562304234
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.21842214954390776,
+      "ci95": [
+       -0.2264035929578303,
+       -0.20745982718002368
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.2901758724282572,
+      "ci95": [
+       -0.29776871431334684,
+       -0.2800641795179638
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.3980367745333558,
+      "ci95": [
+       -0.407058629007747,
+       -0.3862469889829902
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": {
+      "diff": 0.08063089829995473,
+      "ci95": [
+       0.07544248389718018,
+       0.08624706734468977
+      ],
+      "excludes_0": true
+     }
+    }
+   },
+   "seen18": {
+    "macro": {
+     "value": 0.5096732110061818,
+     "ci95": [
+      0.5059079392005048,
+      0.5130380675505943
+     ]
+    },
+    "pooled": {
+     "value": 0.5402711357902626,
+     "ci95": [
+      0.5369029829948458,
+      0.5434603511720902
+     ]
+    },
+    "ece10": {
+     "value": 0.21880769756891263,
+     "ci95": [
+      0.21592456881575178,
+      0.22258114104655052
+     ]
+    },
+    "brier": {
+     "value": 0.6826418802349378,
+     "ci95": [
+      0.6771513481766772,
+      0.6880136368406142
+     ]
+    },
+    "vs": {
+     "crivo-17m": {
+      "diff": -0.013073466650175614,
+      "ci95": [
+       -0.01747129217787815,
+       -0.007923067365844699
+      ],
+      "excludes_0": true
+     },
+     "crivo-32m": {
+      "diff": -0.11271464925584163,
+      "ci95": [
+       -0.11669681234507413,
+       -0.10781358690374208
+      ],
+      "excludes_0": true
+     },
+     "crivo-68m": {
+      "diff": -0.18287948639181462,
+      "ci95": [
+       -0.18696324962162883,
+       -0.17797295578715613
+      ],
+      "excludes_0": true
+     },
+     "crivo-150m": {
+      "diff": -0.1853301592068859,
+      "ci95": [
+       -0.18968053393238277,
+       -0.1803065327514792
+      ],
+      "excludes_0": true
+     },
+     "crivo-400m": {
+      "diff": -0.20363365816656798,
+      "ci95": [
+       -0.20851480155138355,
+       -0.19831365197756493
+      ],
+      "excludes_0": true
+     },
+     "nli-deberta-v3-large-zs2": {
+      "diff": -0.3029492015432823,
+      "ci95": [
+       -0.307104813740816,
+       -0.29834271301403675
+      ],
+      "excludes_0": true
+     },
+     "nli-bart-large-mnli": null,
+     "letter-gemma-3-1b": {
+      "diff": 0.11579072732397272,
+      "ci95": [
+       0.11198818254019383,
+       0.1196126699648995
+      ],
+      "excludes_0": true
+     }
+    }
+   }
+  }
+ }
+}

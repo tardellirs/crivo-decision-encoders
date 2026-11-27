@@ -1,0 +1,80 @@
+{
+ "engine": "peropt:/home/ubuntu/.cache/huggingface/hub/models--tardellirs--crivo-32m-per-option-ablation/snapshots/f72f9cf2cff9c57f66ad173c9f9b3aecc5d77d50/seed0",
+ "requests": 1000,
+ "questions": 1386,
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "runs": [
+  {
+   "pass": 0,
+   "batch": 1,
+   "seconds": 60.143,
+   "req_per_s": 16.62692426569075,
+   "q_per_s": 23.04491703224738,
+   "unsupported": 0,
+   "peak_mem_gb": 2.25046443939209
+  },
+  {
+   "pass": 0,
+   "batch": 8,
+   "seconds": 55.177,
+   "req_per_s": 18.12339800608859,
+   "q_per_s": 25.119029636438782,
+   "unsupported": 0,
+   "peak_mem_gb": 2.25046443939209
+  },
+  {
+   "pass": 0,
+   "batch": 32,
+   "seconds": 54.471,
+   "req_per_s": 18.35850612286407,
+   "q_per_s": 25.444889486289604,
+   "unsupported": 0,
+   "peak_mem_gb": 2.25046443939209
+  },
+  {
+   "pass": 0,
+   "batch": 128,
+   "seconds": 52.691,
+   "req_per_s": 18.978403891157633,
+   "q_per_s": 26.30406779314448,
+   "unsupported": 0,
+   "peak_mem_gb": 2.25046443939209
+  },
+  {
+   "pass": 1,
+   "batch": 128,
+   "seconds": 52.668,
+   "req_per_s": 18.986904455794075,
+   "q_per_s": 26.31584957573059,
+   "unsupported": 0,
+   "peak_mem_gb": 2.25046443939209
+  },
+  {
+   "pass": 1,
+   "batch": 32,
+   "seconds": 54.003,
+   "req_per_s": 18.517431126955184,
+   "q_per_s": 25.665159541959888,
+   "unsupported": 0,
+   "peak_mem_gb": 2.25046443939209
+  },
+  {
+   "pass": 1,
+   "batch": 8,
+   "seconds": 55.6,
+   "req_per_s": 17.98549538918709,
+   "q_per_s": 24.927896609413306,
+   "unsupported": 0,
+   "peak_mem_gb": 2.25046443939209
+  },
+  {
+   "pass": 1,
+   "batch": 1,
+   "seconds": 60.319,
+   "req_per_s": 16.578445081529253,
+   "q_per_s": 22.977724882999546,
+   "unsupported": 0,
+   "peak_mem_gb": 2.25046443939209
+  }
+ ]
+}

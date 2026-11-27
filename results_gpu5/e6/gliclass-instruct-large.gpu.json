@@ -1,0 +1,20 @@
+{
+ "engine": "gliclass:knowledgator/gliclass-instruct-large-v1.0@len1024",
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "threads": 30,
+ "requests": 1000,
+ "timed": 920,
+ "unsupported": 80,
+ "load_s": 5.6,
+ "median_ms": 43.651697000314016,
+ "p95_ms": 56.85961900599068,
+ "mean_ms": 56.06776403796887,
+ "throughput_req_s": 17.670192336094335,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 2750.9921875,
+ "cpu_model": "AMD EPYC 7J13 64-Core Processor",
+ "peak_alloc_mb": 12331.9443359375,
+ "peak_reserved_mb": 13078.0
+}

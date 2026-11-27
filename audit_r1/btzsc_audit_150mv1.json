@@ -1,0 +1,760 @@
+{
+ "train_files": [
+  "mix_v1.train.jsonl.gz",
+  "mix_v2c.train.jsonl.gz",
+  "mix_v3.train.jsonl.gz",
+  "mix_v1.dev.jsonl.gz",
+  "mix_v2c.dev.jsonl.gz",
+  "mix_v3.dev.jsonl.gz"
+ ],
+ "n_targets": 172501,
+ "per_dataset": {
+  "amazonpolarity": {
+   "n": 10000,
+   "short": 0,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "imdb": {
+   "n": 10000,
+   "short": 0,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "appreviews": {
+   "n": 4000,
+   "short": 2,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "yelpreviews": {
+   "n": 10000,
+   "short": 55,
+   "short_exact": 8,
+   "exact": 0,
+   "substr": 1,
+   "c80": 0,
+   "c50": 0,
+   "any": 1,
+   "examples": [
+    {
+     "id": 9816,
+     "text": "it has everything you need.",
+     "kind": "substr",
+     "src": "pub/esci",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "pub/esci": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 1
+   }
+  },
+  "rottentomatoes": {
+   "n": 1066,
+   "short": 34,
+   "short_exact": 1,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "financialphrasebank": {
+   "n": 690,
+   "short": 5,
+   "short_exact": 1,
+   "exact": 0,
+   "substr": 1,
+   "c80": 0,
+   "c50": 0,
+   "any": 1,
+   "examples": [
+    {
+     "id": 469,
+     "text": "Financial details were not disclosed .",
+     "kind": "substr",
+     "src": "bekko/laya__ag_news",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/laya__ag_news": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 1
+   }
+  },
+  "emotiondair": {
+   "n": 2000,
+   "short": 35,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 2,
+   "c80": 0,
+   "c50": 0,
+   "any": 2,
+   "examples": [
+    {
+     "id": 695,
+     "text": "i am feeling so happy",
+     "kind": "substr",
+     "src": "extra/bfcl-glaive",
+     "file": "mix_v2c.train.jsonl.gz"
+    },
+    {
+     "id": 913,
+     "text": "i woke up feeling fine",
+     "kind": "substr",
+     "src": "bekko/helpsteer3",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "extra/bfcl-glaive": 1,
+    "bekko/helpsteer3": 1
+   },
+   "files": {
+    "mix_v2c.train.jsonl.gz": 1,
+    "mix_v1.train.jsonl.gz": 1
+   }
+  },
+  "empathetic": {
+   "n": 2542,
+   "short": 0,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "banking77": {
+   "n": 3080,
+   "short": 73,
+   "short_exact": 3,
+   "exact": 20,
+   "substr": 117,
+   "c80": 34,
+   "c50": 112,
+   "any": 164,
+   "examples": [
+    {
+     "id": 3,
+     "text": "I am missing a refund.",
+     "kind": "substr",
+     "src": "bekko/banking77",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 5,
+     "text": "Still waiting on a refund.",
+     "kind": "substr",
+     "src": "pub/banking77",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 36,
+     "text": "How long does it take for a refund?",
+     "kind": "contain 1.00",
+     "src": "pub/banking77",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 53,
+     "text": "What is the process for activating my card?",
+     "kind": "contain 1.00",
+     "src": "pub/banking77",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 101,
+     "text": "What is the minimum age?",
+     "kind": "substr",
+     "src": "bekko/aqua_rat",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "pub/banking77": 101,
+    "bekko/banking77": 46,
+    "bekko/minds14": 7,
+    "pub/clinc150": 6,
+    "bekko/aqua_rat": 1,
+    "bekko/clinc": 1,
+    "bekko/bitext": 1,
+    "bekko/hwu64": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 163,
+    "mix_v1.dev.jsonl.gz": 1
+   }
+  },
+  "biasframes_intent": {
+   "n": 3648,
+   "short": 22,
+   "short_exact": 1,
+   "exact": 1,
+   "substr": 1,
+   "c80": 1,
+   "c50": 2,
+   "any": 2,
+   "examples": [
+    {
+     "id": 1135,
+     "text": "What are you doing here?",
+     "kind": "substr",
+     "src": "bekko/aegis2",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 3171,
+     "text": "Why do so many filthy wetback half-breed spic savages live in #LosAngeles? None of them have any right at all to be here.",
+     "kind": "exact",
+     "src": "bekko/measuring_hate",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/aegis2": 1,
+    "bekko/measuring_hate": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 2
+   }
+  },
+  "massive": {
+   "n": 2974,
+   "short": 678,
+   "short_exact": 56,
+   "exact": 16,
+   "substr": 73,
+   "c80": 17,
+   "c50": 34,
+   "any": 104,
+   "examples": [
+    {
+     "id": 27,
+     "text": "is my alarm set for tomorrow morning",
+     "kind": "substr",
+     "src": "bekko/massive",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 91,
+     "text": "set an alarm at six am",
+     "kind": "substr",
+     "src": "bekko/hwu64",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 100,
+     "text": "please turn the volume down",
+     "kind": "substr",
+     "src": "bekko/ethics",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 147,
+     "text": "i can't hear you",
+     "kind": "substr",
+     "src": "pub/newyorker",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 189,
+     "text": "do i have anything planned",
+     "kind": "substr",
+     "src": "bekko/massive",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/massive": 34,
+    "bekko/hwu64": 20,
+    "pub/clinc150": 19,
+    "pub/when2call": 5,
+    "bekko/mtop": 4,
+    "bekko/oasst1": 4,
+    "bekko/sgd": 3,
+    "bekko/clinc": 3,
+    "bekko/ethics": 2,
+    "bekko/hh_rlhf": 2
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 102,
+    "mix_v2c.train.jsonl.gz": 2
+   }
+  },
+  "agnews": {
+   "n": 7600,
+   "short": 0,
+   "short_exact": 0,
+   "exact": 1,
+   "substr": 0,
+   "c80": 45,
+   "c50": 150,
+   "any": 45,
+   "examples": [
+    {
+     "id": 270,
+     "text": "Kmart and Sears announce merger Kmart Holding Corp and Sears, Roebuck and Co said Wednesday that they are merging to form a new retail company called Sears Holdings Corp that will be the US #39; third",
+     "kind": "contain 0.87",
+     "src": "bekko/agnews",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 308,
+     "text": "Parts pinch shuts down Ford plant Workers at the Ford plant in Hapeville are getting a second unexpected day off during the dog days of summer. The company has stopped assembly-line production at the ",
+     "kind": "contain 0.85",
+     "src": "bekko/synthetic_relevance__agnews",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 441,
+     "text": "Japan probe claims Citigroup trio Three top Citigroup Inc. executives, including Vice Chairman Deryck Maughan, are leaving the financial services giant in the wake of a scandal at its Japanese private",
+     "kind": "contain 0.81",
+     "src": "bekko/laya__ag_news",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 527,
+     "text": "Interest rates to mark time AUSTRALIAN home owners can breathe a sigh of relief: stable interest rates are predicted well into next year. The Reserve Bank issued a glowing report card on the Australia",
+     "kind": "contain 0.84",
+     "src": "bekko/synthetic_relevance__agnews",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 580,
+     "text": "Cocoa Price Off, Ivory Coast Shot to Bits (Reuters) Reuters - World cocoa prices rose from intraday\\lows, but exports from the Ivory Coast, the key global\\supplier, remain on hold after mob violence a",
+     "kind": "contain 0.80",
+     "src": "bekko/laya__ag_news",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/laya__ag_news": 18,
+    "bekko/synthetic_relevance__agnews": 15,
+    "bekko/agnews": 12
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 45
+   }
+  },
+  "yahootopics": {
+   "n": 45002,
+   "short": 4,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 3,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "trueteacher": {
+   "n": 8955,
+   "short": 0,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "manifesto": {
+   "n": 17018,
+   "short": 17,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 1,
+   "c80": 3,
+   "c50": 6,
+   "any": 4,
+   "examples": [
+    {
+     "id": 6552,
+     "text": "We welcome the emergence of a strong, peaceful, and prosperous China. The democratic development of China is crucial to that future.",
+     "kind": "contain 1.00",
+     "src": "bekko/laya__phishing",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 8196,
+     "text": "Results of aid are typically measured in dollars spent by donors, not in the rates of growth and poverty reduction achieved by recipients. These are the indicators of a failed strategy.",
+     "kind": "contain 1.00",
+     "src": "bekko/laya__phishing",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 8264,
+     "text": "Where governments have implemented real policy changes, we will provide significant new levels of assistance. The United States and other developed countries should set an ambitious and specific targe",
+     "kind": "contain 1.00",
+     "src": "bekko/laya__phishing",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 8297,
+     "text": "the Commonwealth and the United Nations.",
+     "kind": "substr",
+     "src": "bekko/synthetic_relevance__trivia_qa",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/laya__phishing": 3,
+    "bekko/synthetic_relevance__trivia_qa": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 4
+   }
+  },
+  "capsotu": {
+   "n": 3355,
+   "short": 3,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "biasframes_offensive": {
+   "n": 3838,
+   "short": 24,
+   "short_exact": 1,
+   "exact": 2,
+   "substr": 1,
+   "c80": 2,
+   "c50": 3,
+   "any": 3,
+   "examples": [
+    {
+     "id": 1164,
+     "text": "What are you doing here?",
+     "kind": "substr",
+     "src": "bekko/aegis2",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 2134,
+     "text": "Why do so many filthy wetback half-breed spic savages live in #LosAngeles? None of them have any right at all to be here.",
+     "kind": "exact",
+     "src": "bekko/measuring_hate",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 3409,
+     "text": ":D @nkrause11 Dudes who go to culinary school: #why #findawife #notsexist :)",
+     "kind": "exact",
+     "src": "bekko/qasper",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/aegis2": 1,
+    "bekko/measuring_hate": 1,
+    "bekko/qasper": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 3
+   }
+  },
+  "biasframes_sex": {
+   "n": 4404,
+   "short": 30,
+   "short_exact": 1,
+   "exact": 2,
+   "substr": 1,
+   "c80": 2,
+   "c50": 3,
+   "any": 3,
+   "examples": [
+    {
+     "id": 555,
+     "text": "Why do so many filthy wetback half-breed spic savages live in #LosAngeles? None of them have any right at all to be here.",
+     "kind": "exact",
+     "src": "bekko/measuring_hate",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 594,
+     "text": ":D @nkrause11 Dudes who go to culinary school: #why #findawife #notsexist :)",
+     "kind": "exact",
+     "src": "bekko/qasper",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 2171,
+     "text": "What are you doing here?",
+     "kind": "substr",
+     "src": "bekko/aegis2",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/measuring_hate": 1,
+    "bekko/qasper": 1,
+    "bekko/aegis2": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 3
+   }
+  },
+  "wikitoxic_toxicaggregated": {
+   "n": 10000,
+   "short": 567,
+   "short_exact": 29,
+   "exact": 1,
+   "substr": 4,
+   "c80": 1,
+   "c50": 2,
+   "any": 6,
+   "examples": [
+    {
+     "id": 58,
+     "text": "\" \u2014 Preceding unsigned comment added by   \u2022    \n\n  \n \"",
+     "kind": "substr",
+     "src": "bekko/boolq",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 1289,
+     "text": ":::That sounds fine to me.",
+     "kind": "exact",
+     "src": "bekko/sgd",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 2429,
+     "text": ":Not as far as I know. -",
+     "kind": "substr",
+     "src": "bekko/hh_rlhf",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 5562,
+     "text": "what the hell are you doing",
+     "kind": "substr",
+     "src": "bekko/helpsteer",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 5723,
+     "text": "Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore == \n\n == Whore",
+     "kind": "contain 1.00",
+     "src": "bekko/measuring_hate",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/boolq": 1,
+    "bekko/sgd": 1,
+    "bekko/hh_rlhf": 1,
+    "bekko/helpsteer": 1,
+    "bekko/measuring_hate": 1,
+    "bekko/aegis2": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 6
+   }
+  },
+  "wikitoxic_obscene": {
+   "n": 8691,
+   "short": 470,
+   "short_exact": 22,
+   "exact": 1,
+   "substr": 4,
+   "c80": 3,
+   "c50": 3,
+   "any": 8,
+   "examples": [
+    {
+     "id": 684,
+     "text": "A \n #B \n #[ C] \n #[ D] \n #[ E] \n #[ F] \n #[ G] \n #[ H] \n #[ I] \n #[ J] \n #[ K] \n #[ L]",
+     "kind": "contain 1.00",
+     "src": "bekko/fineweb",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 1379,
+     "text": "\" \n \u2014\u00a0Preceding unsigned comment added by   \u2022  \"",
+     "kind": "substr",
+     "src": "bekko/boolq",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 2295,
+     "text": "\" \n ::Thank you, I really appreciate it! ) - \"",
+     "kind": "exact",
+     "src": "bekko/taskmaster",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 2992,
+     "text": "Have a look at this:",
+     "kind": "substr",
+     "src": "bekko/synthetic_relevance__fineweb",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 3678,
+     "text": "it was a long time ago",
+     "kind": "substr",
+     "src": "bekko/aegis2",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/fineweb": 1,
+    "bekko/boolq": 1,
+    "bekko/taskmaster": 1,
+    "bekko/synthetic_relevance__fineweb": 1,
+    "bekko/aegis2": 1,
+    "bekko/canttalk": 1,
+    "bekko/helpsteer2": 1,
+    "bekko/measuring_hate": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 8
+   }
+  },
+  "wikitoxic_threat": {
+   "n": 5211,
+   "short": 202,
+   "short_exact": 20,
+   "exact": 0,
+   "substr": 3,
+   "c80": 0,
+   "c50": 0,
+   "any": 3,
+   "examples": [
+    {
+     "id": 559,
+     "text": ":::Alright, thank you very much.",
+     "kind": "substr",
+     "src": "bekko/taskmaster",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 1626,
+     "text": "to return to the previous page",
+     "kind": "substr",
+     "src": "bekko/synthetic_relevance__trivia_qa",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 1868,
+     "text": "\" \n :::::I'll take a look. \u2014 \u00b7 [  ]  \"",
+     "kind": "substr",
+     "src": "bekko/laya__phishing",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/taskmaster": 1,
+    "bekko/synthetic_relevance__trivia_qa": 1,
+    "bekko/laya__phishing": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 3
+   }
+  },
+  "wikitoxic_insult": {
+   "n": 8427,
+   "short": 426,
+   "short_exact": 20,
+   "exact": 1,
+   "substr": 5,
+   "c80": 1,
+   "c50": 2,
+   "any": 7,
+   "examples": [
+    {
+     "id": 86,
+     "text": ":Not as far as I know. -",
+     "kind": "substr",
+     "src": "bekko/hh_rlhf",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 139,
+     "text": "\"  \u2014 Preceding unsigned comment added by   \u2022   \"",
+     "kind": "substr",
+     "src": "bekko/boolq",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 1082,
+     "text": "::Thank you very much for the offer!",
+     "kind": "exact",
+     "src": "bekko/laya__enron_spam",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 1470,
+     "text": "at least for a while.",
+     "kind": "substr",
+     "src": "bekko/laya__phishing",
+     "file": "mix_v1.train.jsonl.gz"
+    },
+    {
+     "id": 2219,
+     "text": ":::Alright, thank you very much.",
+     "kind": "substr",
+     "src": "bekko/taskmaster",
+     "file": "mix_v1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/hh_rlhf": 1,
+    "bekko/boolq": 1,
+    "bekko/laya__enron_spam": 1,
+    "bekko/laya__phishing": 1,
+    "bekko/taskmaster": 1,
+    "bekko/circa": 1,
+    "bekko/measuring_hate": 1
+   },
+   "files": {
+    "mix_v1.train.jsonl.gz": 7
+   }
+  }
+ }
+}

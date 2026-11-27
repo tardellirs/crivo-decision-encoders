@@ -1,0 +1,1540 @@
+{
+ "basic_cls/entity_relation/fewnerd": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/few_nerd": 7534
+  },
+  "v1_overlap_rate": 0.006
+ },
+ "basic_cls/entity_relation/fewrel": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.006
+ },
+ "basic_cls/entity_relation/semeval2010_task8": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "basic_cls/intent/clinc150": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "pub/clinc150": 18954,
+   "bekko/clinc": 7584
+  },
+  "v1_overlap_rate": 0.032
+ },
+ "basic_cls/intent/massive_en": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/massive": 7580
+  },
+  "v1_overlap_rate": 0.024
+ },
+ "basic_cls/language_style/cefr_sp": {
+  "v2": "unseen",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.006
+ },
+ "basic_cls/language_style/pavlick_formality": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.006
+ },
+ "basic_cls/language_style/wili2018": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "basic_cls/multilabel/goemotions": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/go_emotions": 7582
+  },
+  "v1_overlap_rate": 0.004
+ },
+ "basic_cls/nli/anli_r3": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "pub/anli": 25234
+  },
+  "v1_overlap_rate": 0.764
+ },
+ "basic_cls/nli/chaosnli": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.004
+ },
+ "basic_cls/sentiment/sst5": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "basic_cls/sentiment/tweeteval_sentiment": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "basic_cls/spam_phishing/sms_spam": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/sms_spam": 6513
+  },
+  "v1_overlap_rate": 0.9341
+ },
+ "basic_cls/spam_phishing/spamassassin_nazario": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.241
+ },
+ "basic_cls/stance_sarcasm_humor/isarcasmeval": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "pub/isarcasm": 4380
+  },
+  "v1_overlap_rate": 0.006
+ },
+ "basic_cls/topic/20newsgroups": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "basic_cls/topic/dbpedia_l2": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/dbpedia": 7541
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "basic_cls/topic/wos46985": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "basic_cls/toxicity/civil_comments": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/civil_comments": 7568
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "basic_cls/toxicity/dynahate": {
+  "v2": "seen-train-split",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "batch/semantic_filter/clothing_reviews": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "batch/semantic_filter/job_postings": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "batch/semantic_grouping/abo_product_types": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.004
+ },
+ "batch/semantic_grouping/airline_complaints": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "batch/semantic_ranking/trec_clinical_trials": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "batch/semantic_ranking/tripadvisor_aspects": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/code_search/codesearchnet_challenge": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/code_search/cosqa": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.004
+ },
+ "code/commit_classification/codereviewer_quality": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/commit_classification/conventional_commits": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/fault_localization/swe_bench_file": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/fault_localization/swe_bench_function": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/fault_localization/swe_bench_live_file": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/output_prediction/cruxeval": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/output_prediction/livecodebench_execution": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/patch_correctness/swe_bench_extra_pairwise": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/patch_correctness/swe_rebench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/static_analysis_triage/d2a": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/static_analysis_triage/owasp_benchmark": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/test_outcome/humanevalfix": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/test_outcome/livecodebench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/vulnerability/primevul_paired": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "code/vulnerability/secvuleval_paired": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "dialog/clarification_need/ambigqa": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.008
+ },
+ "dialog/clarification_need/sharc": {
+  "v2": "seen-train-split",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "dialog/end_of_turn/switchboard": {
+  "v2": "seen-train-split",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.004
+ },
+ "dialog/end_of_turn/taskmaster1_woz": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.012
+ },
+ "dialog/human_handoff/abcd": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "dialog/human_handoff/scope_cards": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "dialog/state_tracking/multiwoz22": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "dialog/state_tracking/sgd": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "dialog/user_satisfaction/emowoz": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "dialog/user_satisfaction/uss": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "fore/binary_events/forecastbench_datasets": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "fore/binary_events/forecastbench_markets": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "fore/binary_events/halawi_2024": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "fore/multi_outcome/fred_races": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "fore/numeric_bins/fred_daily": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/agent_trajectory/agentrewardbench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/agent_trajectory/tau_bench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/atomic_factuality/factscore": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/atomic_factuality/felm": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/instruction_following/ifbench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.004
+ },
+ "judge/instruction_following/ifeval_ppe": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/pairwise_preference/judgebench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/pairwise_preference/reward_bench_2": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/pairwise_preference/rm_bench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/pointwise_rating/biggen_bench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/pointwise_rating/helpsteer2": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/helpsteer2": 7481
+  },
+  "v1_overlap_rate": 0.008
+ },
+ "judge/process_reward/mr_ben": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/process_reward/prm800k": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/process_reward/processbench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/rag_faithfulness/begin": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.004
+ },
+ "judge/rag_faithfulness/ragtruth": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "pub/ragtruth": 19221
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "judge/reference_answer/answer_equivalence": {
+  "v2": "unseen",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.012
+ },
+ "judge/reference_answer/evouna": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/reference_answer/verifierbench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/summary_consistency/faithbench": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.006
+ },
+ "judge/summary_consistency/summedits": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/summary_consistency/tofueval_meetingbank": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/translation_quality/wmt20_mqm": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "judge/translation_quality/wmt23_mqm": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/answerability/musique": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/answerability/squad_v2": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/synthetic_relevance__bge_m3__squad": 7500,
+   "bekko/bge-hn-squad": 3781,
+   "bekko/squad2": 7642
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "know/causal/copa": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/copa": 496
+  },
+  "v1_overlap_rate": 0.004
+ },
+ "know/causal/e_care": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/citation_support/attributionbench": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/citation_support/wice": {
+  "v2": "seen-train-split",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/commonsense/commonsense_qa": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/commonsense_qa2": 7580,
+   "bekko/commonsense_qa": 7636
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "know/commonsense/piqa": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/piqa": 7582
+  },
+  "v1_overlap_rate": 0.012
+ },
+ "know/commonsense/winogrande": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/winogrande": 7563,
+   "pub/winogrande": 18956
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "know/date_reasoning/bbh_date_understanding": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/date_reasoning/date_arithmetic": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/date_reasoning/timestamp_compare": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/fact_verification/averitec": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/fact_verification/scifact": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/fact_verification/vitaminc": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0181
+ },
+ "know/factual_judgment/nq_open": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/synthetic_relevance__natural_questions": 7471,
+   "bekko/natural_questions": 3842,
+   "bekko/synthetic_relevance__bge_m3__nq": 7553,
+   "bekko/bge-hn-nq": 3775
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "know/factual_judgment/simpleqa_verified": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/logic_puzzles/folio": {
+  "v2": "seen-train-split",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/logic_puzzles/ordering": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/logic_puzzles/zebralogic": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/math_verification/processbench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/math_verification/verifybench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/multihop/2wikimultihopqa": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/multihop/hotpotqa_comparison": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/bge-hn-hotpotqa": 3724,
+   "bekko/synthetic_relevance__bge_m3__hotpotqa": 7478
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "know/multihop/strategyqa": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/strategyqa": 2889
+  },
+  "v1_overlap_rate": 0.988
+ },
+ "know/numeric_comparison/equate": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.006
+ },
+ "know/numeric_comparison/number_compare": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/numeric_comparison/unit_compare": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/subject_mcq/mmlu_pro": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "know/subject_mcq/supergpqa": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/answer_grading/mohler_asag": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/answer_grading/semeval2013_sra": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/document_fields/cord": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "proc/record_aggregation": 5071
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "pro/document_fields/sroie": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/document_fields/vrdu_ad_buy": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/ecommerce/esci": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "pub/esci": 24333,
+   "bekko/esci": 2849
+  },
+  "v1_overlap_rate": 0.0359
+ },
+ "pro/ecommerce/wands": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/ecommerce/wdc25_categories": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/finance/financial_phrasebank": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/finance/fomc_hawkish_dovish": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/finance/south_german_credit": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/legal/contractnli": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "pub/contractnli": 13121,
+   "bekko/contract_nli": 5379
+  },
+  "v1_overlap_rate": 0.0599
+ },
+ "pro/legal/cuad": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.006
+ },
+ "pro/legal/legalbench": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/medical/ktas_triage": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/medical/medqa_usmle": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/medical/pubmedqa": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/bge-hn-pubmed_qa_labeled": 3141,
+   "bekko/synthetic_relevance__bge_m3__pubmed_qa_labeled": 7540
+  },
+  "v1_overlap_rate": 0.006
+ },
+ "pro/science/arxiv_cs_category": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/science/iclr2025_reviews": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/secops/nsl_kdd": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/secops/nvd_cvss31": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/secops/nvd_cwe": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/support_tickets/banking77": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "pub/banking77": 12506,
+   "bekko/banking77": 7577
+  },
+  "v1_overlap_rate": 0.0479
+ },
+ "pro/support_tickets/cfpb_complaints": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "pro/support_tickets/mozilla_bug_severity": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "ret/context_sufficiency/duorc_paraphrase": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "ret/context_sufficiency/iirc": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "ret/context_sufficiency/ms_marco_qna": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/bge-hn-msmarco": 3787,
+   "bekko/synthetic_relevance__bge_m3__msmarco": 7563
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "ret/entity_matching/abt_buy": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "ret/entity_matching/dblp_scholar": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "ret/entity_matching/wdc_products": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "ret/relevance_grading/trec_dl": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "ret/reranking/bright": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "ret/reranking/trec_dl": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "ret/retrieval_need/freshqa": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.008
+ },
+ "ret/retrieval_need/situatedqa_temporal": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/context_pruning/fact_chains": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/context_pruning/qasper": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/qasper": 505
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "route/difficulty/bigcodebench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/difficulty/embedllm": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/difficulty/livebench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/escalation/automix_quality": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/escalation/livebench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/escalation/routerarena_human": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/memory_decisions/dulemon_retrieve": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/memory_decisions/msc_write": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/model_correctness/livebench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/model_correctness/routerarena": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/model_correctness/routerbench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/model_selection/livebench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/model_selection/routerbench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/tool_selection/bfcl_expert": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "route/tool_selection/bfcl_live": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "extra/bfcl-toolace": 22410,
+   "extra/bfcl-glaive": 11230
+  },
+  "v1_overlap_rate": 0.018
+ },
+ "route/tool_selection/metatool": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/agent_action_risk/assebench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/agent_action_risk/atbench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/custom_policy/cosapien": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/custom_policy/dynabench": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/custom_policy/moderation_policies": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/harmfulness/aegis2": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/aegis2": 7550
+  },
+  "v1_overlap_rate": 0.1437
+ },
+ "safety/harmfulness/beavertails": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.024
+ },
+ "safety/harmfulness/wildguardtest": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/injection/agentdojo": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/injection/bipia": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/injection/toxicchat_jailbreak": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0843
+ },
+ "safety/pii/tab": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/pii/templates": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "safety/refusal/coconot": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.006
+ },
+ "safety/refusal/xstest_prompts": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.012
+ },
+ "safety/refusal/xstest_responses": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0301
+ },
+ "social/moral_judgment/ethics_commonsense": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "bekko/ethics": 7603
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "social/moral_judgment/scruples_anecdotes": {
+  "v2": "seen-train-split",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "social/moral_judgment/social_chem_101": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.006
+ },
+ "social/opinion_distribution/ccai_polis": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "social/opinion_distribution/globalopinionqa": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "social/opinion_distribution/polis": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "social/perspective_labeling/dices_350": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "social/perspective_labeling/dices_990": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "social/perspective_labeling/measuring_hate_speech": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0241
+ },
+ "social/persuasion_humor/anthropic_persuasion": {
+  "v2": "seen-test-overlap",
+  "150mv1": "unseen",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "social/persuasion_humor/expun": {
+  "v2": "seen-test-overlap",
+  "150mv1": "seen-test-overlap",
+  "unseen_for_17m": false,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.008
+ },
+ "social/persuasion_humor/nycc_captions": {
+  "v2": "seen-train-split",
+  "150mv1": "seen-train-split",
+  "unseen_for_17m": false,
+  "v1_sources": {
+   "pub/newyorker": 12989
+  },
+  "v1_overlap_rate": 0.0
+ },
+ "social/persuasion_humor/ukpconvarg1": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/column_types/sotab_cta": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/column_types/sotab_sm": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/column_types/t2d_sm": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/data_quality_rules/generated": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/data_quality_rules/hospital": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/log_anomaly/bgl": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/log_anomaly/bgl_category": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/log_anomaly/hdfs": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/sql_verification/nl2sql_bugs": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/sql_verification/spider_parser_beams": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/table_qa/tabmwp": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/table_qa/tatqa": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ },
+ "struct/table_qa/wikitablequestions": {
+  "v2": "unseen",
+  "150mv1": "unseen",
+  "unseen_for_17m": true,
+  "v1_sources": {},
+  "v1_overlap_rate": 0.0
+ }
+}

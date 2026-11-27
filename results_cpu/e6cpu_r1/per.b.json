@@ -1,0 +1,18 @@
+{
+ "engine": "peropt:/root/P_s0 [request-batched]",
+ "device": "cpu",
+ "gpu": null,
+ "threads": 16,
+ "requests": 1000,
+ "timed": 1000,
+ "unsupported": 0,
+ "load_s": 4.7,
+ "median_ms": 70.65322600055879,
+ "p95_ms": 30611.701423998966,
+ "mean_ms": 4718.095144611028,
+ "throughput_req_s": 0.21194738289248305,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 3884.3046875,
+ "cpu_model": "AMD EPYC 7B12 64-Core Processor"
+}

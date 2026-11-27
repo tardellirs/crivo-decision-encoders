@@ -1,0 +1,140 @@
+2026-11-26T11:28:06Z inputs md5 ok; prefetch ok (24 checks); code=c14221dd5cb4953fa83dc40ccf3b90b37126668e; GPU NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-26T11:28:21Z smoke bekko-400m: {'ok': 4} P(terrible)=0.999 
+2026-11-26T11:28:30Z smoke bekko-68m: {'ok': 4} P(terrible)=0.956 
+2026-11-26T11:28:39Z smoke bekko-17m: {'ok': 4} P(terrible)=0.968 
+2026-11-26T11:28:52Z smoke dinah-1: {'ok': 4} P(terrible)=0.996 
+2026-11-26T11:29:01Z smoke gliclass-instruct-large: {'ok': 4} P(terrible)=1.0 
+2026-11-26T11:29:09Z smoke gliclass-instruct-base: {'ok': 4} P(terrible)=1.0 
+2026-11-26T11:29:17Z smoke mbi-large: {'unsupported': 3, 'ok': 1} P(terrible)=0.947 
+2026-11-26T11:29:25Z smoke unimc-235m: {'ok': 4} P(terrible)=0.971 
+2026-11-26T11:29:34Z smoke nli-deberta-v3-large-zs2-win: {'ok': 4} P(terrible)=0.975 
+2026-11-26T11:29:42Z smoke nli-bart-large-mnli-win: {'ok': 4} P(terrible)=0.994 
+2026-11-26T11:29:52Z smoke chat-gemma-3-1b-k2: {'ok': 4} P(terrible)=1.0 
+2026-11-26T11:30:02Z smoke chat-gemma-3-1b-k4: {'ok': 4} P(terrible)=1.0 
+2026-11-26T11:30:02Z train start Jfresh s0
+2026-11-26T11:42:21Z train done Jfresh s0 739s "steps": 6858, "oom_skips": 0, "tokens_total": 136894980, "questions_total": 489429, "train_seconds": 711.6, "total_planned": 6858}
+2026-11-26T11:42:21Z train start Jfresh s1
+2026-11-26T11:42:32Z eval start Jfresh s0
+2026-11-26T11:54:00Z eval ran Jfresh s0
+2026-11-26T11:57:45Z train done Jfresh s1 924s "steps": 6860, "oom_skips": 0, "tokens_total": 137006333, "questions_total": 488454, "train_seconds": 896.5, "total_planned": 6860}
+2026-11-26T11:57:45Z train start Jfresh s2
+2026-11-26T11:57:45Z eval start Jfresh s1
+2026-11-26T12:08:51Z eval ran Jfresh s1
+2026-11-26T12:13:00Z train done Jfresh s2 915s "steps": 6859, "oom_skips": 0, "tokens_total": 136756688, "questions_total": 489824, "train_seconds": 887.7, "total_planned": 6859}
+2026-11-26T12:13:00Z train start P s3
+2026-11-26T13:10:35Z train done P s3 3455s "steps": 6859, "oom_skips": 0, "tokens_total": 161346063, "questions_total": 150000, "train_seconds": 3437.3, "total_planned": 6859}
+2026-11-26T13:10:35Z train start P s4
+2026-11-26T14:07:12Z train done P s4 3397s "steps": 6859, "oom_skips": 0, "tokens_total": 161346063, "questions_total": 150000, "train_seconds": 3379.9, "total_planned": 6859}
+2026-11-26T14:07:12Z train start Praw s3
+2026-11-26T15:04:49Z train done Praw s3 3457s "steps": 6859, "oom_skips": 0, "tokens_total": 161346063, "questions_total": 150000, "train_seconds": 3439.7, "total_planned": 6859}
+2026-11-26T15:04:49Z train start Praw s4
+2026-11-26T16:01:26Z train done Praw s4 3397s "steps": 6859, "oom_skips": 0, "tokens_total": 161346063, "questions_total": 150000, "train_seconds": 3380.5, "total_planned": 6859}
+2026-11-26T16:01:26Z train start Jcomp s3
+2026-11-26T16:01:26Z eval start Jfresh s2
+2026-11-26T16:13:09Z eval ran Jfresh s2
+2026-11-26T16:13:09Z eval start P s3
+2026-11-26T16:19:03Z train done Jcomp s3 1057s "steps": 6859, "oom_skips": 0, "tokens_total": 137005990, "questions_total": 485929, "train_seconds": 1043.0, "total_planned": 6859}
+2026-11-26T16:19:03Z train start Jcomp s4
+2026-11-26T16:35:01Z eval ran P s3
+2026-11-26T16:35:01Z eval start P s4
+2026-11-26T16:40:54Z train done Jcomp s4 1311s "steps": 6859, "oom_skips": 0, "tokens_total": 136844672, "questions_total": 486338, "train_seconds": 1296.7, "total_planned": 6859}
+2026-11-26T16:40:54Z train start JrawComp s3
+2026-11-26T16:56:48Z eval ran P s4
+2026-11-26T16:56:48Z eval start Praw s3
+2026-11-26T17:02:39Z train done JrawComp s3 1305s "steps": 6859, "oom_skips": 0, "tokens_total": 137005990, "questions_total": 485929, "train_seconds": 1291.6, "total_planned": 6859}
+2026-11-26T17:02:39Z train start JrawComp s4
+2026-11-26T17:18:41Z eval ran Praw s3
+2026-11-26T17:18:41Z eval start Praw s4
+2026-11-26T17:24:28Z train done JrawComp s4 1309s "steps": 6859, "oom_skips": 0, "tokens_total": 136844672, "questions_total": 486338, "train_seconds": 1294.8, "total_planned": 6859}
+2026-11-26T17:24:28Z joint trainings done; the eval lane goes on beside the inference lanes
+2026-11-26T17:24:28Z inference lanes start (3; the last one after the eval lane and the gate)
+2026-11-26T17:24:28Z inf start [w1] s1/chat-gemma-3-1b-k2
+2026-11-26T17:24:28Z inf start [w2] s1/nli-deberta-v3-large-zs2-win
+2026-11-26T17:44:51Z eval ran Praw s4
+2026-11-26T17:44:51Z eval start Jcomp s3
+2026-11-26T18:02:32Z eval ran Jcomp s3
+2026-11-26T18:02:32Z eval start Jcomp s4
+2026-11-26T18:21:51Z eval ran Jcomp s4
+2026-11-26T18:21:51Z eval start JrawComp s3
+2026-11-26T18:35:49Z eval ran JrawComp s3
+2026-11-26T18:35:49Z eval start JrawComp s4
+2026-11-26T18:50:17Z eval ran JrawComp s4
+2026-11-26T18:50:39Z eval done Jfresh s0 (0 effective errors)
+2026-11-26T18:50:50Z eval done Jfresh s1 (0 effective errors)
+2026-11-26T18:51:01Z eval done Jfresh s2 (0 effective errors)
+2026-11-26T18:51:10Z eval done P s3 (0 effective errors)
+2026-11-26T18:51:19Z eval done P s4 (0 effective errors)
+2026-11-26T18:51:27Z eval done Praw s3 (0 effective errors)
+2026-11-26T18:51:36Z eval done Praw s4 (0 effective errors)
+2026-11-26T18:51:47Z eval done Jcomp s3 (0 effective errors)
+2026-11-26T18:51:58Z eval done Jcomp s4 (0 effective errors)
+2026-11-26T18:52:07Z eval done JrawComp s3 (0 effective errors)
+2026-11-26T18:52:16Z eval done JrawComp s4 (0 effective errors)
+2026-11-26T18:52:17Z GATE (pre-registered, README §20):  HEADLINE (pub15 skill): CLOSED |  pub15_skill   CLOSED        P-Jfresh +0.0038 [-0.0086, +0.0162] contains 0 (df 3.0)
+2026-11-26T18:52:17Z TRAIN+EVAL DONE (blocks 1-2)
+2026-11-26T18:52:17Z inf start [w3] s1/nli-bart-large-mnli-win
+2026-11-26T19:47:56Z inf done [w1] s1/chat-gemma-3-1b-k2 8608s
+2026-11-26T19:47:56Z inf start [w1] btzsc/bekko-400m
+2026-11-26T21:01:05Z inf done [w1] btzsc/bekko-400m 4389s
+2026-11-26T21:01:05Z inf start [w1] btzsc/mbi-large
+2026-11-26T21:57:54Z inf done [w3] s1/nli-bart-large-mnli-win 11137s
+2026-11-26T21:57:54Z inf start [w3] s1/bekko-400m
+2026-11-26T22:41:48Z inf done [w3] s1/bekko-400m 2634s
+2026-11-26T22:41:48Z inf start [w3] s1/mbi-large
+2026-11-26T23:16:27Z inf done [w2] s1/nli-deberta-v3-large-zs2-win 21119s
+2026-11-26T23:16:27Z inf start [w2] btzsc/unimc-235m
+2026-11-26T23:17:11Z inf done [w1] btzsc/mbi-large 8166s
+2026-11-26T23:17:11Z inf start [w1] s1/dinah-1
+2026-11-26T23:21:32Z inf done [w3] s1/mbi-large 2384s
+2026-11-26T23:21:32Z inf start [w3] btzsc/gliclass-instruct-large
+2026-11-27T00:31:38Z inf done [w1] s1/dinah-1 4467s
+2026-11-27T00:31:38Z inf start [w1] btzsc/dinah-1
+2026-11-27T00:53:08Z inf done [w3] btzsc/gliclass-instruct-large 5496s
+2026-11-27T00:53:08Z inf start [w3] s1/unimc-235m
+2026-11-27T01:12:46Z inf done [w1] btzsc/dinah-1 2468s
+2026-11-27T01:12:46Z inf start [w1] s1/gliclass-instruct-large
+2026-11-27T01:31:42Z inf done [w2] btzsc/unimc-235m 8115s
+2026-11-27T01:31:42Z inf start [w2] btzsc/bekko-68m
+2026-11-27T01:53:19Z inf done [w2] btzsc/bekko-68m 1297s
+2026-11-27T01:53:19Z inf start [w2] s1/bekko-68m
+2026-11-27T01:55:09Z inf done [w3] s1/unimc-235m 3721s
+2026-11-27T01:55:09Z inf start [w3] btzsc/gliclass-instruct-base
+2026-11-27T02:04:03Z inf done [w1] s1/gliclass-instruct-large 3077s
+2026-11-27T02:04:03Z inf start [w1] btzsc/bekko-17m
+2026-11-27T02:10:03Z inf done [w2] s1/bekko-68m 1004s
+2026-11-27T02:10:03Z inf start [w2] s1/gliclass-instruct-base
+2026-11-27T02:11:05Z inf done [w1] btzsc/bekko-17m 422s
+2026-11-27T02:11:05Z inf start [w1] s1/bekko-17m
+2026-11-27T02:18:11Z inf done [w1] s1/bekko-17m 426s
+2026-11-27T02:18:11Z inf start [w1] btzsc/chat-gemma-3-1b-k2
+2026-11-27T02:33:06Z inf done [w2] s1/gliclass-instruct-base 1383s
+2026-11-27T02:33:06Z inf start [w2] s1_60/chat-gemma-3-1b-k4
+2026-11-27T02:40:36Z inf done [w3] btzsc/gliclass-instruct-base 2727s
+2026-11-27T03:15:16Z inf done [w2] s1_60/chat-gemma-3-1b-k4 2530s
+2026-11-27T03:54:34Z inf done [w1] btzsc/chat-gemma-3-1b-k2 5783s
+2026-11-27T03:54:44Z inf scored s1/chat-gemma-3-1b-k2
+2026-11-27T03:54:54Z inf scored s1/nli-deberta-v3-large-zs2-win
+2026-11-27T03:55:03Z inf scored s1/nli-bart-large-mnli-win
+2026-11-27T03:55:17Z inf scored btzsc/bekko-400m
+2026-11-27T03:55:30Z inf scored btzsc/mbi-large
+2026-11-27T03:55:39Z inf scored s1/bekko-400m
+2026-11-27T03:55:49Z inf scored s1/mbi-large
+2026-11-27T03:56:02Z inf scored btzsc/unimc-235m
+2026-11-27T03:56:03Z inf sweep s1/dinah-1: 4608 effective errors -> one request per call
+2026-11-27T04:14:14Z inf scored s1/dinah-1
+2026-11-27T04:14:26Z inf scored btzsc/gliclass-instruct-large
+2026-11-27T04:14:39Z inf scored btzsc/dinah-1
+2026-11-27T04:14:49Z inf scored s1/unimc-235m
+2026-11-27T04:14:58Z inf scored s1/gliclass-instruct-large
+2026-11-27T04:15:11Z inf scored btzsc/bekko-68m
+2026-11-27T04:15:21Z inf scored s1/bekko-68m
+2026-11-27T04:15:33Z inf scored btzsc/gliclass-instruct-base
+2026-11-27T04:15:46Z inf scored btzsc/bekko-17m
+2026-11-27T04:15:56Z inf scored s1/gliclass-instruct-base
+2026-11-27T04:16:05Z inf scored s1/bekko-17m
+2026-11-27T04:16:19Z inf scored btzsc/chat-gemma-3-1b-k2
+2026-11-27T04:16:22Z inf scored s1_60/chat-gemma-3-1b-k4
+2026-11-27T04:16:22Z INFERENCE DONE (blocks 3-5)
+2026-11-27T04:16:22Z E6/throughput start (GPU alone) NVIDIA A100-SXM4-40GB, 0 %, 0 MiB
+2026-11-27T04:50:18Z E6/throughput done
+2026-11-27T04:50:18Z ALL DONE

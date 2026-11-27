@@ -1,0 +1,62 @@
+{
+ "crivo-150m": {
+  "questions": 11523,
+  "flip_observed": 0.1663629263212705,
+  "flip_expected_same_accuracy": 0.449162328907479,
+  "ratio": 0.3703848600258257
+ },
+ "crivo-17m": {
+  "questions": 11523,
+  "flip_observed": 0.23118979432439468,
+  "flip_expected_same_accuracy": 0.5069079166863433,
+  "ratio": 0.4560784843047673
+ },
+ "crivo-1b": {
+  "questions": 11523,
+  "flip_observed": 0.11776447105788423,
+  "flip_expected_same_accuracy": 0.3863215084212181,
+  "ratio": 0.30483539873084686
+ },
+ "crivo-32m": {
+  "questions": 11523,
+  "flip_observed": 0.1961294801700946,
+  "flip_expected_same_accuracy": 0.4849438064181334,
+  "ratio": 0.40443754013219785
+ },
+ "crivo-400m": {
+  "questions": 11523,
+  "flip_observed": 0.16480083311637594,
+  "flip_expected_same_accuracy": 0.43561159385387827,
+  "ratio": 0.37832058522220324
+ },
+ "crivo-68m": {
+  "questions": 11523,
+  "flip_observed": 0.15620932048945588,
+  "flip_expected_same_accuracy": 0.45439604267393163,
+  "ratio": 0.34377350553105396
+ },
+ "letter-gemma-3-1b": {
+  "questions": 10923,
+  "flip_observed": 0.6728005126796668,
+  "flip_expected_same_accuracy": 0.5841790256760011,
+  "ratio": 1.1517026170207234
+ },
+ "letter-qwen3-0.6b": {
+  "questions": 10923,
+  "flip_observed": 0.7625194543623547,
+  "flip_expected_same_accuracy": 0.5777173969100406,
+  "ratio": 1.3198831443206314
+ },
+ "nli-deberta-v3-large-zs2": {
+  "questions": 10323,
+  "flip_observed": 0.01947108398721302,
+  "flip_expected_same_accuracy": 0.6307785020660752,
+  "ratio": 0.030868337971945322
+ },
+ "reranker-32m-raw": {
+  "questions": 11523,
+  "flip_observed": 0.6705718996789031,
+  "flip_expected_same_accuracy": 0.5870061711894227,
+  "ratio": 1.1423591992570625
+ }
+}

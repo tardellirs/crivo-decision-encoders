@@ -1,0 +1,32 @@
+{
+ "engine": "mbi:answerdotai/ModernBERT-Large-Instruct",
+ "requests_file": "/home/ubuntu/req/s1_all.jsonl",
+ "questions": {
+  "unsupported": 2594,
+  "fit": 70223
+ },
+ "requests": {
+  "unsupported": 2137,
+  "fit": 39046
+ },
+ "requests_by_class": {
+  "seen-test-overlap": {
+   "unsupported": 1007,
+   "fit": 7493
+  },
+  "unseen": {
+   "fit": 27360,
+   "unsupported": 946
+  },
+  "seen-train-split": {
+   "fit": 4193,
+   "unsupported": 184
+  }
+ },
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 345,
+ "tokens_p95": 2507,
+ "seconds": 133.0
+}

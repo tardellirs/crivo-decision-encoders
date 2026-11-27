@@ -1,0 +1,32 @@
+{
+ "engine": "bekko:hotchpotch/bekko-system-one-v0-68m@ab7685f2",
+ "requests_file": "/home/ubuntu/req/s1_all.jsonl",
+ "questions": {
+  "fit": 71879,
+  "truncated": 938
+ },
+ "requests": {
+  "fit": 40709,
+  "truncated": 474
+ },
+ "requests_by_class": {
+  "seen-test-overlap": {
+   "fit": 8493,
+   "truncated": 7
+  },
+  "unseen": {
+   "fit": 27856,
+   "truncated": 450
+  },
+  "seen-train-split": {
+   "fit": 4360,
+   "truncated": 17
+  }
+ },
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 259,
+ "tokens_p95": 2285,
+ "seconds": 107.5
+}

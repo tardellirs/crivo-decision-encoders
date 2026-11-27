@@ -1,0 +1,20 @@
+{
+ "engine": "mbi:answerdotai/ModernBERT-Large-Instruct",
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "threads": 30,
+ "requests": 1000,
+ "timed": 896,
+ "unsupported": 104,
+ "load_s": 5.0,
+ "median_ms": 21.475039000506513,
+ "p95_ms": 135.41538999561453,
+ "mean_ms": 33.41224993864346,
+ "throughput_req_s": 29.861997784126423,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 1733.8984375,
+ "cpu_model": "AMD EPYC 7J13 64-Core Processor",
+ "peak_alloc_mb": 7067.63427734375,
+ "peak_reserved_mb": 7332.0
+}

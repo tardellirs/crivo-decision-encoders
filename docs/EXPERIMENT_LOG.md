@@ -2,7 +2,8 @@
 
 > **Note (code release).** This is the experiment hand-off log, kept during the work from 2026-10-20 to 2026-10-22
 > (UTC), with its original section numbering. It includes the decision rules written before the GPU runs (§17 for the
-> A1/A2 grid, §18.1 for GPU-3, §18.y.1 for GPU-4); the GPU-4 results are in the last section ("18.y.2 GPU-4 results").
+> A1/A2 grid, §18.1 for GPU-3, §18.y.1 for GPU-4, and §20.1/§20.1a for GPU-5, the resubmission experiments of
+> 2026-11-26/27); the GPU-4 results are in "18.y.2 GPU-4 results", and §20 was appended for the revision.
 > For the release, host names, IP addresses, user names, instance ids and
 > local absolute paths were replaced by placeholders such as `<gpu1-host>` or `<cpu-vm1>`, and one excluded
 > third-party evaluation panel is not named. Nothing else was edited. Paths are relative to the original working
@@ -2585,3 +2586,160 @@ unmeasured; if it drops batches, the SKIPS path above retrains it alone.
   per-option reader a lot and the joint reader only on BTZSC. I.e. the per-option reader wins because its input format
   matches the cross-encoder pre-training (query, document pairs), not because reading options separately is
   intrinsically better at this scale. Caveat: cells come from three boxes (GPU-2/3/4), same code/data/flags.
+
+## 20. GPU-5: resubmission experiments (prepared 2026-11-26; not launched)
+
+**Why.** IEEE Access Access-2026-54482 came back "reject and resubmit" on 2026-11-26 (`../review-1/pareceres.md`,
+triage in `../review-1/MAPA.md`). GPU-5 answers the experimental requests R1.4–R1.7, R4.2–R4.5, R4.10, R5.1–R5.3.
+Everything lives in `gpu5/` (run order, costs, gates and launch commands in `gpu5/README.md`). Nothing was launched, no
+instance was started, nothing was pushed or published.
+
+### 20.1 Pre-registration (written 2026-11-26, before any GPU-5 run; numbers below come from CPU preparation only)
+
+**Block 1, J-fresh (R1.6, R4.2) — the gate.**
+- **Arm.** `Jfresh` = the grid's J arm with identical flags (`grid.tsv` J: joint reader, `cross-encoder/ettin-reranker-32m-v1`
+  init, KD from the Crivo-400M logits, α 0.5, Brier 0.5, 24,576 tokens per step, max 128 items, max_len 2048, lr 1e-4 /
+  head 5e-4, warmup 5%, `--skip_oom`, `CUDA_MEMFRAC` 0.6), trained with `--epochs 1 --max_steps N_s`, N_s = P's step count
+  for the seed (6,858 / 6,860 / 6,859), on **`fresh500k`**: so its optimizer steps, LR schedule and per-step token budget
+  equal P's and J-comp's, but **no row is read twice**.
+- **Rows** (`gpu5/make_fresh.py`, deterministic): R = the 638,306 non-empty rows of `mix400_s1.train` (the firewalled
+  source of sub150k). S150 = `make_subset.py`'s sample (seed 2026), checked **row by row** against the shipped
+  `sub150k.jsonl.gz` (identical, in order). Candidates = R \ S150, shuffled with seed 2027. Each of the first 365,000
+  candidates is matched against the evaluation sets with the audit's matcher (`gpu5/disjoint.py` on `common/contam.py`:
+  exact, 5–7-word substring, 8-gram containment ≥ 0.8; targets = every state leaf of ≥ 5 words that belongs to a single
+  request of pub15, btzsc500, s1_60 or E4 orig; 54,707 leaves shared by two or more requests, i.e. templates and shared
+  tool catalogues, are not targets). **2,724 hitting candidates (0.746%) were dropped**; NEW = the first 350,000
+  survivors. fresh500k = S150 + NEW (500,000 rows, 3.33 × sub150k), shuffled with seed 2028. Teacher logits re-indexed
+  from `runs/teacher_logits/mix400_s1.t400.npz` exactly as `make_subset.py` does (all 638,306 rows have them: no
+  teacher pass is needed, cost 0); gold-only list unchanged.
+- **Same check on S150 (reported only, not changed: it is P's and J-comp's data):** 1,116 of 150,000 rows hit (0.744%,
+  the same rate as the candidates) — 566 rows on s1_60 targets, 407 pub15, 268 E4, 47 btzsc500. So J-fresh contains
+  exactly S150's overlaps and nothing more; its 350,000 extra rows are disjoint from all four evaluation sets.
+- **Steps** (`gpu5/steps.py`, which replays `length_batches` and reproduces 6,858 / 6,860 / 6,859 and 2,112 exactly):
+  fresh500k has 7,009 / 7,009 / 7,011 joint batches per epoch for seeds 0–2, so `--max_steps N_s` stops at ~97.8% of one
+  epoch: about 487k distinct questions, as many question-visits as J-comp (487.6k) and none repeated.
+- **Evaluation**, exactly as the grid arms: pub15, btzsc500, s1_60 and the six E4 files; `crivo` engine with `code=` the
+  crivo-32m snapshot c14221dd, `--batch 64`; `score_pub.py`, the BTZSC and S1-Arena adapters, `e4/perturb.py flips`;
+  0 effective errors required.
+- **Primary contrast: P − Jfresh on pub15 skill**, Welch 95% CI over seeds (P with all its seeds, 5 after block 2; Jfresh
+  3). Verdicts (`gpu5/compare5.py`, section A; the only rule that reads P − J-comp is CLOSED vs INCONCLUSIVE):
+  - **SURVIVES** — CI entirely above 0. The per-option advantage holds against a joint reader matched in steps, schedule,
+    token budget **and** data novelty. The paper keeps "per-option > joint at matched compute (32M, reranker init)",
+    now stated against the stricter control.
+  - **CLOSED** — CI contains 0 and the point estimate is at most half of P − J-comp (same P seeds). We conclude that the
+    +0.028 of P over J-comp is not distinguishable from what the joint reader gains by seeing new rows instead of
+    re-reading the 150k: **the per-option advantage at matched compute is not established.** Consequences, fixed now:
+    the abstract and title drop any claim that per-option reading is better at matched compute; the primary result
+    becomes "P > J-comp (repetition control, +0.028) but P ≈ J-fresh (data-matched)"; the 2×2 is reported as a
+    statement about the reranker initialisation under the repetition control; the 150M study (block 6) adds J-fresh at
+    that size if the author approves (`ADD_JFRESH=1`, about +US$5); the discussion names data efficiency (one pass of
+    each row per option vs re-reading) as the leading explanation.
+  - **INCONCLUSIVE** — CI contains 0 and the point estimate is above half of P − J-comp. Reported as "not resolved at
+    3 + 5 seeds"; no claim of equivalence and no claim of superiority at matched data; same text consequences as CLOSED
+    for the abstract, with the point estimates shown.
+  - **REVERSED** — CI entirely below 0: the joint reader with fresh data is better; the paper's reader result is
+    rewritten around data efficiency, and the per-option claim is withdrawn.
+  - **NO_GAP** — CI contains 0 and P − J-comp itself (with the 5 P and 5 J-comp seeds) is ≤ 0: the compute-matched
+    result of §18.x did not replicate at n = 5, so there is nothing for J-fresh to close; the paper withdraws the
+    matched-compute claim and reports the n = 3 result as not replicated.
+  S1-60 accuracy and BTZSC-500 F1 get the same reading and are reported beside pub15 skill; the headline follows pub15
+  skill and any statement that rests on one metric is labelled so.
+- **Secondary (descriptive):** Jfresh − Jcomp (fresh rows vs repetition at equal steps), Jfresh − J, the closure
+  (Jfresh − Jcomp) / (P − Jcomp), flips (perm and yes/no), ECE / Brier, unseen subsets, training tokens.
+
+**Block 2, n = 5 per cell (R1.7, R2.5, R4.3, R5.3).** P s3, s4 and Praw s3, s4 (per-option, GPU-2 P's flags: 1 epoch,
+`--grad_ckpt`, uncapped, alone); Jcomp s3, s4 and JrawComp s3, s4 (`--epochs 4 --max_steps 6859`, the step count of P s3
+and P s4 from `gpu5/steps.py`, 0.6 cap). Same code, inputs (md5) and scorers as GPU-2/3/4. Contrasts C1–C4 and
+P − J-comp exactly as §18.1 / §18.y.1, now with 5 seeds per cell (Welch–Satterthwaite df); the n = 3 values stay in the
+paper as the pre-registered originals and are printed beside the n = 5 ones (`compare5.py`, section B). Multiplicity:
+3 metrics × 5 contrasts, unadjusted 95% CIs, headline pub15 skill (as before). Cells pool four boxes (GPU-2/3/4/5); a
+box effect cannot be separated and is named.
+
+**Block 3, same-interface comparators (R1.4, R4.5, R5.2).** On the GPU-1 request files (`s1_all`, 41,183 requests;
+`btzsc_full`, 172,501; md5 3159ca24… and 9bbbabf3…), each reading every option its own way (`gpu5/engines5.py`):
+Bekko v0 17M / 68M / 400M (hotchpotch; native typed inputs, per-candidate reader over a shared prefix, native balanced
+truncation; noul without descriptions → "No." / "Yes."), Dinah-1 (with its code and calculator experts; 8,192 tokens,
+longer → refused; score questions through its native score head), GLiClass-instruct large and base (knowledgator;
+library input format, the question's instructions as task prompt, default 1,024 tokens, single-label softmax; labels
+that do not fit → refused), ModernBERT-Large-Instruct (answerdotai; the authors' MMLU prompt, letter at [MASK]; 8,192
+tokens, > 52 options → refused), and **UniMC** — an English checkpoint exists (`IDEA-CCNL/Erlangshen-UniMC-Albert-235M-English`,
+Apache-2.0), so it is run, not omitted (fengshen's encoding re-implemented; 512 tokens with its own option halving
+and text truncation). Unanswered = wrong, as in the paper. Rows: the paper's item-level paired bootstrap
+(`stats/paired_bootstrap.py`, unchanged; `gpu5/tables5.py`), unanswered questions, a tokenizer census of inputs read
+whole / cut / refused (`gpu5/count_limits.py`), latency on lat1000. Training-data exposure: `gpu5/audit_comparators.py`
+(name level; Bekko and Dinah-1 publish source lists, GLiClass names only its fine-tuning sets, ModernBERT-Instruct =
+FLAN collection and UniMC = paper list are reported UNKNOWN, never clean).
+
+**Block 4, NLI baselines without truncation (R1.5, R5.1).** DeBERTa-v3-large zs-v2 (512) and BART-large-MNLI (1,024)
+on S1-Arena with the premise in windows: W = max_length − longest hypothesis of the question − special tokens,
+consecutive windows overlapping by min(64, W/2) tokens, every (window, option) pair scored, **option score = the MAX
+entailment logit over windows**, softmax across options. Max, not mean, is pre-registered because the evidence for one
+option is usually local to one part of a long state, and the mean dilutes it with windows that are irrelevant to every
+option (the usual chunk-and-max aggregation of document-level NLI); a premise that fits one window gives exactly
+`NLIEngine`'s input (checked: max |Δp| = 0). Refused only when a hypothesis alone fills the context (as before).
+Census on S1 (tokenizer only, `gpu5/counts/s1_nliwin_*.json`): the original DeBERTa input cut the premise of **12,346
+of 41,183 requests (30.0%; 10,433 in unseen tasks)**; BART 7,234 (17.6%); refused questions 170 and 89, the same as
+GPU-1's outputs (`stats/gpu1/integrity.json`), which validates the census. Windows cost 2.36× (DeBERTa) and 1.58×
+(BART) the (premise, hypothesis) pairs.
+
+**Block 5, instruction-tuned LLM (R4.5, R5.1).** google/gemma-3-1b-it (1B; the same model as the paper's letter row, so
+the protocol change is isolated), its chat template, the next-token probability of the option letter at the start of
+the answer, averaged over k cyclic orders shifted by round(s·n/k), s = 0..k−1 (k = 2 on S1 all and BTZSC full: n = 2
+gives the swap; k = 4 on S1-60 if the optional job runs). Refused: > 32,768 tokens or more options than single-token
+letters (as the letter baseline). Latency on lat1000, one request at a time, GPU alone.
+
+**Block 6, reader study at a second size (R5.3, R1.2).** J, J-comp and P at **150M** (`cross-encoder/ettin-reranker-150m-v1`),
+3 seeds, sub150k, Crivo-400M KD logits, the grid's flags with the 150M v2 stage-1 learning rates (lr 3e-5, head 3e-4);
+68M fallback with lr 6e-5 / head 3e-4. Joint arms: `train_ablate.py --grad_ckpt` (unchanged code). P: `gpu5/train_reader5.py`
+= train_ablate's per-option recipe and step composition with the step computed in exact micro-batches (po32's
+`run_step`), because the flat padded per-option batch does not fit a 150M encoder in 40 GB; CPU check in fp32: one
+step's gradient equal to the flat batch's within 2.3e-7 (74 micro-batches, 17 two-pass questions), 4 training steps
+→ weights within 9e-6, same step and question counts (`gpu5/dry/check_mb.py`). **Gate (before any real run):** a
+pilot of 300 P steps (true schedule) and 300 joint steps, plus eval-rate tests of both pilot checkpoints on ~300
+spread requests per set; `gpu5/gate150.py` extrapolates the whole block (README formula there); **if it exceeds
+US$45, or if P at 150M cannot run without OOM at the smallest micro-batch, switch to 68M** with the same pilot; if 68M
+also exceeds US$45, block 6 is not run. Primary contrast at that size: P − J-comp (Welch, 3 + 3), read as §18.1;
+secondary P − J and J-comp − J.
+
+**Block 7, batched throughput (R4.10).** Released Crivo-32M v2 (joint) and the released per-option seed 0 (= P_s0) on
+lat1000 at 1, 8, 32 and 128 requests per call, 2 passes, GPU alone (`gpu5/throughput.py`).
+
+**Not run (decided now).** The masked joint reader (R4.4): it needs a custom 4-D mask through Ettin's alternating
+local/global attention and unpadding, which cannot be verified within this preparation, and it would push the high
+estimate past the US$75 target; the mechanism is qualified in the text instead. Temperature scaling (R4.7), the CPU
+latency sample > 80 and the decontaminated re-scores are CPU work, outside GPU-5.
+
+### 20.1a Amendments (2026-11-26, written while session A was training J-fresh s0, before any GATE line or any evaluation output)
+
+- **Session B size fixed at 150M by the author; pilot and gate skipped** (`FORCE_SIZE=150`). Manual budget stop instead:
+  if P150 s0's `eta_min` at step 300 exceeds about 130 min, stop and relaunch at 68M. This departs from 20.1 ("gate before
+  any real run"); the paper says so.
+- **`ADD_JFRESH=1` decided now**, before A's J-fresh verdict, so that block 6 has J, J-comp, J-fresh and P at 150M
+  whatever the verdict (the verdict therefore no longer decides it).
+- **Primary family and multiplicity.** Three primary contrasts on pub15 skill (Welch, seeds as units): P − J-fresh
+  (32M, n=3 vs n=5), P − J-comp (32M, n=5 each) and P150 − J-comp150 (n=3 each). Holm over this family of three; every
+  other contrast (S1-60, BTZSC-500, unseen subsets, ECE/Brier/flips, the 2×2 C1–C4, P150 − J-fresh150) is descriptive.
+- **Provisional gate lines.** Any GATE line printed before all seeds of the arms involved are evaluated is provisional;
+  the verdict is the one computed with n as planned (n is printed per arm).
+- **Cross-box sensitivity.** The 32M cells now mix GPU-2/3/4 seeds (software versions not recorded) and GPU-5 seeds
+  (torch 2.11.0+cu128, transformers 5.19.0; `pip_freeze.txt`). Sensitivity check: P − J-comp and P − J-fresh recomputed
+  on GPU-5 seeds only where both arms have GPU-5 seeds (P s3–s4, J-comp s3–s4); reported next to the pooled estimate.
+- **Unseen classes** for every S1 "unseen" number of this session: `audit_r1/s1arena_contamination.json` (143 tasks).
+- **Trainer note.** P150 uses `train_reader5.py` (exact micro-batches; gradients equal to `train_ablate.py` within
+  2.3e-7 on CPU); J150/J-comp150 use `train_ablate.py` as the 32M grid. The 150M arms keep the grid's 24,576-token step,
+  not the 150M v2 stage-1 batch.
+
+### 20.2 Preparation status (2026-11-26)
+
+- **Built inputs** (`gpu5/inputs/`, md5 in `gpu5/inputs.md5.box`): `fresh/fresh500k.jsonl.gz` (197.2 MB, ab164de2…),
+  `fresh/fresh500k.t400.npz` (11.7 MB, c8e98ac1…), with `fresh_summary.json`, `fresh_index.json` (original row index of
+  every row), `disjoint_{candidates,s150}.json`; `req/{s1_all,btzsc_full}.jsonl.gz` (the GPU-1 request files, gzipped
+  for the push; decompressed md5 3159ca24… / 9bbbabf3…). `gpu5/counts/s1_nliwin_{deberta,bart}.json`: the S1 census of
+  the two NLI baselines (real tokenizers).
+- **Budget** (`gpu5/README.md` §1, basis = measured GPU-1/2/3/4 times): session A ≈ 13.4 h ≈ US$26.7 (22.7–32.0)
+  mandatory, ≈ US$30.5 with the optional LLM jobs; session B at 150M ≈ 14 h ≈ US$27.9 (20.5–35.6), at 68M ≈ US$15;
+  total ≈ US$55–58 (43–73), worst case allowed by the gates ≈ US$82.
+- **Dry runs** (Mac CPU; `gpu5/README.md` §6): inputs, engines (tiny stand-ins with the real tokenizers / code), census,
+  the 150M trainer's gradient equivalence, the tables, both sessions end to end with real code (serial) and their
+  parallel control flow with a stub interpreter. Bugs found and fixed are listed there.
+- **Not launched.** No instance, no push, no upload. Launch commands in `gpu5/README.md` §3.

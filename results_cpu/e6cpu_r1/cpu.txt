@@ -1,0 +1,4 @@
+nproc 16
+Model name:                              AMD EPYC 7B12 64-Core Processor
+               total        used        free      shared  buff/cache   available
+Mem:              62           0          59           0           2          61

@@ -1,0 +1,21 @@
+{
+ "engine": "gliclass:knowledgator/gliclass-instruct-large-v1.0@len1024",
+ "requests_file": "/home/ubuntu/req/btzsc_full.jsonl",
+ "questions": {
+  "fit": 151377,
+  "truncated": 1026,
+  "unsupported": 20098
+ },
+ "requests": {
+  "fit": 151377,
+  "truncated": 1026,
+  "unsupported": 20098
+ },
+ "requests_by_class": {},
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 269,
+ "tokens_p95": 1694,
+ "seconds": 217.3
+}

@@ -1,0 +1,20 @@
+{
+ "engine": "unimc:IDEA-CCNL/Erlangshen-UniMC-Albert-235M-English",
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "threads": 30,
+ "requests": 1000,
+ "timed": 1000,
+ "unsupported": 0,
+ "load_s": 4.9,
+ "median_ms": 20.18913500069175,
+ "p95_ms": 55.32548899645917,
+ "mean_ms": 32.17559988906578,
+ "throughput_req_s": 31.03696526451574,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 1753.87109375,
+ "cpu_model": "AMD EPYC 7J13 64-Core Processor",
+ "peak_alloc_mb": 4805.93603515625,
+ "peak_reserved_mb": 5730.0
+}

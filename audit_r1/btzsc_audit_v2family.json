@@ -1,0 +1,917 @@
+{
+ "train_files": [
+  "mix400_s1.train.jsonl.gz",
+  "mix400_s2.train.jsonl.gz",
+  "mix400_s3.train.jsonl.gz",
+  "mix400_s1.dev.jsonl.gz",
+  "mix400_s2.dev.jsonl.gz",
+  "mix400_s3.dev.jsonl.gz"
+ ],
+ "n_targets": 172501,
+ "per_dataset": {
+  "amazonpolarity": {
+   "n": 10000,
+   "short": 0,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "imdb": {
+   "n": 10000,
+   "short": 0,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 1,
+   "c50": 1,
+   "any": 1,
+   "examples": [
+    {
+     "id": 4083,
+     "text": "The Cat in the Hat is just a slap in the face film. Mike Myers as The Cat in the Hat is downright not funny and Mike Myers could not have been any worse. This is his worst film he has ever been in. Th",
+     "kind": "contain 0.93",
+     "src": "t3/imdb",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/imdb": 1
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 1
+   }
+  },
+  "appreviews": {
+   "n": 4000,
+   "short": 2,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "yelpreviews": {
+   "n": 10000,
+   "short": 55,
+   "short_exact": 10,
+   "exact": 1,
+   "substr": 1,
+   "c80": 3,
+   "c50": 4,
+   "any": 4,
+   "examples": [
+    {
+     "id": 2574,
+     "text": "Fresh may be a bit of an overstatement. I got a veggie burrito which at most places cant be screwed up. Out of all my burrito experience, this as at the bottom. \\n\\nThe rice was mushy and not ricey. T",
+     "kind": "contain 0.81",
+     "src": "t3/yelp_review_full/yelp_review_full",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 4080,
+     "text": "I frequent the Joe's in Gilbert. The one at the airport was not even in the same universe as the original. The macaroni was stale (at lunch time.) The chicken was rubbery and the bun looked like a McD",
+     "kind": "contain 0.88",
+     "src": "t3/yelp_review_full/yelp_review_full",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 4826,
+     "text": "Caesars Palace's buffet totally sucks - I've eaten at nearly every buffet in Las Vegas and have got to say that it's probably one of the worst 2. It was a great deal at $34.99 for the bracelet to eat ",
+     "kind": "exact",
+     "src": "t3/yelp_review_full/yelp_review_full",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 9816,
+     "text": "it has everything you need.",
+     "kind": "substr",
+     "src": "src400/exact/ragtruth",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/yelp_review_full/yelp_review_full": 3,
+    "src400/exact/ragtruth": 1
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 4
+   }
+  },
+  "rottentomatoes": {
+   "n": 1066,
+   "short": 34,
+   "short_exact": 2,
+   "exact": 3,
+   "substr": 0,
+   "c80": 3,
+   "c50": 6,
+   "any": 3,
+   "examples": [
+    {
+     "id": 485,
+     "text": "it's provocative stuff , but the speculative effort is hampered by taylor's cartoonish performance and the film's ill-considered notion that hitler's destiny was shaped by the most random of chances .",
+     "kind": "exact",
+     "src": "t3/glue/sst2",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 830,
+     "text": "spider-man is about growing strange hairs , getting a more mature body , and finding it necessary to hide new secretions from the parental units .",
+     "kind": "exact",
+     "src": "t3/glue/sst2",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 870,
+     "text": "it's nice to see piscopo again after all these years , and chaykin and headly are priceless .",
+     "kind": "exact",
+     "src": "t3/glue/sst2",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/glue/sst2": 3
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 3
+   }
+  },
+  "financialphrasebank": {
+   "n": 690,
+   "short": 5,
+   "short_exact": 1,
+   "exact": 77,
+   "substr": 1,
+   "c80": 76,
+   "c50": 77,
+   "any": 78,
+   "examples": [
+    {
+     "id": 4,
+     "text": "Profit for the period was EUR 10.9 mn , down from EUR 14.3 mn in 2009 .",
+     "kind": "exact",
+     "src": "t3/auditor_review",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 8,
+     "text": "L&T 's net profit for the whole 2010 dropped to EUR 36 million from EUR 45 million for 2009 .",
+     "kind": "exact",
+     "src": "t3/financial_phrasebank/sentences_allagree",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 10,
+     "text": "The sale will result in a capital loss of EUR5m for Solidium , which obtained Tikkurila shares in March 2010 .",
+     "kind": "exact",
+     "src": "t3/auditor_review",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 11,
+     "text": "Earnings per share ( EPS ) dropped to EUR 0.21 from EUR 0.31 .",
+     "kind": "exact",
+     "src": "t3/auditor_review",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 14,
+     "text": "The contracts of the employees , 96 of whom are blue-collar workers , will be ended between March and August 2011 .",
+     "kind": "exact",
+     "src": "t3/auditor_review",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/financial_phrasebank/sentences_allagree": 39,
+    "t3/auditor_review": 38,
+    "bekko/laya__ag_news": 1
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 78
+   }
+  },
+  "emotiondair": {
+   "n": 2000,
+   "short": 35,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 2,
+   "c80": 0,
+   "c50": 1,
+   "any": 2,
+   "examples": [
+    {
+     "id": 695,
+     "text": "i am feeling so happy",
+     "kind": "substr",
+     "src": "extra/bfcl-glaive",
+     "file": "mix400_s2.train.jsonl.gz"
+    },
+    {
+     "id": 913,
+     "text": "i woke up feeling fine",
+     "kind": "substr",
+     "src": "bekko/helpsteer3",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "extra/bfcl-glaive": 1,
+    "bekko/helpsteer3": 1
+   },
+   "files": {
+    "mix400_s2.train.jsonl.gz": 1,
+    "mix400_s1.train.jsonl.gz": 1
+   }
+  },
+  "empathetic": {
+   "n": 2542,
+   "short": 0,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "banking77": {
+   "n": 3080,
+   "short": 73,
+   "short_exact": 3,
+   "exact": 9,
+   "substr": 91,
+   "c80": 24,
+   "c50": 78,
+   "any": 119,
+   "examples": [
+    {
+     "id": 3,
+     "text": "I am missing a refund.",
+     "kind": "substr",
+     "src": "pub/banking77",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 36,
+     "text": "How long does it take for a refund?",
+     "kind": "contain 1.00",
+     "src": "src400/teacher/decider_routing_messages",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 75,
+     "text": "I have a new card and I want to activate it",
+     "kind": "exact",
+     "src": "src400/sister/banking77/bitext_retail_banking",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 101,
+     "text": "What is the minimum age?",
+     "kind": "substr",
+     "src": "src400/exact/banking77",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 118,
+     "text": "Is there an age limit?",
+     "kind": "substr",
+     "src": "src400/exact/banking77",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "src400/exact/banking77": 51,
+    "pub/banking77": 33,
+    "bekko/banking77": 10,
+    "src400/sister/banking77/bitext_retail_banking": 5,
+    "t2/opaque/pub/banking77": 5,
+    "t2/keyonly/bekko/minds14": 3,
+    "src400/teacher/decider_routing_messages": 2,
+    "t2/keyonly/bekko/banking77": 2,
+    "t2/nota_present/bekko/minds14": 2,
+    "t2/opaque/bekko/banking77": 2
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 113,
+    "mix400_s2.train.jsonl.gz": 5,
+    "mix400_s3.train.jsonl.gz": 1
+   }
+  },
+  "biasframes_intent": {
+   "n": 3648,
+   "short": 22,
+   "short_exact": 1,
+   "exact": 41,
+   "substr": 1,
+   "c80": 42,
+   "c50": 45,
+   "any": 44,
+   "examples": [
+    {
+     "id": 46,
+     "text": "I need something translated but I would settle for a `` live '' internet sports channel that carries lithuanian or latvian sports .",
+     "kind": "exact",
+     "src": "t3/hate_speech18",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 163,
+     "text": "Bloody hell Bloody heaven BLOODY BELL\u8d85\u597d\u807d!!!!!!!!!!!!!!!",
+     "kind": "exact",
+     "src": "t3/SBIC_Disagreement",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 174,
+     "text": "I've followed Mr. Kievsky 's adventures through VNN for the last couple years .",
+     "kind": "exact",
+     "src": "t3/hate_speech18",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 190,
+     "text": "I recommend to anyone that is traveling to California, specifically to LA, go get yourself a boba drink \ud83e\udd19\ud83c\udffc",
+     "kind": "contain 1.00",
+     "src": "t3/SBIC_Disagreement",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 240,
+     "text": "Yes, a lot of his followers are bots. We have known this. This isn't news.",
+     "kind": "exact",
+     "src": "t3/SBIC_Disagreement",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/SBIC_Disagreement": 29,
+    "t3/hate_speech18": 13,
+    "t2/opaque/bekko/cosmos_qa": 1,
+    "bekko/measuring_hate": 1
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 44
+   }
+  },
+  "massive": {
+   "n": 2974,
+   "short": 678,
+   "short_exact": 58,
+   "exact": 8,
+   "substr": 54,
+   "c80": 12,
+   "c50": 18,
+   "any": 72,
+   "examples": [
+    {
+     "id": 27,
+     "text": "is my alarm set for tomorrow morning",
+     "kind": "substr",
+     "src": "bekko/massive",
+     "file": "mix400_s2.train.jsonl.gz"
+    },
+    {
+     "id": 147,
+     "text": "i can't hear you",
+     "kind": "substr",
+     "src": "src400/exact/newyorker",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 189,
+     "text": "do i have anything planned",
+     "kind": "substr",
+     "src": "bekko/massive",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 199,
+     "text": "do i have any appointments",
+     "kind": "substr",
+     "src": "src400/exact/clinc150",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 214,
+     "text": "what reminders did i set",
+     "kind": "substr",
+     "src": "bekko/mtop",
+     "file": "mix400_s2.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/massive": 15,
+    "src400/exact/clinc150": 7,
+    "pub/when2call": 5,
+    "bekko/hwu64": 5,
+    "t2/opaque/bekko/hwu64": 5,
+    "t2/nota_present/bekko/massive": 4,
+    "bekko/mtop": 3,
+    "t2/opaque/bekko/massive": 3,
+    "extra/bfcl-glaive": 3,
+    "t2/keyonly/bekko/massive": 2
+   },
+   "files": {
+    "mix400_s2.train.jsonl.gz": 10,
+    "mix400_s1.train.jsonl.gz": 62
+   }
+  },
+  "agnews": {
+   "n": 7600,
+   "short": 0,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 22,
+   "c50": 68,
+   "any": 22,
+   "examples": [
+    {
+     "id": 270,
+     "text": "Kmart and Sears announce merger Kmart Holding Corp and Sears, Roebuck and Co said Wednesday that they are merging to form a new retail company called Sears Holdings Corp that will be the US #39; third",
+     "kind": "contain 0.87",
+     "src": "bekko/agnews",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 308,
+     "text": "Parts pinch shuts down Ford plant Workers at the Ford plant in Hapeville are getting a second unexpected day off during the dog days of summer. The company has stopped assembly-line production at the ",
+     "kind": "contain 0.85",
+     "src": "bekko/synthetic_relevance__agnews",
+     "file": "mix400_s2.train.jsonl.gz"
+    },
+    {
+     "id": 580,
+     "text": "Cocoa Price Off, Ivory Coast Shot to Bits (Reuters) Reuters - World cocoa prices rose from intraday\\lows, but exports from the Ivory Coast, the key global\\supplier, remain on hold after mob violence a",
+     "kind": "contain 0.80",
+     "src": "t2/keyonly/bekko/laya__ag_news",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 610,
+     "text": "Insurance Probe Rattles Stocks  NEW YORK (Reuters) - An investigation into U.S. insurers  and brokers rattled insurance industry stocks for a second day  on Friday as investors, shaken further by subp",
+     "kind": "contain 0.85",
+     "src": "bekko/laya__ag_news",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 955,
+     "text": "EU, US Talks On Aircraft Aid Grounded US and EU negotiators traded arguments on Thursday over state aid for aircraft rivals Airbus and Boeing, but wound up no closer on a sensitive issue that has gath",
+     "kind": "contain 0.82",
+     "src": "bekko/synthetic_relevance__agnews",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "bekko/synthetic_relevance__agnews": 9,
+    "bekko/agnews": 7,
+    "bekko/laya__ag_news": 4,
+    "t2/keyonly/bekko/laya__ag_news": 1,
+    "t2/opaque/bekko/laya__ag_news": 1
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 19,
+    "mix400_s2.train.jsonl.gz": 3
+   }
+  },
+  "yahootopics": {
+   "n": 45002,
+   "short": 4,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 1,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "trueteacher": {
+   "n": 8955,
+   "short": 0,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "manifesto": {
+   "n": 17018,
+   "short": 17,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 1,
+   "c80": 2,
+   "c50": 5,
+   "any": 3,
+   "examples": [
+    {
+     "id": 8707,
+     "text": "A new economic contract that raises wages and restores workers\u2019 rights to organize, join a union, and collectively bargain.",
+     "kind": "contain 1.00",
+     "src": "t3/Pol_NLI",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 10420,
+     "text": "The rule of law demands that injured parties have access to the forums to vindicate their rights, but the rule of law does not mean the rule of lawyers \u2014 especially trial lawyers who manipulate the sy",
+     "kind": "contain 0.91",
+     "src": "t3/Pol_NLI",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 13762,
+     "text": "clean energy and water infrastructure, broadband",
+     "kind": "substr",
+     "src": "t3/Pol_NLI",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/Pol_NLI": 3
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 3
+   }
+  },
+  "capsotu": {
+   "n": 3355,
+   "short": 3,
+   "short_exact": 0,
+   "exact": 0,
+   "substr": 0,
+   "c80": 0,
+   "c50": 0,
+   "any": 0,
+   "examples": [],
+   "srcs": {},
+   "files": {}
+  },
+  "biasframes_offensive": {
+   "n": 3838,
+   "short": 24,
+   "short_exact": 1,
+   "exact": 43,
+   "substr": 1,
+   "c80": 44,
+   "c50": 47,
+   "any": 46,
+   "examples": [
+    {
+     "id": 3,
+     "text": "I've followed Mr. Kievsky 's adventures through VNN for the last couple years .",
+     "kind": "exact",
+     "src": "t3/hate_speech18",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 94,
+     "text": "Worker: Thank you , I took a note of all that information and will use it to the best of my ability .",
+     "kind": "exact",
+     "src": "t3/SBIC_Disagreement",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 126,
+     "text": "I recommend to anyone that is traveling to California, specifically to LA, go get yourself a boba drink \ud83e\udd19\ud83c\udffc",
+     "kind": "contain 1.00",
+     "src": "t3/SBIC_Disagreement",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 275,
+     "text": "I bought a Glock too , and shot about 2,000 rounds out of it last year .",
+     "kind": "exact",
+     "src": "t3/hate_speech18",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 289,
+     "text": "Thanks to all my followers for helping me hit 300 score!",
+     "kind": "exact",
+     "src": "t3/SBIC_Disagreement",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/SBIC_Disagreement": 30,
+    "t3/hate_speech18": 13,
+    "t2/opaque/bekko/cosmos_qa": 1,
+    "bekko/measuring_hate": 1,
+    "bekko/qasper": 1
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 45,
+    "mix400_s3.train.jsonl.gz": 1
+   }
+  },
+  "biasframes_sex": {
+   "n": 4404,
+   "short": 30,
+   "short_exact": 1,
+   "exact": 49,
+   "substr": 1,
+   "c80": 50,
+   "c50": 54,
+   "any": 52,
+   "examples": [
+    {
+     "id": 6,
+     "text": "Thanks to all my followers for helping me hit 300 score!",
+     "kind": "exact",
+     "src": "t3/SBIC_Disagreement",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 174,
+     "text": "Ironically, I just started looking into how to get my license yesterday and then I see this post today .",
+     "kind": "exact",
+     "src": "t3/hate_speech18",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 255,
+     "text": "What's common between Newton and the kid i stabbed to death? Newton Died virgin.",
+     "kind": "exact",
+     "src": "t3/SBIC_Disagreement",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 265,
+     "text": "My brother told me that he wanted to kill himself I told him that if he really wanted to he wouldn't talk about it.\n\nThat shut him up.",
+     "kind": "exact",
+     "src": "t3/SBIC_Disagreement",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 531,
+     "text": "I bought a Glock too , and shot about 2,000 rounds out of it last year .",
+     "kind": "exact",
+     "src": "t3/hate_speech18",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/SBIC_Disagreement": 33,
+    "t3/hate_speech18": 16,
+    "bekko/measuring_hate": 1,
+    "bekko/qasper": 1,
+    "t2/opaque/bekko/cosmos_qa": 1
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 51,
+    "mix400_s3.train.jsonl.gz": 1
+   }
+  },
+  "wikitoxic_toxicaggregated": {
+   "n": 10000,
+   "short": 567,
+   "short_exact": 33,
+   "exact": 1,
+   "substr": 4,
+   "c80": 14,
+   "c50": 25,
+   "any": 18,
+   "examples": [
+    {
+     "id": 13,
+     "text": "near the bottom of this page",
+     "kind": "substr",
+     "src": "src400/sister/ragtruth/ragbench_techqa",
+     "file": "mix400_s2.train.jsonl.gz"
+    },
+    {
+     "id": 58,
+     "text": "\" \u2014 Preceding unsigned comment added by   \u2022    \n\n  \n \"",
+     "kind": "substr",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 134,
+     "text": "Please do not add nonsense to Wikipedia. It is considered vandalism. If you would like to experiment, use the sandbox. Thank you.  \u2014",
+     "kind": "exact",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 576,
+     "text": "==Image source problem with Image:OMFICA_Logo_new.png== \n\n Thanks for uploading Image:OMFICA_Logo_new.png. I noticed that the file's description page currently doesn't specify who created the content,",
+     "kind": "contain 0.86",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 1545,
+     "text": "==December 2006== \n Please do not add nonsense to Wikipedia. It is considered vandalism. If you would like to experiment, use the sandbox. Thank you.   |",
+     "kind": "contain 0.88",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/jigsaw_toxicity": 14,
+    "src400/sister/ragtruth/ragbench_techqa": 1,
+    "t1/gutenberg-poetry": 1,
+    "t3/Politeness_Disagreement": 1,
+    "t3/quail": 1
+   },
+   "files": {
+    "mix400_s2.train.jsonl.gz": 1,
+    "mix400_s1.train.jsonl.gz": 17
+   }
+  },
+  "wikitoxic_obscene": {
+   "n": 8691,
+   "short": 470,
+   "short_exact": 22,
+   "exact": 3,
+   "substr": 4,
+   "c80": 13,
+   "c50": 24,
+   "any": 18,
+   "examples": [
+    {
+     "id": 684,
+     "text": "A \n #B \n #[ C] \n #[ D] \n #[ E] \n #[ F] \n #[ G] \n #[ H] \n #[ I] \n #[ J] \n #[ K] \n #[ L]",
+     "kind": "contain 1.00",
+     "src": "bekko/synthetic_relevance__trivia_qa",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 691,
+     "text": ":Please do not add nonsense to Wikipedia. It is considered vandalism. If you would like to experiment, use the sandbox. Thank you.  -",
+     "kind": "exact",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 968,
+     "text": "\"Please do not add nonsense to Wikipedia. It is considered vandalism. If you would like to experiment, use the sandbox. Thank you.   \u2014   \"",
+     "kind": "exact",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 1379,
+     "text": "\" \n \u2014\u00a0Preceding unsigned comment added by   \u2022  \"",
+     "kind": "substr",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 1642,
+     "text": "== Omar  == \n\n Please do not add nonsense to Wikipedia. It is considered vandalism. If you would like to experiment, use the sandbox. Thank you.",
+     "kind": "contain 0.94",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/jigsaw_toxicity": 12,
+    "bekko/synthetic_relevance__trivia_qa": 1,
+    "bekko/taskmaster": 1,
+    "t3/imdb": 1,
+    "t3/scruples/verdict_votes": 1,
+    "t2/keyonly/bekko/laya__typed_decisions": 1,
+    "bekko/helpsteer2": 1
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 18
+   }
+  },
+  "wikitoxic_threat": {
+   "n": 5211,
+   "short": 202,
+   "short_exact": 20,
+   "exact": 3,
+   "substr": 4,
+   "c80": 6,
+   "c50": 14,
+   "any": 11,
+   "examples": [
+    {
+     "id": 141,
+     "text": "\"Please do not add nonsense to Wikipedia. It is considered vandalism. If you would like to experiment, use the sandbox. Thank you.     \"",
+     "kind": "exact",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 559,
+     "text": ":::Alright, thank you very much.",
+     "kind": "exact",
+     "src": "t2/nota_present/bekko/taskmaster",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 1162,
+     "text": "==Unspecified source for Image:Bboom-robot.jpg== \n\n Thanks for uploading Image:Bboom-robot.jpg. I noticed that the file's description page currently doesn't specify who created the content, so the cop",
+     "kind": "contain 0.95",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 1185,
+     "text": "The article BCHW has been speedily deleted from Wikipedia. This was done because the article seemed to be about a person, group of people, band, club, company, or web content, but it did not indicate ",
+     "kind": "contain 0.98",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 1868,
+     "text": "\" \n :::::I'll take a look. \u2014 \u00b7 [  ]  \"",
+     "kind": "substr",
+     "src": "pub/esci",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/jigsaw_toxicity": 7,
+    "t2/nota_present/bekko/taskmaster": 1,
+    "pub/esci": 1,
+    "src400/docs/cfpb_issue": 1,
+    "t3/liar": 1
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 11
+   }
+  },
+  "wikitoxic_insult": {
+   "n": 8427,
+   "short": 426,
+   "short_exact": 18,
+   "exact": 2,
+   "substr": 5,
+   "c80": 13,
+   "c50": 27,
+   "any": 19,
+   "examples": [
+    {
+     "id": 139,
+     "text": "\"  \u2014 Preceding unsigned comment added by   \u2022   \"",
+     "kind": "substr",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 412,
+     "text": "This is the way to go",
+     "kind": "substr",
+     "src": "t3/liar",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 1012,
+     "text": "==Image source problem with Image:Jana Bobosikova2008.jpg== \n\n Thanks for uploading Image:Jana Bobosikova2008.jpg. I noticed that the file's description page currently doesn't specify who created the ",
+     "kind": "contain 0.86",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 1069,
+     "text": ":::Replied on your talk page.",
+     "kind": "substr",
+     "src": "t3/jigsaw_toxicity",
+     "file": "mix400_s1.train.jsonl.gz"
+    },
+    {
+     "id": 1470,
+     "text": "at least for a while.",
+     "kind": "substr",
+     "src": "src400/exact/hellaswag",
+     "file": "mix400_s1.train.jsonl.gz"
+    }
+   ],
+   "srcs": {
+    "t3/jigsaw_toxicity": 15,
+    "src400/exact/hellaswag": 2,
+    "t3/liar": 1,
+    "t2/nota_present/bekko/taskmaster": 1
+   },
+   "files": {
+    "mix400_s1.train.jsonl.gz": 19
+   }
+  }
+ }
+}

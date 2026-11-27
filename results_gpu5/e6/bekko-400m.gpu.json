@@ -1,0 +1,20 @@
+{
+ "engine": "bekko:hotchpotch/bekko-system-one-v0-400m@1960df56",
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "threads": 30,
+ "requests": 1000,
+ "timed": 1000,
+ "unsupported": 0,
+ "load_s": 12.0,
+ "median_ms": 45.669904498936376,
+ "p95_ms": 270.25595599843655,
+ "mean_ms": 70.77312119022099,
+ "throughput_req_s": 14.121042931950104,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 3926.66015625,
+ "cpu_model": "AMD EPYC 7J13 64-Core Processor",
+ "peak_alloc_mb": 4037.44873046875,
+ "peak_reserved_mb": 4254.0
+}

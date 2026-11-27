@@ -1,0 +1,20 @@
+{
+ "engine": "nli-win:facebook/bart-large-mnli@1024/ov64/max",
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "threads": 30,
+ "requests": 1000,
+ "timed": 980,
+ "unsupported": 20,
+ "load_s": 5.1,
+ "median_ms": 22.308368999802042,
+ "p95_ms": 2125.1427169991075,
+ "mean_ms": 238.87680515525025,
+ "throughput_req_s": 4.17976417556687,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 3189.203125,
+ "cpu_model": "AMD EPYC 7J13 64-Core Processor",
+ "peak_alloc_mb": 8533.58056640625,
+ "peak_reserved_mb": 8998.0
+}

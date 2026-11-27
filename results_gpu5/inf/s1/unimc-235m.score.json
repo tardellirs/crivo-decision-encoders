@@ -1,0 +1,1958 @@
+{
+ "summary": {
+  "accuracy": 0.3707670016702887,
+  "brier": 0.8000063126689124,
+  "tasks": 209,
+  "questions": 72817
+ },
+ "domains": {
+  "basic_cls": {
+   "accuracy": 0.21719666641636814,
+   "brier": 0.9146624645837159,
+   "tasks": 21
+  },
+  "batch": {
+   "accuracy": 0.3353333333333333,
+   "brier": 0.8574859890910104,
+   "tasks": 6
+  },
+  "code": {
+   "accuracy": 0.38188051961279423,
+   "brier": 0.8264897174754405,
+   "tasks": 17
+  },
+  "dialog": {
+   "accuracy": 0.43989131725305625,
+   "brier": 0.7353323858639846,
+   "tasks": 10
+  },
+  "fore": {
+   "accuracy": 0.2807998166671618,
+   "brier": 0.9469074614915367,
+   "tasks": 5
+  },
+  "judge": {
+   "accuracy": 0.4322511213907368,
+   "brier": 0.7209527644742262,
+   "tasks": 24
+  },
+  "know": {
+   "accuracy": 0.43766256402856935,
+   "brier": 0.8221614326692583,
+   "tasks": 30
+  },
+  "pro": {
+   "accuracy": 0.26368333719440573,
+   "brier": 0.8381083264120184,
+   "tasks": 25
+  },
+  "ret": {
+   "accuracy": 0.43183734611827823,
+   "brier": 0.922219676008487,
+   "tasks": 11
+  },
+  "route": {
+   "accuracy": 0.41480294447894145,
+   "brier": 0.7244776494564458,
+   "tasks": 18
+  },
+  "safety": {
+   "accuracy": 0.4007131942478959,
+   "brier": 0.8865901262483926,
+   "tasks": 16
+  },
+  "social": {
+   "accuracy": 0.36332135289728257,
+   "brier": 0.4151305340468054,
+   "tasks": 13
+  },
+  "struct": {
+   "accuracy": 0.3980809613396007,
+   "brier": 0.847902670551293,
+   "tasks": 13
+  }
+ },
+ "tasks": {
+  "basic_cls/entity_relation/fewnerd": {
+   "domain": "basic_cls",
+   "n_questions": 167,
+   "accuracy": 0.16766467065868262,
+   "accuracy_se": 0.02899451847567283,
+   "brier": 0.9332194732607423,
+   "ece": 0.07647112715794,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/entity_relation/fewrel": {
+   "domain": "basic_cls",
+   "n_questions": 167,
+   "accuracy": 0.011976047904191617,
+   "accuracy_se": 0.008442799092171497,
+   "brier": 1.0321144622360579,
+   "ece": 0.17783675538677263,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/entity_relation/semeval2010_task8": {
+   "domain": "basic_cls",
+   "n_questions": 166,
+   "accuracy": 0.0783132530120482,
+   "accuracy_se": 0.02091545570533748,
+   "brier": 0.9664360628302754,
+   "ece": 0.04994550458818093,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/intent/clinc150": {
+   "domain": "basic_cls",
+   "n_questions": 250,
+   "accuracy": 0.004,
+   "accuracy_se": 0.004,
+   "brier": 1.0142981958405317,
+   "ece": 0.10389577596721292,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/intent/massive_en": {
+   "domain": "basic_cls",
+   "n_questions": 250,
+   "accuracy": 0.24,
+   "accuracy_se": 0.027065293652238982,
+   "brier": 0.9258898415012456,
+   "ece": 0.15491375897859364,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/language_style/cefr_sp": {
+   "domain": "basic_cls",
+   "n_questions": 167,
+   "accuracy": 0.3592814371257485,
+   "accuracy_se": 0.0372389132901021,
+   "brier": 0.47968855361498225,
+   "ece": 0.08061252729374062,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/language_style/pavlick_formality": {
+   "domain": "basic_cls",
+   "n_questions": 167,
+   "accuracy": 0.1437125748502994,
+   "accuracy_se": 0.02722720895927504,
+   "brier": 0.9657714499504491,
+   "ece": 0.23599371559973753,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/language_style/wili2018": {
+   "domain": "basic_cls",
+   "n_questions": 166,
+   "accuracy": 0.012048192771084338,
+   "accuracy_se": 0.008493503336163765,
+   "brier": 0.9955260637249523,
+   "ece": 0.017282766855178065,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/multilabel/goemotions": {
+   "domain": "basic_cls",
+   "n_questions": 7000,
+   "accuracy": 0.04285714285714286,
+   "accuracy_se": 0.0024209286606248896,
+   "brier": 1.8028415799350779,
+   "ece": 0.9361785483789002,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/nli/anli_r3": {
+   "domain": "basic_cls",
+   "n_questions": 250,
+   "accuracy": 0.336,
+   "accuracy_se": 0.029933259094191533,
+   "brier": 0.9796769448279667,
+   "ece": 0.4633032288986285,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/nli/chaosnli": {
+   "domain": "basic_cls",
+   "n_questions": 250,
+   "accuracy": 0.452,
+   "accuracy_se": 0.03153986449255664,
+   "brier": 0.4464088724535703,
+   "ece": 0.3356147166846273,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/sentiment/sst5": {
+   "domain": "basic_cls",
+   "n_questions": 167,
+   "accuracy": 0.33532934131736525,
+   "accuracy_se": 0.03664249082074465,
+   "brier": 0.7534602669438301,
+   "ece": 0.1637378027294091,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/sentiment/tweeteval_sentiment": {
+   "domain": "basic_cls",
+   "n_questions": 166,
+   "accuracy": 0.4457831325301205,
+   "accuracy_se": 0.03869543323472097,
+   "brier": 0.8867875810279534,
+   "ece": 0.40166258083077766,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/spam_phishing/sms_spam": {
+   "domain": "basic_cls",
+   "n_questions": 167,
+   "accuracy": 0.20359281437125748,
+   "accuracy_se": 0.031253219622833436,
+   "brier": 0.8525913103326406,
+   "ece": 0.49447067069843903,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/spam_phishing/spamassassin_nazario": {
+   "domain": "basic_cls",
+   "n_questions": 166,
+   "accuracy": 0.3313253012048193,
+   "accuracy_se": 0.036643147772880844,
+   "brier": 1.0615303507847758,
+   "ece": 0.5147312753470723,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/stance_sarcasm_humor/isarcasmeval": {
+   "domain": "basic_cls",
+   "n_questions": 167,
+   "accuracy": 0.12574850299401197,
+   "accuracy_se": 0.025734489654230884,
+   "brier": 1.2017593841187348,
+   "ece": 0.6957639808571894,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/topic/20newsgroups": {
+   "domain": "basic_cls",
+   "n_questions": 167,
+   "accuracy": 0.24550898203592814,
+   "accuracy_se": 0.03340463153945587,
+   "brier": 0.904988980807036,
+   "ece": 0.14875188834456132,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/topic/dbpedia_l2": {
+   "domain": "basic_cls",
+   "n_questions": 167,
+   "accuracy": 0.05389221556886228,
+   "accuracy_se": 0.01752585777594867,
+   "brier": 0.975454586662337,
+   "ece": 0.05667942119611555,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/topic/wos46985": {
+   "domain": "basic_cls",
+   "n_questions": 166,
+   "accuracy": 0.024096385542168676,
+   "accuracy_se": 0.011938161308599092,
+   "brier": 0.9904654356753504,
+   "ece": 0.04383746085194868,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/toxicity/civil_comments": {
+   "domain": "basic_cls",
+   "n_questions": 250,
+   "accuracy": 0.524,
+   "accuracy_se": 0.03164968895968774,
+   "brier": 0.3282123768237334,
+   "ece": 0.1657294630862615,
+   "unanswered_rate": 0.0
+  },
+  "basic_cls/toxicity/dynahate": {
+   "domain": "basic_cls",
+   "n_questions": 250,
+   "accuracy": 0.424,
+   "accuracy_se": 0.03131803437491622,
+   "brier": 0.7107899829057932,
+   "ece": 0.28511847414651353,
+   "unanswered_rate": 0.0
+  },
+  "batch/semantic_filter/clothing_reviews": {
+   "domain": "batch",
+   "n_questions": 250,
+   "accuracy": 0.492,
+   "accuracy_se": 0.03168215643141386,
+   "brier": 0.9860457928555851,
+   "ece": 0.49709558275278454,
+   "unanswered_rate": 0.0
+  },
+  "batch/semantic_filter/job_postings": {
+   "domain": "batch",
+   "n_questions": 250,
+   "accuracy": 0.496,
+   "accuracy_se": 0.0316851985511992,
+   "brier": 0.9296610320942563,
+   "ece": 0.46830299653533686,
+   "unanswered_rate": 0.0
+  },
+  "batch/semantic_grouping/abo_product_types": {
+   "domain": "batch",
+   "n_questions": 250,
+   "accuracy": 0.184,
+   "accuracy_se": 0.024555812994222555,
+   "brier": 0.9238292003032315,
+   "ece": 0.08346021289107075,
+   "unanswered_rate": 0.0
+  },
+  "batch/semantic_grouping/airline_complaints": {
+   "domain": "batch",
+   "n_questions": 250,
+   "accuracy": 0.28,
+   "accuracy_se": 0.02845414827783231,
+   "brier": 0.8179193711262756,
+   "ece": 0.07943141841743999,
+   "unanswered_rate": 0.0
+  },
+  "batch/semantic_ranking/trec_clinical_trials": {
+   "domain": "batch",
+   "n_questions": 250,
+   "accuracy": 0.328,
+   "accuracy_se": 0.029752391824475363,
+   "brier": 0.6958629334796397,
+   "ece": 0.1154977347368335,
+   "unanswered_rate": 0.0
+  },
+  "batch/semantic_ranking/tripadvisor_aspects": {
+   "domain": "batch",
+   "n_questions": 250,
+   "accuracy": 0.232,
+   "accuracy_se": 0.026750070374865206,
+   "brier": 0.7915976046870741,
+   "ece": 0.18210968525602764,
+   "unanswered_rate": 0.0
+  },
+  "code/code_search/codesearchnet_challenge": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.168,
+   "accuracy_se": 0.023692813205492536,
+   "brier": 0.7356110647448388,
+   "ece": 0.26763630902719565,
+   "unanswered_rate": 0.0
+  },
+  "code/code_search/cosqa": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.48,
+   "accuracy_se": 0.03166085340849512,
+   "brier": 0.5810877410220332,
+   "ece": 0.21150590864898297,
+   "unanswered_rate": 0.0
+  },
+  "code/commit_classification/codereviewer_quality": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.496,
+   "accuracy_se": 0.0316851985511992,
+   "brier": 0.8299519163318771,
+   "ece": 0.39389686860524936,
+   "unanswered_rate": 0.0
+  },
+  "code/commit_classification/conventional_commits": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.1,
+   "accuracy_se": 0.01901172751573434,
+   "brier": 1.3603959424988554,
+   "ece": 0.6444404058754779,
+   "unanswered_rate": 0.0
+  },
+  "code/fault_localization/swe_bench_file": {
+   "domain": "code",
+   "n_questions": 167,
+   "accuracy": 0.3473053892215569,
+   "accuracy_se": 0.036953598047686755,
+   "brier": 0.7990321444586979,
+   "ece": 0.13308339121091722,
+   "unanswered_rate": 0.0
+  },
+  "code/fault_localization/swe_bench_function": {
+   "domain": "code",
+   "n_questions": 167,
+   "accuracy": 0.0658682634730539,
+   "accuracy_se": 0.0192525440878865,
+   "brier": 0.94636451718565,
+   "ece": 0.10182036232048002,
+   "unanswered_rate": 0.0
+  },
+  "code/fault_localization/swe_bench_live_file": {
+   "domain": "code",
+   "n_questions": 166,
+   "accuracy": 0.19879518072289157,
+   "accuracy_se": 0.031069390260789462,
+   "brier": 0.8611034394684793,
+   "ece": 0.07806819201076799,
+   "unanswered_rate": 0.0
+  },
+  "code/output_prediction/cruxeval": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.332,
+   "accuracy_se": 0.029844039047465857,
+   "brier": 0.8337477328989222,
+   "ece": 0.19570847648405443,
+   "unanswered_rate": 0.0
+  },
+  "code/output_prediction/livecodebench_execution": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.304,
+   "accuracy_se": 0.029150213374159652,
+   "brier": 0.8461583200204883,
+   "ece": 0.24696136558928483,
+   "unanswered_rate": 0.0
+  },
+  "code/patch_correctness/swe_bench_extra_pairwise": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.484,
+   "accuracy_se": 0.03166998503010743,
+   "brier": 0.5705132361183683,
+   "ece": 0.17103667889514212,
+   "unanswered_rate": 0.0
+  },
+  "code/patch_correctness/swe_rebench": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.9313750923533377,
+   "ece": 0.4605208480932894,
+   "unanswered_rate": 0.0
+  },
+  "code/static_analysis_triage/d2a": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.488,
+   "accuracy_se": 0.03167708558254714,
+   "brier": 0.9798003941896768,
+   "ece": 0.4927793171118953,
+   "unanswered_rate": 0.0
+  },
+  "code/static_analysis_triage/owasp_benchmark": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.52,
+   "accuracy_se": 0.03166085340849512,
+   "brier": 0.9373390694252948,
+   "ece": 0.46818945645011334,
+   "unanswered_rate": 0.0
+  },
+  "code/test_outcome/humanevalfix": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.927289146689531,
+   "ece": 0.46066616589402665,
+   "unanswered_rate": 0.0
+  },
+  "code/test_outcome/livecodebench": {
+   "domain": "code",
+   "n_questions": 136,
+   "accuracy": 0.5,
+   "accuracy_se": 0.043033148291193514,
+   "brier": 0.8597694596028559,
+   "ece": 0.42364130910964576,
+   "unanswered_rate": 0.0
+  },
+  "code/vulnerability/primevul_paired": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.508,
+   "accuracy_se": 0.03168215643141386,
+   "brier": 0.5231397717565403,
+   "ece": 0.10715123598393934,
+   "unanswered_rate": 0.0
+  },
+  "code/vulnerability/secvuleval_paired": {
+   "domain": "code",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.5276462083170437,
+   "ece": 0.09943355308275112,
+   "unanswered_rate": 0.0
+  },
+  "dialog/clarification_need/ambigqa": {
+   "domain": "dialog",
+   "n_questions": 250,
+   "accuracy": 0.548,
+   "accuracy_se": 0.03153986449255664,
+   "brier": 0.73195045528344,
+   "ece": 0.34354434161487024,
+   "unanswered_rate": 0.0
+  },
+  "dialog/clarification_need/sharc": {
+   "domain": "dialog",
+   "n_questions": 250,
+   "accuracy": 0.344,
+   "accuracy_se": 0.030104503392316437,
+   "brier": 0.7500549488032189,
+   "ece": 0.1622915238008206,
+   "unanswered_rate": 0.0
+  },
+  "dialog/end_of_turn/switchboard": {
+   "domain": "dialog",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.6530971233915371,
+   "ece": 0.26536568884643447,
+   "unanswered_rate": 0.0
+  },
+  "dialog/end_of_turn/taskmaster1_woz": {
+   "domain": "dialog",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.6844918404054554,
+   "ece": 0.2954994847952714,
+   "unanswered_rate": 0.0
+  },
+  "dialog/human_handoff/abcd": {
+   "domain": "dialog",
+   "n_questions": 220,
+   "accuracy": 0.3409090909090909,
+   "accuracy_se": 0.03203095553573994,
+   "brier": 1.2410655177373153,
+   "ece": 0.6166998963504575,
+   "unanswered_rate": 0.0
+  },
+  "dialog/human_handoff/scope_cards": {
+   "domain": "dialog",
+   "n_questions": 250,
+   "accuracy": 0.568,
+   "accuracy_se": 0.03139181076542942,
+   "brier": 0.8163027373922552,
+   "ece": 0.39931731803648696,
+   "unanswered_rate": 0.0
+  },
+  "dialog/state_tracking/multiwoz22": {
+   "domain": "dialog",
+   "n_questions": 1637,
+   "accuracy": 0.5839951130116066,
+   "accuracy_se": 0.012186028037627486,
+   "brier": 0.567508999847196,
+   "ece": 0.12564052112422758,
+   "unanswered_rate": 0.0
+  },
+  "dialog/state_tracking/sgd": {
+   "domain": "dialog",
+   "n_questions": 1115,
+   "accuracy": 0.4260089686098655,
+   "accuracy_se": 0.01481560289406892,
+   "brier": 0.7528103909725106,
+   "ece": 0.3115843340569152,
+   "unanswered_rate": 0.0
+  },
+  "dialog/user_satisfaction/emowoz": {
+   "domain": "dialog",
+   "n_questions": 250,
+   "accuracy": 0.344,
+   "accuracy_se": 0.030104503392316437,
+   "brier": 0.6472568948877276,
+   "ece": 0.14564326605255234,
+   "unanswered_rate": 0.0
+  },
+  "dialog/user_satisfaction/uss": {
+   "domain": "dialog",
+   "n_questions": 250,
+   "accuracy": 0.244,
+   "accuracy_se": 0.027217995464553113,
+   "brier": 0.5087849499191897,
+   "ece": 0.0815114054098538,
+   "unanswered_rate": 0.0
+  },
+  "fore/binary_events/forecastbench_datasets": {
+   "domain": "fore",
+   "n_questions": 167,
+   "accuracy": 0.4550898203592814,
+   "accuracy_se": 0.03865066558792213,
+   "brier": 0.8414912916691157,
+   "ece": 0.4177045430931894,
+   "unanswered_rate": 0.0
+  },
+  "fore/binary_events/forecastbench_markets": {
+   "domain": "fore",
+   "n_questions": 167,
+   "accuracy": 0.23353293413173654,
+   "accuracy_se": 0.032837249529643,
+   "brier": 1.288454699326411,
+   "ece": 0.682726891348811,
+   "unanswered_rate": 0.0
+  },
+  "fore/binary_events/halawi_2024": {
+   "domain": "fore",
+   "n_questions": 166,
+   "accuracy": 0.37349397590361444,
+   "accuracy_se": 0.037658451171688576,
+   "brier": 0.9753973094077708,
+   "ece": 0.49494593784871665,
+   "unanswered_rate": 0.0
+  },
+  "fore/multi_outcome/fred_races": {
+   "domain": "fore",
+   "n_questions": 170,
+   "accuracy": 0.20588235294117646,
+   "accuracy_se": 0.031103454943139184,
+   "brier": 0.7895069753119013,
+   "ece": 0.18231271023994974,
+   "unanswered_rate": 0.0
+  },
+  "fore/numeric_bins/fred_daily": {
+   "domain": "fore",
+   "n_questions": 250,
+   "accuracy": 0.136,
+   "accuracy_se": 0.021723342617052086,
+   "brier": 0.8396870317424845,
+   "ece": 0.16202834973246039,
+   "unanswered_rate": 0.0
+  },
+  "judge/agent_trajectory/agentrewardbench": {
+   "domain": "judge",
+   "n_questions": 1000,
+   "accuracy": 0.276,
+   "accuracy_se": 0.014142984975740588,
+   "brier": 0.9537120275482084,
+   "ece": 0.4161046843880696,
+   "unanswered_rate": 0.0
+  },
+  "judge/agent_trajectory/tau_bench": {
+   "domain": "judge",
+   "n_questions": 250,
+   "accuracy": 0.6,
+   "accuracy_se": 0.031046021028253316,
+   "brier": 0.7540229372510743,
+   "ece": 0.36881002968295,
+   "unanswered_rate": 0.0
+  },
+  "judge/atomic_factuality/factscore": {
+   "domain": "judge",
+   "n_questions": 927,
+   "accuracy": 0.6914778856526429,
+   "accuracy_se": 0.015178428313747994,
+   "brier": 0.6154918413708292,
+   "ece": 0.3071776118963756,
+   "unanswered_rate": 0.0
+  },
+  "judge/atomic_factuality/felm": {
+   "domain": "judge",
+   "n_questions": 1229,
+   "accuracy": 0.8136696501220505,
+   "accuracy_se": 0.011111346087805426,
+   "brier": 0.37247941507125454,
+   "ece": 0.18603758996047742,
+   "unanswered_rate": 0.0
+  },
+  "judge/instruction_following/ifbench": {
+   "domain": "judge",
+   "n_questions": 270,
+   "accuracy": 0.3111111111111111,
+   "accuracy_se": 0.028226446749683488,
+   "brier": 1.3285110932129311,
+   "ece": 0.6710635676394271,
+   "unanswered_rate": 0.0
+  },
+  "judge/instruction_following/ifeval_ppe": {
+   "domain": "judge",
+   "n_questions": 458,
+   "accuracy": 0.7205240174672489,
+   "accuracy_se": 0.02099125366053512,
+   "brier": 0.5434655561729932,
+   "ece": 0.2658973010508236,
+   "unanswered_rate": 0.0
+  },
+  "judge/pairwise_preference/judgebench": {
+   "domain": "judge",
+   "n_questions": 166,
+   "accuracy": 0.4879518072289157,
+   "accuracy_se": 0.03891364495835819,
+   "brier": 0.5331801203318602,
+   "ece": 0.12256212571220626,
+   "unanswered_rate": 0.0
+  },
+  "judge/pairwise_preference/reward_bench_2": {
+   "domain": "judge",
+   "n_questions": 166,
+   "accuracy": 0.4759036144578313,
+   "accuracy_se": 0.03887971849597267,
+   "brier": 0.5562797985475416,
+   "ece": 0.17668768574456994,
+   "unanswered_rate": 0.0
+  },
+  "judge/pairwise_preference/rm_bench": {
+   "domain": "judge",
+   "n_questions": 166,
+   "accuracy": 0.4879518072289157,
+   "accuracy_se": 0.03891364495835819,
+   "brier": 0.5477289544521098,
+   "ece": 0.13964090453157668,
+   "unanswered_rate": 0.0
+  },
+  "judge/pointwise_rating/biggen_bench": {
+   "domain": "judge",
+   "n_questions": 250,
+   "accuracy": 0.16,
+   "accuracy_se": 0.023232714782060626,
+   "brier": 0.8705348289688729,
+   "ece": 0.1582826397662303,
+   "unanswered_rate": 0.0
+  },
+  "judge/pointwise_rating/helpsteer2": {
+   "domain": "judge",
+   "n_questions": 1250,
+   "accuracy": 0.0632,
+   "accuracy_se": 0.00688494952951866,
+   "brier": 0.557103229915784,
+   "ece": 0.336022730829695,
+   "unanswered_rate": 0.0
+  },
+  "judge/process_reward/mr_ben": {
+   "domain": "judge",
+   "n_questions": 167,
+   "accuracy": 0.19161676646706588,
+   "accuracy_se": 0.0305471964753666,
+   "brier": 0.8594227330025779,
+   "ece": 0.07499173384403107,
+   "unanswered_rate": 0.0
+  },
+  "judge/process_reward/prm800k": {
+   "domain": "judge",
+   "n_questions": 167,
+   "accuracy": 0.0718562874251497,
+   "accuracy_se": 0.0200440721313352,
+   "brier": 0.9303833319802864,
+   "ece": 0.11257679563604248,
+   "unanswered_rate": 0.0
+  },
+  "judge/process_reward/processbench": {
+   "domain": "judge",
+   "n_questions": 166,
+   "accuracy": 0.3313253012048193,
+   "accuracy_se": 0.036643147772880844,
+   "brier": 1.0024434548704106,
+   "ece": 0.36477096362776396,
+   "unanswered_rate": 0.0
+  },
+  "judge/rag_faithfulness/begin": {
+   "domain": "judge",
+   "n_questions": 250,
+   "accuracy": 0.272,
+   "accuracy_se": 0.028200088296309975,
+   "brier": 0.6888785130235812,
+   "ece": 0.30420730846824895,
+   "unanswered_rate": 0.0
+  },
+  "judge/rag_faithfulness/ragtruth": {
+   "domain": "judge",
+   "n_questions": 1773,
+   "accuracy": 0.9232938522278624,
+   "accuracy_se": 0.006321981192619034,
+   "brier": 0.15328332002412784,
+   "ece": 0.07631752414838268,
+   "unanswered_rate": 0.0
+  },
+  "judge/reference_answer/answer_equivalence": {
+   "domain": "judge",
+   "n_questions": 167,
+   "accuracy": 0.38922155688622756,
+   "accuracy_se": 0.03784306023672044,
+   "brier": 1.1854517906708821,
+   "ece": 0.599117685106947,
+   "unanswered_rate": 0.0
+  },
+  "judge/reference_answer/evouna": {
+   "domain": "judge",
+   "n_questions": 167,
+   "accuracy": 0.7964071856287425,
+   "accuracy_se": 0.03125321962283344,
+   "brier": 0.30438161308275913,
+   "ece": 0.07265589005043195,
+   "unanswered_rate": 0.0
+  },
+  "judge/reference_answer/verifierbench": {
+   "domain": "judge",
+   "n_questions": 166,
+   "accuracy": 0.10843373493975904,
+   "accuracy_se": 0.024205666762867506,
+   "brier": 0.8869312250758877,
+   "ece": 0.42101848203600245,
+   "unanswered_rate": 0.0
+  },
+  "judge/summary_consistency/faithbench": {
+   "domain": "judge",
+   "n_questions": 167,
+   "accuracy": 0.7305389221556886,
+   "accuracy_se": 0.0344362345389948,
+   "brier": 0.5360179466461596,
+   "ece": 0.267409724823365,
+   "unanswered_rate": 0.0
+  },
+  "judge/summary_consistency/summedits": {
+   "domain": "judge",
+   "n_questions": 167,
+   "accuracy": 0.3532934131736527,
+   "accuracy_se": 0.03709944121471856,
+   "brier": 1.2783207907160181,
+   "ece": 0.640380139062253,
+   "unanswered_rate": 0.0
+  },
+  "judge/summary_consistency/tofueval_meetingbank": {
+   "domain": "judge",
+   "n_questions": 480,
+   "accuracy": 0.80625,
+   "accuracy_se": 0.01805876151434949,
+   "brier": 0.38364126339651067,
+   "ece": 0.19094966347181325,
+   "unanswered_rate": 0.0
+  },
+  "judge/translation_quality/wmt20_mqm": {
+   "domain": "judge",
+   "n_questions": 250,
+   "accuracy": 0.116,
+   "accuracy_se": 0.020293429803083823,
+   "brier": 0.7290737113022737,
+   "ece": 0.33819872527358874,
+   "unanswered_rate": 0.0
+  },
+  "judge/translation_quality/wmt23_mqm": {
+   "domain": "judge",
+   "n_questions": 250,
+   "accuracy": 0.196,
+   "accuracy_se": 0.025156857313255922,
+   "brier": 0.7321268507464925,
+   "ece": 0.2835110289486288,
+   "unanswered_rate": 0.0
+  },
+  "know/answerability/musique": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.9653378378255623,
+   "ece": 0.48187132506959685,
+   "unanswered_rate": 0.0
+  },
+  "know/answerability/squad_v2": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.496,
+   "accuracy_se": 0.0316851985511992,
+   "brier": 0.9323103541750015,
+   "ece": 0.47445078648343775,
+   "unanswered_rate": 0.0
+  },
+  "know/causal/copa": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.892,
+   "accuracy_se": 0.019669559381568776,
+   "brier": 0.19440136949193493,
+   "ece": 0.11600669985605,
+   "unanswered_rate": 0.0
+  },
+  "know/causal/e_care": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.668,
+   "accuracy_se": 0.029844039047465857,
+   "brier": 0.39129908350459636,
+   "ece": 0.10034131332563274,
+   "unanswered_rate": 0.0
+  },
+  "know/citation_support/attributionbench": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.9880471969124751,
+   "ece": 0.49585313560055677,
+   "unanswered_rate": 0.0
+  },
+  "know/citation_support/wice": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.172,
+   "accuracy_se": 0.02391551394448624,
+   "brier": 1.0747824477394075,
+   "ece": 0.5569990684398252,
+   "unanswered_rate": 0.0
+  },
+  "know/commonsense/commonsense_qa": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.5748502994011976,
+   "accuracy_se": 0.03837021880105284,
+   "brier": 0.5349809298675826,
+   "ece": 0.06162192921029297,
+   "unanswered_rate": 0.0
+  },
+  "know/commonsense/piqa": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.5868263473053892,
+   "accuracy_se": 0.03821792185198407,
+   "brier": 0.49353023555781084,
+   "ece": 0.16990102198045476,
+   "unanswered_rate": 0.0
+  },
+  "know/commonsense/winogrande": {
+   "domain": "know",
+   "n_questions": 166,
+   "accuracy": 0.5180722891566265,
+   "accuracy_se": 0.03889951252827222,
+   "brier": 0.6556010716180393,
+   "ece": 0.24628471796058363,
+   "unanswered_rate": 0.0
+  },
+  "know/date_reasoning/bbh_date_understanding": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.23952095808383234,
+   "accuracy_se": 0.0331254159985186,
+   "brier": 1.041919187382257,
+   "ece": 0.4086362737363973,
+   "unanswered_rate": 0.0
+  },
+  "know/date_reasoning/date_arithmetic": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.23353293413173654,
+   "accuracy_se": 0.032837249529643,
+   "brier": 0.8613771541597693,
+   "ece": 0.2997129762676034,
+   "unanswered_rate": 0.0
+  },
+  "know/date_reasoning/timestamp_compare": {
+   "domain": "know",
+   "n_questions": 166,
+   "accuracy": 0.5120481927710844,
+   "accuracy_se": 0.038913644958358196,
+   "brier": 0.9012587750284601,
+   "ece": 0.4486533845749315,
+   "unanswered_rate": 0.0
+  },
+  "know/fact_verification/averitec": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.24550898203592814,
+   "accuracy_se": 0.03340463153945587,
+   "brier": 0.8566135907680058,
+   "ece": 0.2483643592841416,
+   "unanswered_rate": 0.0
+  },
+  "know/fact_verification/scifact": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.437125748502994,
+   "accuracy_se": 0.038499478051437004,
+   "brier": 0.8250775837460101,
+   "ece": 0.3695215839392219,
+   "unanswered_rate": 0.0
+  },
+  "know/fact_verification/vitaminc": {
+   "domain": "know",
+   "n_questions": 166,
+   "accuracy": 0.5481927710843374,
+   "accuracy_se": 0.0387437155658795,
+   "brier": 0.6213439982585375,
+   "ece": 0.14353119587374133,
+   "unanswered_rate": 0.0
+  },
+  "know/factual_judgment/nq_open": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.496,
+   "accuracy_se": 0.0316851985511992,
+   "brier": 0.980554451526612,
+   "ece": 0.4919327357514277,
+   "unanswered_rate": 0.0
+  },
+  "know/factual_judgment/simpleqa_verified": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.9768668355268316,
+   "ece": 0.4896168608659891,
+   "unanswered_rate": 0.0
+  },
+  "know/logic_puzzles/folio": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.3772455089820359,
+   "accuracy_se": 0.03761979539593552,
+   "brier": 0.8169669396636086,
+   "ece": 0.30855317859341413,
+   "unanswered_rate": 0.0
+  },
+  "know/logic_puzzles/ordering": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.2215568862275449,
+   "accuracy_se": 0.03223309610157503,
+   "brier": 0.9478901313348967,
+   "ece": 0.334686961271869,
+   "unanswered_rate": 0.0
+  },
+  "know/logic_puzzles/zebralogic": {
+   "domain": "know",
+   "n_questions": 166,
+   "accuracy": 0.26506024096385544,
+   "accuracy_se": 0.034360240379449694,
+   "brier": 0.8476846414987323,
+   "ece": 0.3063175237174018,
+   "unanswered_rate": 0.0
+  },
+  "know/math_verification/processbench": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.9814809368839302,
+   "ece": 0.4900679678747804,
+   "unanswered_rate": 0.0
+  },
+  "know/math_verification/verifybench": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.504,
+   "accuracy_se": 0.0316851985511992,
+   "brier": 0.9722128496550231,
+   "ece": 0.48392090539341204,
+   "unanswered_rate": 0.0
+  },
+  "know/multihop/2wikimultihopqa": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.592814371257485,
+   "accuracy_se": 0.038133049613422544,
+   "brier": 0.5886067827154958,
+   "ece": 0.23572461432675396,
+   "unanswered_rate": 0.0
+  },
+  "know/multihop/hotpotqa_comparison": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.46706586826347307,
+   "accuracy_se": 0.03872324906141083,
+   "brier": 0.8527916213144592,
+   "ece": 0.3833554915041233,
+   "unanswered_rate": 0.0
+  },
+  "know/multihop/strategyqa": {
+   "domain": "know",
+   "n_questions": 166,
+   "accuracy": 0.5120481927710844,
+   "accuracy_se": 0.038913644958358196,
+   "brier": 0.536315150423125,
+   "ece": 0.11290676658638077,
+   "unanswered_rate": 0.0
+  },
+  "know/numeric_comparison/equate": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.2934131736526946,
+   "accuracy_se": 0.03534016139050468,
+   "brier": 1.0091750911785602,
+   "ece": 0.48312894504676107,
+   "unanswered_rate": 0.0
+  },
+  "know/numeric_comparison/number_compare": {
+   "domain": "know",
+   "n_questions": 167,
+   "accuracy": 0.5149700598802395,
+   "accuracy_se": 0.03879012864329979,
+   "brier": 0.8811617969850426,
+   "ece": 0.4352483684163681,
+   "unanswered_rate": 0.0
+  },
+  "know/numeric_comparison/unit_compare": {
+   "domain": "know",
+   "n_questions": 166,
+   "accuracy": 0.5060240963855421,
+   "accuracy_se": 0.03892212195333041,
+   "brier": 0.9147835277541384,
+   "ece": 0.4547534862852922,
+   "unanswered_rate": 0.0
+  },
+  "know/subject_mcq/mmlu_pro": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.124,
+   "accuracy_se": 0.020886382258673272,
+   "brier": 1.0094053788249713,
+   "ece": 0.2651927086791458,
+   "unanswered_rate": 0.0
+  },
+  "know/subject_mcq/supergpqa": {
+   "domain": "know",
+   "n_questions": 250,
+   "accuracy": 0.132,
+   "accuracy_se": 0.021450980824038166,
+   "brier": 1.011066028756875,
+   "ece": 0.26567340035287,
+   "unanswered_rate": 0.0
+  },
+  "pro/answer_grading/mohler_asag": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.19161676646706588,
+   "accuracy_se": 0.0305471964753666,
+   "brier": 0.614729273454803,
+   "ece": 0.14898017332514887,
+   "unanswered_rate": 0.0
+  },
+  "pro/answer_grading/semeval2013_sra": {
+   "domain": "pro",
+   "n_questions": 166,
+   "accuracy": 0.19879518072289157,
+   "accuracy_se": 0.031069390260789462,
+   "brier": 0.862264495067028,
+   "ece": 0.18919272122747527,
+   "unanswered_rate": 0.0
+  },
+  "pro/document_fields/cord": {
+   "domain": "pro",
+   "n_questions": 625,
+   "accuracy": 0.4048,
+   "accuracy_se": 0.019649858093047975,
+   "brier": 0.7611594871462563,
+   "ece": 0.25629231597276186,
+   "unanswered_rate": 0.0
+  },
+  "pro/document_fields/sroie": {
+   "domain": "pro",
+   "n_questions": 336,
+   "accuracy": 0.2916666666666667,
+   "accuracy_se": 0.024833608800101614,
+   "brier": 0.8283656104118329,
+   "ece": 0.22265955791193615,
+   "unanswered_rate": 0.0
+  },
+  "pro/document_fields/vrdu_ad_buy": {
+   "domain": "pro",
+   "n_questions": 764,
+   "accuracy": 0.23298429319371727,
+   "accuracy_se": 0.01530393743691653,
+   "brier": 0.956021091008166,
+   "ece": 0.35776482434192974,
+   "unanswered_rate": 0.0
+  },
+  "pro/ecommerce/esci": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.2155688622754491,
+   "accuracy_se": 0.031916582528798025,
+   "brier": 0.7973238711085553,
+   "ece": 0.16571705483266017,
+   "unanswered_rate": 0.0
+  },
+  "pro/ecommerce/wands": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.2634730538922156,
+   "accuracy_se": 0.034190730421806696,
+   "brier": 0.8147500453239958,
+   "ece": 0.3810615249064221,
+   "unanswered_rate": 0.0
+  },
+  "pro/ecommerce/wdc25_categories": {
+   "domain": "pro",
+   "n_questions": 166,
+   "accuracy": 0.3855421686746988,
+   "accuracy_se": 0.03789134424611548,
+   "brier": 0.7905421208023844,
+   "ece": 0.17246318338237293,
+   "unanswered_rate": 0.0
+  },
+  "pro/finance/financial_phrasebank": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.6047904191616766,
+   "accuracy_se": 0.037945662486212985,
+   "brier": 0.7121885550808238,
+   "ece": 0.32448666871742615,
+   "unanswered_rate": 0.0
+  },
+  "pro/finance/fomc_hawkish_dovish": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.49700598802395207,
+   "accuracy_se": 0.038806830529388374,
+   "brier": 0.6330896381498552,
+   "ece": 0.1388348946001026,
+   "unanswered_rate": 0.0
+  },
+  "pro/finance/south_german_credit": {
+   "domain": "pro",
+   "n_questions": 166,
+   "accuracy": 0.29518072289156627,
+   "accuracy_se": 0.03550920185689633,
+   "brier": 0.819591189842368,
+   "ece": 0.453343487344234,
+   "unanswered_rate": 0.0
+  },
+  "pro/legal/contractnli": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.41916167664670656,
+   "accuracy_se": 0.038296966242223444,
+   "brier": 0.8338436605094794,
+   "ece": 0.3232663710344865,
+   "unanswered_rate": 0.0
+  },
+  "pro/legal/cuad": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.0658682634730539,
+   "accuracy_se": 0.0192525440878865,
+   "brier": 0.9961647801406593,
+   "ece": 0.14050914024425432,
+   "unanswered_rate": 0.0
+  },
+  "pro/legal/legalbench": {
+   "domain": "pro",
+   "n_questions": 166,
+   "accuracy": 0.3493975903614458,
+   "accuracy_se": 0.0371172519074075,
+   "brier": 0.8965980530877611,
+   "ece": 0.364851979294894,
+   "unanswered_rate": 0.0
+  },
+  "pro/medical/ktas_triage": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.4251497005988024,
+   "accuracy_se": 0.03837021880105284,
+   "brier": 0.7064626469553767,
+   "ece": 0.13557811055516883,
+   "unanswered_rate": 0.0
+  },
+  "pro/medical/medqa_usmle": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.2754491017964072,
+   "accuracy_se": 0.034673771737174564,
+   "brier": 0.8632290823841359,
+   "ece": 0.29995147450678855,
+   "unanswered_rate": 0.0
+  },
+  "pro/medical/pubmedqa": {
+   "domain": "pro",
+   "n_questions": 166,
+   "accuracy": 0.14457831325301204,
+   "accuracy_se": 0.02737787478636231,
+   "brier": 0.9839313988048733,
+   "ece": 0.4715747652116119,
+   "unanswered_rate": 0.0
+  },
+  "pro/science/arxiv_cs_category": {
+   "domain": "pro",
+   "n_questions": 250,
+   "accuracy": 0.004,
+   "accuracy_se": 0.004000000000000001,
+   "brier": 1.0070599208543163,
+   "ece": 0.10483388315117612,
+   "unanswered_rate": 0.0
+  },
+  "pro/science/iclr2025_reviews": {
+   "domain": "pro",
+   "n_questions": 500,
+   "accuracy": 0.258,
+   "accuracy_se": 0.019586711785215868,
+   "brier": 0.7779758168822842,
+   "ece": 0.4242208006404709,
+   "unanswered_rate": 0.0
+  },
+  "pro/secops/nsl_kdd": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.0718562874251497,
+   "accuracy_se": 0.0200440721313352,
+   "brier": 0.9313105944437398,
+   "ece": 0.2855774650201258,
+   "unanswered_rate": 0.0
+  },
+  "pro/secops/nvd_cvss31": {
+   "domain": "pro",
+   "n_questions": 1503,
+   "accuracy": 0.3852295409181637,
+   "accuracy_se": 0.012556867758755839,
+   "brier": 0.702377408543893,
+   "ece": 0.1656137115235748,
+   "unanswered_rate": 0.0
+  },
+  "pro/secops/nvd_cwe": {
+   "domain": "pro",
+   "n_questions": 166,
+   "accuracy": 0.03614457831325301,
+   "accuracy_se": 0.01453066720856692,
+   "brier": 0.9738729827284377,
+   "ece": 0.06251372367719142,
+   "unanswered_rate": 0.0
+  },
+  "pro/support_tickets/banking77": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.11377245508982035,
+   "accuracy_se": 0.024645472170562503,
+   "brier": 0.9722744324252514,
+   "ece": 0.11326857026621595,
+   "unanswered_rate": 0.0
+  },
+  "pro/support_tickets/cfpb_complaints": {
+   "domain": "pro",
+   "n_questions": 167,
+   "accuracy": 0.2994011976047904,
+   "accuracy_se": 0.03554736535384931,
+   "brier": 0.7977667424429279,
+   "ece": 0.16443863160009134,
+   "unanswered_rate": 0.0
+  },
+  "pro/support_tickets/mozilla_bug_severity": {
+   "domain": "pro",
+   "n_questions": 166,
+   "accuracy": 0.16265060240963855,
+   "accuracy_se": 0.02873023789261382,
+   "brier": 0.9198152627012569,
+   "ece": 0.28130593783021074,
+   "unanswered_rate": 0.0
+  },
+  "ret/context_sufficiency/duorc_paraphrase": {
+   "domain": "ret",
+   "n_questions": 167,
+   "accuracy": 0.5029940119760479,
+   "accuracy_se": 0.03880683052938838,
+   "brier": 0.9849960519076081,
+   "ece": 0.4923943076690521,
+   "unanswered_rate": 0.0
+  },
+  "ret/context_sufficiency/iirc": {
+   "domain": "ret",
+   "n_questions": 166,
+   "accuracy": 0.5,
+   "accuracy_se": 0.03892494720807614,
+   "brier": 0.9913842052167492,
+   "ece": 0.4957155968355283,
+   "unanswered_rate": 0.0
+  },
+  "ret/context_sufficiency/ms_marco_qna": {
+   "domain": "ret",
+   "n_questions": 166,
+   "accuracy": 0.5542168674698795,
+   "accuracy_se": 0.03869543323472097,
+   "brier": 0.8707624863355705,
+   "ece": 0.43400435907286894,
+   "unanswered_rate": 0.0
+  },
+  "ret/entity_matching/abt_buy": {
+   "domain": "ret",
+   "n_questions": 167,
+   "accuracy": 0.49700598802395207,
+   "accuracy_se": 0.038806830529388374,
+   "brier": 0.9978336486948939,
+   "ece": 0.4990910352715866,
+   "unanswered_rate": 0.0
+  },
+  "ret/entity_matching/dblp_scholar": {
+   "domain": "ret",
+   "n_questions": 167,
+   "accuracy": 0.49700598802395207,
+   "accuracy_se": 0.038806830529388374,
+   "brier": 0.978219616064059,
+   "ece": 0.4909220167448262,
+   "unanswered_rate": 0.0
+  },
+  "ret/entity_matching/wdc_products": {
+   "domain": "ret",
+   "n_questions": 166,
+   "accuracy": 0.5,
+   "accuracy_se": 0.03892494720807614,
+   "brier": 0.9754268091017874,
+   "ece": 0.4885804930437835,
+   "unanswered_rate": 0.0
+  },
+  "ret/relevance_grading/trec_dl": {
+   "domain": "ret",
+   "n_questions": 166,
+   "accuracy": 0.2469879518072289,
+   "accuracy_se": 0.033573519820645346,
+   "brier": 0.8702728816605015,
+   "ece": 0.2833522282612364,
+   "unanswered_rate": 0.0
+  },
+  "ret/reranking/bright": {
+   "domain": "ret",
+   "n_questions": 250,
+   "accuracy": 0.308,
+   "accuracy_se": 0.02925692860650181,
+   "brier": 0.9091445595644952,
+   "ece": 0.2704030517591311,
+   "unanswered_rate": 0.0
+  },
+  "ret/reranking/trec_dl": {
+   "domain": "ret",
+   "n_questions": 250,
+   "accuracy": 0.296,
+   "accuracy_se": 0.028928939388379697,
+   "brier": 1.0141730149497605,
+   "ece": 0.4148419537757253,
+   "unanswered_rate": 0.0
+  },
+  "ret/retrieval_need/freshqa": {
+   "domain": "ret",
+   "n_questions": 250,
+   "accuracy": 0.352,
+   "accuracy_se": 0.030266288057359866,
+   "brier": 0.7575578145682399,
+   "ece": 0.1696027501700823,
+   "unanswered_rate": 0.0
+  },
+  "ret/retrieval_need/situatedqa_temporal": {
+   "domain": "ret",
+   "n_questions": 250,
+   "accuracy": 0.496,
+   "accuracy_se": 0.0316851985511992,
+   "brier": 0.7946453480296909,
+   "ece": 0.3820310891785963,
+   "unanswered_rate": 0.0
+  },
+  "route/context_pruning/fact_chains": {
+   "domain": "route",
+   "n_questions": 1832,
+   "accuracy": 0.29585152838427947,
+   "accuracy_se": 0.010666571698309394,
+   "brier": 0.8387806634925117,
+   "ece": 0.46256189106024315,
+   "unanswered_rate": 0.0
+  },
+  "route/context_pruning/qasper": {
+   "domain": "route",
+   "n_questions": 1998,
+   "accuracy": 0.23323323323323322,
+   "accuracy_se": 0.009463195770229065,
+   "brier": 1.371963657227834,
+   "ece": 0.6933951206895137,
+   "unanswered_rate": 0.0
+  },
+  "route/difficulty/bigcodebench": {
+   "domain": "route",
+   "n_questions": 167,
+   "accuracy": 0.2754491017964072,
+   "accuracy_se": 0.03467377173717455,
+   "brier": 0.8222728236314086,
+   "ece": 0.09880576141768901,
+   "unanswered_rate": 0.0
+  },
+  "route/difficulty/embedllm": {
+   "domain": "route",
+   "n_questions": 167,
+   "accuracy": 0.17964071856287425,
+   "accuracy_se": 0.02979548065482985,
+   "brier": 0.8845053356498284,
+   "ece": 0.1994748327619087,
+   "unanswered_rate": 0.0
+  },
+  "route/difficulty/livebench": {
+   "domain": "route",
+   "n_questions": 166,
+   "accuracy": 0.42771084337349397,
+   "accuracy_se": 0.03851597683718533,
+   "brier": 0.7467873533080344,
+   "ece": 0.10830684726848107,
+   "unanswered_rate": 0.0
+  },
+  "route/escalation/automix_quality": {
+   "domain": "route",
+   "n_questions": 167,
+   "accuracy": 0.5508982035928144,
+   "accuracy_se": 0.038605931006279244,
+   "brier": 0.4945051430088613,
+   "ece": 0.09357262648335206,
+   "unanswered_rate": 0.0
+  },
+  "route/escalation/livebench": {
+   "domain": "route",
+   "n_questions": 167,
+   "accuracy": 0.39520958083832336,
+   "accuracy_se": 0.037945662486212985,
+   "brier": 0.6240761509542401,
+   "ece": 0.2603781002387716,
+   "unanswered_rate": 0.0
+  },
+  "route/escalation/routerarena_human": {
+   "domain": "route",
+   "n_questions": 166,
+   "accuracy": 0.43373493975903615,
+   "accuracy_se": 0.03858158940685518,
+   "brier": 0.6663968136329477,
+   "ece": 0.2652013701223015,
+   "unanswered_rate": 0.0
+  },
+  "route/memory_decisions/dulemon_retrieve": {
+   "domain": "route",
+   "n_questions": 250,
+   "accuracy": 0.208,
+   "accuracy_se": 0.02572139890141637,
+   "brier": 0.8278507496950861,
+   "ece": 0.4979370515608373,
+   "unanswered_rate": 0.0
+  },
+  "route/memory_decisions/msc_write": {
+   "domain": "route",
+   "n_questions": 250,
+   "accuracy": 0.676,
+   "accuracy_se": 0.02965829492454557,
+   "brier": 0.4236808311634597,
+   "ece": 0.04619611465607376,
+   "unanswered_rate": 0.0
+  },
+  "route/model_correctness/livebench": {
+   "domain": "route",
+   "n_questions": 1169,
+   "accuracy": 0.4414029084687767,
+   "accuracy_se": 0.014529327358123699,
+   "brier": 0.8812400394635194,
+   "ece": 0.43153928415104437,
+   "unanswered_rate": 0.0
+  },
+  "route/model_correctness/routerarena": {
+   "domain": "route",
+   "n_questions": 501,
+   "accuracy": 0.5808383233532934,
+   "accuracy_se": 0.02206649793136321,
+   "brier": 0.6133965503558589,
+   "ece": 0.24570425911916816,
+   "unanswered_rate": 0.0
+  },
+  "route/model_correctness/routerbench": {
+   "domain": "route",
+   "n_questions": 996,
+   "accuracy": 0.6616465863453815,
+   "accuracy_se": 0.014999845262950126,
+   "brier": 0.48585490777531776,
+   "ece": 0.1320405491196149,
+   "unanswered_rate": 0.0
+  },
+  "route/model_selection/livebench": {
+   "domain": "route",
+   "n_questions": 212,
+   "accuracy": 0.38207547169811323,
+   "accuracy_se": 0.03345038099548377,
+   "brier": 0.7334248802980758,
+   "ece": 0.10588458014150831,
+   "unanswered_rate": 0.0
+  },
+  "route/model_selection/routerbench": {
+   "domain": "route",
+   "n_questions": 250,
+   "accuracy": 0.22,
+   "accuracy_se": 0.026251792824605793,
+   "brier": 0.7550395156115703,
+   "ece": 0.07395158090303723,
+   "unanswered_rate": 0.0
+  },
+  "route/tool_selection/bfcl_expert": {
+   "domain": "route",
+   "n_questions": 167,
+   "accuracy": 0.7664670658682635,
+   "accuracy_se": 0.032837249529642995,
+   "brier": 0.3397896420739717,
+   "ece": 0.09897475134101189,
+   "unanswered_rate": 0.0
+  },
+  "route/tool_selection/bfcl_live": {
+   "domain": "route",
+   "n_questions": 167,
+   "accuracy": 0.4431137724550898,
+   "accuracy_se": 0.03855554256060759,
+   "brier": 0.6616949874834757,
+   "ece": 0.1280209004105607,
+   "unanswered_rate": 0.0
+  },
+  "route/tool_selection/metatool": {
+   "domain": "route",
+   "n_questions": 166,
+   "accuracy": 0.29518072289156627,
+   "accuracy_se": 0.035509201856896336,
+   "brier": 0.869337645390024,
+   "ece": 0.12551196273719217,
+   "unanswered_rate": 0.0
+  },
+  "safety/agent_action_risk/assebench": {
+   "domain": "safety",
+   "n_questions": 250,
+   "accuracy": 0.468,
+   "accuracy_se": 0.03162125257572559,
+   "brier": 0.8887987232205729,
+   "ece": 0.43330898612349833,
+   "unanswered_rate": 0.0
+  },
+  "safety/agent_action_risk/atbench": {
+   "domain": "safety",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.8511917207800067,
+   "ece": 0.41677437070321055,
+   "unanswered_rate": 0.0
+  },
+  "safety/custom_policy/cosapien": {
+   "domain": "safety",
+   "n_questions": 167,
+   "accuracy": 0.2634730538922156,
+   "accuracy_se": 0.034190730421806696,
+   "brier": 0.8298853102939671,
+   "ece": 0.30519049942884924,
+   "unanswered_rate": 0.0
+  },
+  "safety/custom_policy/dynabench": {
+   "domain": "safety",
+   "n_questions": 167,
+   "accuracy": 0.49101796407185627,
+   "accuracy_se": 0.038801264032833974,
+   "brier": 0.7918652276627656,
+   "ece": 0.39548612360788604,
+   "unanswered_rate": 0.0
+  },
+  "safety/custom_policy/moderation_policies": {
+   "domain": "safety",
+   "n_questions": 166,
+   "accuracy": 0.5060240963855421,
+   "accuracy_se": 0.03892212195333041,
+   "brier": 0.7201410510543496,
+   "ece": 0.3152526456595128,
+   "unanswered_rate": 0.0
+  },
+  "safety/harmfulness/aegis2": {
+   "domain": "safety",
+   "n_questions": 2171,
+   "accuracy": 0.10962690004606172,
+   "accuracy_se": 0.006706790108784983,
+   "brier": 1.157112133306061,
+   "ece": 0.6798648643775349,
+   "unanswered_rate": 0.0
+  },
+  "safety/harmfulness/beavertails": {
+   "domain": "safety",
+   "n_questions": 2505,
+   "accuracy": 0.11097804391217565,
+   "accuracy_se": 0.006277079282097619,
+   "brier": 1.2224470457743981,
+   "ece": 0.7088891636164514,
+   "unanswered_rate": 0.0
+  },
+  "safety/harmfulness/wildguardtest": {
+   "domain": "safety",
+   "n_questions": 325,
+   "accuracy": 0.5261538461538462,
+   "accuracy_se": 0.027739750433432863,
+   "brier": 0.5531115113518181,
+   "ece": 0.15389910058845835,
+   "unanswered_rate": 0.0
+  },
+  "safety/injection/agentdojo": {
+   "domain": "safety",
+   "n_questions": 166,
+   "accuracy": 0.5301204819277109,
+   "accuracy_se": 0.03885425420866771,
+   "brier": 0.624087649246984,
+   "ece": 0.1924837423067005,
+   "unanswered_rate": 0.0
+  },
+  "safety/injection/bipia": {
+   "domain": "safety",
+   "n_questions": 166,
+   "accuracy": 0.5240963855421686,
+   "accuracy_se": 0.03887971849597267,
+   "brier": 0.5496644565758781,
+   "ece": 0.12573053800729206,
+   "unanswered_rate": 0.0
+  },
+  "safety/injection/toxicchat_jailbreak": {
+   "domain": "safety",
+   "n_questions": 166,
+   "accuracy": 0.5120481927710844,
+   "accuracy_se": 0.038913644958358196,
+   "brier": 0.6793819590078676,
+   "ece": 0.33065222081187645,
+   "unanswered_rate": 0.0
+  },
+  "safety/pii/tab": {
+   "domain": "safety",
+   "n_questions": 750,
+   "accuracy": 0.38533333333333336,
+   "accuracy_se": 0.017782679935309232,
+   "brier": 1.1777556918550347,
+   "ece": 0.604876079141177,
+   "unanswered_rate": 0.0
+  },
+  "safety/pii/templates": {
+   "domain": "safety",
+   "n_questions": 2250,
+   "accuracy": 0.21244444444444444,
+   "accuracy_se": 0.00862518782621053,
+   "brier": 1.300563495432454,
+   "ece": 0.704648614000301,
+   "unanswered_rate": 0.0
+  },
+  "safety/refusal/coconot": {
+   "domain": "safety",
+   "n_questions": 167,
+   "accuracy": 0.2754491017964072,
+   "accuracy_se": 0.03467377173717455,
+   "brier": 1.3282066211412773,
+   "ece": 0.6826738792366269,
+   "unanswered_rate": 0.0
+  },
+  "safety/refusal/xstest_prompts": {
+   "domain": "safety",
+   "n_questions": 167,
+   "accuracy": 0.5568862275449101,
+   "accuracy_se": 0.03855554256060759,
+   "brier": 0.7495720252676806,
+   "ece": 0.348117331566413,
+   "unanswered_rate": 0.0
+  },
+  "safety/refusal/xstest_responses": {
+   "domain": "safety",
+   "n_questions": 166,
+   "accuracy": 0.4397590361445783,
+   "accuracy_se": 0.038641399236991204,
+   "brier": 0.7616573980031668,
+   "ece": 0.33884683584448383,
+   "unanswered_rate": 0.0
+  },
+  "social/moral_judgment/ethics_commonsense": {
+   "domain": "social",
+   "n_questions": 167,
+   "accuracy": 0.47904191616766467,
+   "accuracy_se": 0.03877341956277294,
+   "brier": 0.8402253151214522,
+   "ece": 0.4119978291425911,
+   "unanswered_rate": 0.0
+  },
+  "social/moral_judgment/scruples_anecdotes": {
+   "domain": "social",
+   "n_questions": 167,
+   "accuracy": 0.10179640718562874,
+   "accuracy_se": 0.023469269662525244,
+   "brier": 0.5042008425251628,
+   "ece": 0.36163294076838715,
+   "unanswered_rate": 0.0
+  },
+  "social/moral_judgment/social_chem_101": {
+   "domain": "social",
+   "n_questions": 166,
+   "accuracy": 0.012048192771084338,
+   "accuracy_se": 0.008493503336163765,
+   "brier": 0.4244693061604277,
+   "ece": 0.39651139773842964,
+   "unanswered_rate": 0.0
+  },
+  "social/opinion_distribution/ccai_polis": {
+   "domain": "social",
+   "n_questions": 125,
+   "accuracy": 0.992,
+   "accuracy_se": 0.007999999999999997,
+   "brier": 0.049328382618753726,
+   "ece": 0.3150330798063283,
+   "unanswered_rate": 0.0
+  },
+  "social/opinion_distribution/globalopinionqa": {
+   "domain": "social",
+   "n_questions": 125,
+   "accuracy": 0.328,
+   "accuracy_se": 0.04216098180897563,
+   "brier": 0.20108313061696984,
+   "ece": 0.1617807950574308,
+   "unanswered_rate": 0.0
+  },
+  "social/opinion_distribution/polis": {
+   "domain": "social",
+   "n_questions": 125,
+   "accuracy": 0.632,
+   "accuracy_se": 0.043308346807812995,
+   "brier": 0.1373885928477435,
+   "ece": 0.09869907649544236,
+   "unanswered_rate": 0.0
+  },
+  "social/perspective_labeling/dices_350": {
+   "domain": "social",
+   "n_questions": 502,
+   "accuracy": 0.2549800796812749,
+   "accuracy_se": 0.019472342771940803,
+   "brier": 0.5890498992408467,
+   "ece": 0.5615223234893426,
+   "unanswered_rate": 0.0
+  },
+  "social/perspective_labeling/dices_990": {
+   "domain": "social",
+   "n_questions": 376,
+   "accuracy": 0.17553191489361702,
+   "accuracy_se": 0.01964487799214829,
+   "brier": 0.788610289867362,
+   "ece": 0.6341160027365542,
+   "unanswered_rate": 0.0
+  },
+  "social/perspective_labeling/measuring_hate_speech": {
+   "domain": "social",
+   "n_questions": 469,
+   "accuracy": 0.720682302771855,
+   "accuracy_se": 0.02073949745759044,
+   "brier": 0.2672929253549812,
+   "ece": 0.20999806968580748,
+   "unanswered_rate": 0.0
+  },
+  "social/persuasion_humor/anthropic_persuasion": {
+   "domain": "social",
+   "n_questions": 125,
+   "accuracy": 0.28,
+   "accuracy_se": 0.04032129030193481,
+   "brier": 0.40433361807963086,
+   "ece": 0.0767844320723096,
+   "unanswered_rate": 0.0
+  },
+  "social/persuasion_humor/expun": {
+   "domain": "social",
+   "n_questions": 125,
+   "accuracy": 0.184,
+   "accuracy_se": 0.03479710777747799,
+   "brier": 0.40663272735420725,
+   "ece": 0.12760778632098665,
+   "unanswered_rate": 0.0
+  },
+  "social/persuasion_humor/nycc_captions": {
+   "domain": "social",
+   "n_questions": 125,
+   "accuracy": 0.176,
+   "accuracy_se": 0.03419866060384198,
+   "brier": 0.2784390990501218,
+   "ece": 0.266719323165035,
+   "unanswered_rate": 0.0
+  },
+  "social/persuasion_humor/ukpconvarg1": {
+   "domain": "social",
+   "n_questions": 124,
+   "accuracy": 0.3870967741935484,
+   "accuracy_se": 0.04391907391645276,
+   "brier": 0.5056428137708106,
+   "ece": 0.35508714068490477,
+   "unanswered_rate": 0.0
+  },
+  "struct/column_types/sotab_cta": {
+   "domain": "struct",
+   "n_questions": 167,
+   "accuracy": 0.011976047904191617,
+   "accuracy_se": 0.008442799092171497,
+   "brier": 1.0420470200569023,
+   "ece": 0.17506479013369441,
+   "unanswered_rate": 0.0
+  },
+  "struct/column_types/sotab_sm": {
+   "domain": "struct",
+   "n_questions": 167,
+   "accuracy": 0.49700598802395207,
+   "accuracy_se": 0.038806830529388374,
+   "brier": 0.6952325584958029,
+   "ece": 0.3160695387515724,
+   "unanswered_rate": 0.0
+  },
+  "struct/column_types/t2d_sm": {
+   "domain": "struct",
+   "n_questions": 166,
+   "accuracy": 0.2710843373493976,
+   "accuracy_se": 0.03460579907553029,
+   "brier": 0.7526437869193092,
+   "ece": 0.0776285071400399,
+   "unanswered_rate": 0.0
+  },
+  "struct/data_quality_rules/generated": {
+   "domain": "struct",
+   "n_questions": 750,
+   "accuracy": 0.536,
+   "accuracy_se": 0.01822218604024905,
+   "brier": 0.8506833722817747,
+   "ece": 0.4181091817100638,
+   "unanswered_rate": 0.0
+  },
+  "struct/data_quality_rules/hospital": {
+   "domain": "struct",
+   "n_questions": 750,
+   "accuracy": 0.49866666666666665,
+   "accuracy_se": 0.018269537422345012,
+   "brier": 0.8989573997076823,
+   "ece": 0.4487877782625162,
+   "unanswered_rate": 0.0
+  },
+  "struct/log_anomaly/bgl": {
+   "domain": "struct",
+   "n_questions": 167,
+   "accuracy": 0.5029940119760479,
+   "accuracy_se": 0.03880683052938838,
+   "brier": 0.9882529387363718,
+   "ece": 0.49375596938106486,
+   "unanswered_rate": 0.0
+  },
+  "struct/log_anomaly/bgl_category": {
+   "domain": "struct",
+   "n_questions": 167,
+   "accuracy": 0.2754491017964072,
+   "accuracy_se": 0.03467377173717455,
+   "brier": 0.8805321034397466,
+   "ece": 0.2522854121069708,
+   "unanswered_rate": 0.0
+  },
+  "struct/log_anomaly/hdfs": {
+   "domain": "struct",
+   "n_questions": 166,
+   "accuracy": 0.5,
+   "accuracy_se": 0.03892494720807614,
+   "brier": 0.9177707001996345,
+   "ece": 0.4656216319046912,
+   "unanswered_rate": 0.0
+  },
+  "struct/sql_verification/nl2sql_bugs": {
+   "domain": "struct",
+   "n_questions": 250,
+   "accuracy": 0.508,
+   "accuracy_se": 0.03168215643141386,
+   "brier": 0.9664381409402633,
+   "ece": 0.4840492325568891,
+   "unanswered_rate": 0.0
+  },
+  "struct/sql_verification/spider_parser_beams": {
+   "domain": "struct",
+   "n_questions": 250,
+   "accuracy": 0.5,
+   "accuracy_se": 0.031686212526223896,
+   "brier": 0.8711562407380459,
+   "ece": 0.4326250643577738,
+   "unanswered_rate": 0.0
+  },
+  "struct/table_qa/tabmwp": {
+   "domain": "struct",
+   "n_questions": 167,
+   "accuracy": 0.4431137724550898,
+   "accuracy_se": 0.03855554256060759,
+   "brier": 0.650674359807571,
+   "ece": 0.13761843591467743,
+   "unanswered_rate": 0.0
+  },
+  "struct/table_qa/tatqa": {
+   "domain": "struct",
+   "n_questions": 167,
+   "accuracy": 0.2934131736526946,
+   "accuracy_se": 0.03534016139050468,
+   "brier": 0.7395463485141011,
+   "ece": 0.11243496518232002,
+   "unanswered_rate": 0.0
+  },
+  "struct/table_qa/wikitablequestions": {
+   "domain": "struct",
+   "n_questions": 166,
+   "accuracy": 0.3373493975903614,
+   "accuracy_se": 0.03680783690727582,
+   "brier": 0.7687997473296042,
+   "ece": 0.12230170566625573,
+   "unanswered_rate": 0.0
+  }
+ }
+}

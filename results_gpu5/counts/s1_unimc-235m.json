@@ -1,0 +1,32 @@
+{
+ "engine": "unimc:IDEA-CCNL/Erlangshen-UniMC-Albert-235M-English",
+ "requests_file": "/home/ubuntu/req/s1_all.jsonl",
+ "questions": {
+  "truncated": 25103,
+  "fit": 47714
+ },
+ "requests": {
+  "truncated": 16951,
+  "fit": 24232
+ },
+ "requests_by_class": {
+  "seen-test-overlap": {
+   "truncated": 2301,
+   "fit": 6199
+  },
+  "unseen": {
+   "truncated": 13139,
+   "fit": 15167
+  },
+  "seen-train-split": {
+   "fit": 2866,
+   "truncated": 1511
+  }
+ },
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 321,
+ "tokens_p95": 512,
+ "seconds": 357.1
+}

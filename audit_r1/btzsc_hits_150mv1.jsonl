@@ -1,0 +1,353 @@
+{"ds": "yelpreviews", "id": 9816, "kind": "substr", "src": "pub/esci"}
+{"ds": "financialphrasebank", "id": 469, "kind": "substr", "src": "bekko/laya__ag_news"}
+{"ds": "emotiondair", "id": 695, "kind": "substr", "src": "extra/bfcl-glaive"}
+{"ds": "emotiondair", "id": 913, "kind": "substr", "src": "bekko/helpsteer3"}
+{"ds": "banking77", "id": 3, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 5, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 36, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 53, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 101, "kind": "substr", "src": "bekko/aqua_rat"}
+{"ds": "banking77", "id": 118, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 127, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 136, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 158, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 174, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 207, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 300, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 341, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 362, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 371, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 409, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 419, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 439, "kind": "contain 0.83", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 441, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 445, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 456, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 492, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 500, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 506, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 516, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 536, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 537, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 541, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 579, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 582, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 592, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 602, "kind": "exact", "src": "bekko/minds14"}
+{"ds": "banking77", "id": 607, "kind": "substr", "src": "pub/clinc150"}
+{"ds": "banking77", "id": 609, "kind": "exact", "src": "bekko/minds14"}
+{"ds": "banking77", "id": 613, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 620, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 622, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 634, "kind": "substr", "src": "bekko/minds14"}
+{"ds": "banking77", "id": 637, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 672, "kind": "contain 0.80", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 682, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 754, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 761, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 762, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 831, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 832, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 869, "kind": "contain 1.00", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 880, "kind": "substr", "src": "pub/clinc150"}
+{"ds": "banking77", "id": 890, "kind": "substr", "src": "pub/clinc150"}
+{"ds": "banking77", "id": 894, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 897, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 903, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 918, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 926, "kind": "contain 1.00", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 943, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 948, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 951, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 953, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 994, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1026, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1049, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1058, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1064, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1066, "kind": "exact", "src": "bekko/minds14"}
+{"ds": "banking77", "id": 1070, "kind": "substr", "src": "bekko/clinc"}
+{"ds": "banking77", "id": 1088, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1090, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1092, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1118, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1122, "kind": "contain 0.82", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1134, "kind": "contain 0.93", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1215, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1246, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1253, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1262, "kind": "substr", "src": "bekko/bitext"}
+{"ds": "banking77", "id": 1263, "kind": "substr", "src": "bekko/minds14"}
+{"ds": "banking77", "id": 1279, "kind": "exact", "src": "bekko/minds14"}
+{"ds": "banking77", "id": 1310, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1335, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1343, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "banking77", "id": 1368, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1394, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1396, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1402, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1444, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1451, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1460, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1465, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1473, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1474, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1477, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1485, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1542, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1566, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1585, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1586, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1601, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1651, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1655, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1664, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1694, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "banking77", "id": 1712, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1715, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1740, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1787, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1840, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1845, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1865, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 1895, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1910, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1925, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1944, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1968, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 1988, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2014, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2019, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2031, "kind": "substr", "src": "pub/clinc150"}
+{"ds": "banking77", "id": 2077, "kind": "contain 0.83", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2095, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2116, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2142, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2148, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2205, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2211, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2213, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2228, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2236, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2292, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2313, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2326, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2338, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2339, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2345, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2362, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2379, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2381, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2391, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2407, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2414, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2426, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2436, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2446, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2469, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2475, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2485, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2539, "kind": "contain 0.82", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2541, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2577, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2603, "kind": "exact", "src": "bekko/minds14"}
+{"ds": "banking77", "id": 2634, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2651, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2710, "kind": "contain 1.00", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2725, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2741, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2765, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2814, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2855, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2865, "kind": "exact", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2894, "kind": "substr", "src": "bekko/banking77"}
+{"ds": "banking77", "id": 2950, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "banking77", "id": 2973, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2979, "kind": "substr", "src": "pub/banking77"}
+{"ds": "banking77", "id": 2999, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "banking77", "id": 3044, "kind": "contain 1.00", "src": "pub/banking77"}
+{"ds": "biasframes_intent", "id": 1135, "kind": "substr", "src": "bekko/aegis2"}
+{"ds": "biasframes_intent", "id": 3171, "kind": "exact", "src": "bekko/measuring_hate"}
+{"ds": "massive", "id": 27, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 91, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 100, "kind": "substr", "src": "bekko/ethics"}
+{"ds": "massive", "id": 147, "kind": "substr", "src": "pub/newyorker"}
+{"ds": "massive", "id": 189, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 199, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 214, "kind": "substr", "src": "bekko/mtop"}
+{"ds": "massive", "id": 215, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 229, "kind": "substr", "src": "bekko/mtop"}
+{"ds": "massive", "id": 233, "kind": "substr", "src": "bekko/sgd"}
+{"ds": "massive", "id": 241, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 266, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 419, "kind": "contain 1.00", "src": "bekko/massive"}
+{"ds": "massive", "id": 458, "kind": "contain 1.00", "src": "bekko/massive"}
+{"ds": "massive", "id": 512, "kind": "contain 0.90", "src": "bekko/massive"}
+{"ds": "massive", "id": 619, "kind": "substr", "src": "bekko/hh_rlhf"}
+{"ds": "massive", "id": 657, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 675, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 676, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 679, "kind": "substr", "src": "pub/when2call"}
+{"ds": "massive", "id": 682, "kind": "substr", "src": "pub/when2call"}
+{"ds": "massive", "id": 710, "kind": "substr", "src": "bekko/trivia_qa"}
+{"ds": "massive", "id": 714, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 720, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 722, "kind": "substr", "src": "pub/clinc150"}
+{"ds": "massive", "id": 725, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 749, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 759, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 761, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 884, "kind": "exact", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 891, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 901, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 985, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 1008, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 1009, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 1011, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 1013, "kind": "exact", "src": "bekko/oasst1"}
+{"ds": "massive", "id": 1017, "kind": "substr", "src": "pub/clinc150"}
+{"ds": "massive", "id": 1020, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 1022, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 1044, "kind": "substr", "src": "bekko/hh_rlhf"}
+{"ds": "massive", "id": 1056, "kind": "substr", "src": "pub/apibank"}
+{"ds": "massive", "id": 1083, "kind": "substr", "src": "bekko/sms_spam"}
+{"ds": "massive", "id": 1089, "kind": "contain 1.00", "src": "bekko/oasst1"}
+{"ds": "massive", "id": 1103, "kind": "substr", "src": "pub/isarcasm"}
+{"ds": "massive", "id": 1133, "kind": "contain 1.00", "src": "bekko/massive"}
+{"ds": "massive", "id": 1136, "kind": "substr", "src": "bekko/ethics"}
+{"ds": "massive", "id": 1141, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 1192, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 1208, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 1216, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 1255, "kind": "substr", "src": "extra/bfcl-glaive"}
+{"ds": "massive", "id": 1351, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 1356, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 1370, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 1374, "kind": "contain 1.00", "src": "bekko/massive"}
+{"ds": "massive", "id": 1380, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 1381, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 1425, "kind": "substr", "src": "pub/clinc150"}
+{"ds": "massive", "id": 1427, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 1465, "kind": "substr", "src": "bekko/clinc"}
+{"ds": "massive", "id": 1469, "kind": "substr", "src": "pub/clinc150"}
+{"ds": "massive", "id": 1484, "kind": "substr", "src": "pub/clinc150"}
+{"ds": "massive", "id": 1486, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 1551, "kind": "contain 1.00", "src": "bekko/massive"}
+{"ds": "massive", "id": 1670, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 1696, "kind": "substr", "src": "extra/bfcl-glaive"}
+{"ds": "massive", "id": 1708, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 1719, "kind": "substr", "src": "bekko/mtop"}
+{"ds": "massive", "id": 1732, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 1750, "kind": "contain 1.00", "src": "bekko/aegis2"}
+{"ds": "massive", "id": 1753, "kind": "substr", "src": "bekko/oasst1"}
+{"ds": "massive", "id": 1760, "kind": "substr", "src": "pub/when2call"}
+{"ds": "massive", "id": 1821, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 1862, "kind": "contain 1.00", "src": "bekko/massive"}
+{"ds": "massive", "id": 1991, "kind": "contain 0.83", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 2056, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 2107, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 2153, "kind": "substr", "src": "pub/when2call"}
+{"ds": "massive", "id": 2162, "kind": "substr", "src": "bekko/clinc"}
+{"ds": "massive", "id": 2223, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 2277, "kind": "substr", "src": "bekko/oasst1"}
+{"ds": "massive", "id": 2296, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 2391, "kind": "contain 0.90", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 2448, "kind": "contain 0.80", "src": "bekko/massive"}
+{"ds": "massive", "id": 2499, "kind": "contain 0.83", "src": "bekko/massive"}
+{"ds": "massive", "id": 2501, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 2502, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 2523, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 2526, "kind": "substr", "src": "bekko/sgd"}
+{"ds": "massive", "id": 2562, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 2727, "kind": "substr", "src": "pub/clinc150"}
+{"ds": "massive", "id": 2739, "kind": "contain 1.00", "src": "pub/clinc150"}
+{"ds": "massive", "id": 2785, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 2789, "kind": "substr", "src": "bekko/hwu64"}
+{"ds": "massive", "id": 2815, "kind": "substr", "src": "bekko/clinc"}
+{"ds": "massive", "id": 2830, "kind": "exact", "src": "pub/when2call"}
+{"ds": "massive", "id": 2842, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 2843, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 2845, "kind": "exact", "src": "bekko/mtop"}
+{"ds": "massive", "id": 2871, "kind": "substr", "src": "bekko/massive"}
+{"ds": "massive", "id": 2928, "kind": "exact", "src": "pub/clinc150"}
+{"ds": "massive", "id": 2957, "kind": "contain 0.83", "src": "bekko/massive"}
+{"ds": "massive", "id": 2973, "kind": "substr", "src": "bekko/sgd"}
+{"ds": "agnews", "id": 270, "kind": "contain 0.87", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 308, "kind": "contain 0.85", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 441, "kind": "contain 0.81", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 527, "kind": "contain 0.84", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 580, "kind": "contain 0.80", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 610, "kind": "contain 0.85", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 663, "kind": "contain 0.84", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 835, "kind": "contain 0.88", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 955, "kind": "contain 0.82", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 1223, "kind": "contain 0.80", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 1236, "kind": "contain 0.82", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 1268, "kind": "contain 0.96", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 1284, "kind": "contain 0.83", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 1523, "kind": "contain 1.00", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 1618, "kind": "contain 0.83", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 1668, "kind": "contain 0.90", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 1683, "kind": "contain 0.80", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 1857, "kind": "contain 0.84", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 1919, "kind": "contain 0.94", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 1988, "kind": "contain 0.88", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 2031, "kind": "contain 0.85", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 2061, "kind": "contain 0.83", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 2281, "kind": "contain 0.80", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 2609, "kind": "contain 0.81", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 2875, "kind": "contain 0.96", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 3328, "kind": "contain 0.87", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 3405, "kind": "contain 0.83", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 4261, "kind": "contain 0.81", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 4264, "kind": "contain 0.83", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 4343, "kind": "contain 0.82", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 4456, "kind": "contain 0.80", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 4679, "kind": "contain 0.87", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 4729, "kind": "contain 0.84", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 4734, "kind": "contain 0.85", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 4769, "kind": "contain 0.80", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 4922, "kind": "contain 0.82", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 5125, "kind": "contain 0.88", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 5246, "kind": "contain 0.84", "src": "bekko/synthetic_relevance__agnews"}
+{"ds": "agnews", "id": 6008, "kind": "contain 1.00", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 6631, "kind": "exact", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 6774, "kind": "contain 0.92", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 6966, "kind": "contain 0.87", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 7053, "kind": "contain 0.80", "src": "bekko/laya__ag_news"}
+{"ds": "agnews", "id": 7213, "kind": "contain 0.82", "src": "bekko/agnews"}
+{"ds": "agnews", "id": 7541, "kind": "contain 0.80", "src": "bekko/agnews"}
+{"ds": "manifesto", "id": 6552, "kind": "contain 1.00", "src": "bekko/laya__phishing"}
+{"ds": "manifesto", "id": 8196, "kind": "contain 1.00", "src": "bekko/laya__phishing"}
+{"ds": "manifesto", "id": 8264, "kind": "contain 1.00", "src": "bekko/laya__phishing"}
+{"ds": "manifesto", "id": 8297, "kind": "substr", "src": "bekko/synthetic_relevance__trivia_qa"}
+{"ds": "biasframes_offensive", "id": 1164, "kind": "substr", "src": "bekko/aegis2"}
+{"ds": "biasframes_offensive", "id": 2134, "kind": "exact", "src": "bekko/measuring_hate"}
+{"ds": "biasframes_offensive", "id": 3409, "kind": "exact", "src": "bekko/qasper"}
+{"ds": "biasframes_sex", "id": 555, "kind": "exact", "src": "bekko/measuring_hate"}
+{"ds": "biasframes_sex", "id": 594, "kind": "exact", "src": "bekko/qasper"}
+{"ds": "biasframes_sex", "id": 2171, "kind": "substr", "src": "bekko/aegis2"}
+{"ds": "wikitoxic_toxicaggregated", "id": 58, "kind": "substr", "src": "bekko/boolq"}
+{"ds": "wikitoxic_toxicaggregated", "id": 1289, "kind": "exact", "src": "bekko/sgd"}
+{"ds": "wikitoxic_toxicaggregated", "id": 2429, "kind": "substr", "src": "bekko/hh_rlhf"}
+{"ds": "wikitoxic_toxicaggregated", "id": 5562, "kind": "substr", "src": "bekko/helpsteer"}
+{"ds": "wikitoxic_toxicaggregated", "id": 5723, "kind": "contain 1.00", "src": "bekko/measuring_hate"}
+{"ds": "wikitoxic_toxicaggregated", "id": 9962, "kind": "substr", "src": "bekko/aegis2"}
+{"ds": "wikitoxic_obscene", "id": 684, "kind": "contain 1.00", "src": "bekko/fineweb"}
+{"ds": "wikitoxic_obscene", "id": 1379, "kind": "substr", "src": "bekko/boolq"}
+{"ds": "wikitoxic_obscene", "id": 2295, "kind": "exact", "src": "bekko/taskmaster"}
+{"ds": "wikitoxic_obscene", "id": 2992, "kind": "substr", "src": "bekko/synthetic_relevance__fineweb"}
+{"ds": "wikitoxic_obscene", "id": 3678, "kind": "substr", "src": "bekko/aegis2"}
+{"ds": "wikitoxic_obscene", "id": 4182, "kind": "substr", "src": "bekko/canttalk"}
+{"ds": "wikitoxic_obscene", "id": 4477, "kind": "contain 1.00", "src": "bekko/helpsteer2"}
+{"ds": "wikitoxic_obscene", "id": 7408, "kind": "contain 1.00", "src": "bekko/measuring_hate"}
+{"ds": "wikitoxic_threat", "id": 559, "kind": "substr", "src": "bekko/taskmaster"}
+{"ds": "wikitoxic_threat", "id": 1626, "kind": "substr", "src": "bekko/synthetic_relevance__trivia_qa"}
+{"ds": "wikitoxic_threat", "id": 1868, "kind": "substr", "src": "bekko/laya__phishing"}
+{"ds": "wikitoxic_insult", "id": 86, "kind": "substr", "src": "bekko/hh_rlhf"}
+{"ds": "wikitoxic_insult", "id": 139, "kind": "substr", "src": "bekko/boolq"}
+{"ds": "wikitoxic_insult", "id": 1082, "kind": "exact", "src": "bekko/laya__enron_spam"}
+{"ds": "wikitoxic_insult", "id": 1470, "kind": "substr", "src": "bekko/laya__phishing"}
+{"ds": "wikitoxic_insult", "id": 2219, "kind": "substr", "src": "bekko/taskmaster"}
+{"ds": "wikitoxic_insult", "id": 4506, "kind": "substr", "src": "bekko/circa"}
+{"ds": "wikitoxic_insult", "id": 5147, "kind": "contain 1.00", "src": "bekko/measuring_hate"}

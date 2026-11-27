@@ -1,0 +1,36 @@
+{
+ "engine": "nli-win:MoritzLaurer/deberta-v3-large-zeroshot-v2.0@512/ov64/max",
+ "requests_file": "/home/ubuntu/req/s1_all.jsonl",
+ "questions": {
+  "fit": 52660,
+  "truncated_in_original": 19987,
+  "unsupported": 170
+ },
+ "requests": {
+  "fit": 28667,
+  "truncated_in_original": 12346,
+  "unsupported": 170
+ },
+ "requests_by_class": {
+  "seen-test-overlap": {
+   "fit": 7890,
+   "truncated_in_original": 603,
+   "unsupported": 7
+  },
+  "unseen": {
+   "fit": 17710,
+   "truncated_in_original": 10433,
+   "unsupported": 163
+  },
+  "seen-train-split": {
+   "fit": 3067,
+   "truncated_in_original": 1310
+  }
+ },
+ "pairs_windowed": 1028598,
+ "pairs_one_window": 436721,
+ "cost_multiplier": 2.355274878011362,
+ "tokens_median": 252,
+ "tokens_p95": 2315,
+ "seconds": 274.1
+}

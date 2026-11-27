@@ -1,0 +1,32 @@
+{
+ "engine": "dinah:Lukitaduarte/dinah-1@b518a5e7 tools=code,calculator",
+ "requests_file": "/home/ubuntu/req/s1_all.jsonl",
+ "questions": {
+  "fit": 71903,
+  "unsupported": 914
+ },
+ "requests": {
+  "fit": 40726,
+  "unsupported": 457
+ },
+ "requests_by_class": {
+  "seen-test-overlap": {
+   "fit": 8494,
+   "unsupported": 6
+  },
+  "unseen": {
+   "fit": 27870,
+   "unsupported": 436
+  },
+  "seen-train-split": {
+   "fit": 4362,
+   "unsupported": 15
+  }
+ },
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 328,
+ "tokens_p95": 2555,
+ "seconds": 154.6
+}

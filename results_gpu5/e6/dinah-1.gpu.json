@@ -1,0 +1,20 @@
+{
+ "engine": "dinah:Lukitaduarte/dinah-1@b518a5e7 tools=code,calculator",
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "threads": 30,
+ "requests": 1000,
+ "timed": 1000,
+ "unsupported": 0,
+ "load_s": 10.4,
+ "median_ms": 21.28781300416449,
+ "p95_ms": 114.20144400472054,
+ "mean_ms": 52.77878761218744,
+ "throughput_req_s": 18.931295000164706,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 2183.97265625,
+ "cpu_model": "AMD EPYC 7J13 64-Core Processor",
+ "peak_alloc_mb": 3202.21044921875,
+ "peak_reserved_mb": 3370.0
+}

@@ -1,0 +1,19 @@
+{
+ "engine": "dinah:Lukitaduarte/dinah-1@b518a5e7 tools=code,calculator",
+ "requests_file": "/home/ubuntu/req/btzsc_full.jsonl",
+ "questions": {
+  "fit": 172499,
+  "unsupported": 2
+ },
+ "requests": {
+  "fit": 172499,
+  "unsupported": 2
+ },
+ "requests_by_class": {},
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 245,
+ "tokens_p95": 1534,
+ "seconds": 252.2
+}

@@ -2,7 +2,7 @@
 
     python classify.py <audit dir> <src_counts.json> <tasks.json> <out.json> <out.md>
 
-tasks.json: {task: {"source": ..., "url": ..., "n": ...}} (written from the parquet files).
+tasks.json: {task: {"source": ..., "url": ..., "n": ...}} (written on the VM from the parquet files).
 Source-level exposure: a training `src` whose alphanumeric form contains the task's dataset token (last path
 segment of the task name, or the HF dataset name of its url, >= 4 chars, minus generic words), counted over the
 v2-family training files. Item-level overlap from contam.py (longest state leaf; conservative: a shared premise
@@ -54,7 +54,7 @@ def main():
     for t, info in sorted(tasks.items()):
         toks = tokens(t, info.get("url"))
         hits = {s: v2[s] for s, a in srcs_alnum.items() if any(k in a for k in toks)}
-        a = aud.get(t, {"n": info["n"], "any": 0, "srcs": {}})
+        a = aud[t]  # every task must be in the audit (revision 1: a missing task used to default to "no overlap")
         rate = a["any"] / a["n"]
         cls = "seen-test-overlap" if rate >= 0.005 else ("seen-train-split" if hits else "unseen")
         res[t] = {"domain": t.split("/")[0], "n": a["n"], "class": cls, "overlap_items": a["any"], "overlap_rate": round(rate, 4),

@@ -1,0 +1,67 @@
+2026-11-26T11:53:42Z FAILED prefetch check (logs/prefetch.log)
+2026-11-26T12:00:48Z inputs md5 ok; prefetch ok: 2 bases; GPU NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-26T12:00:48Z FORCE_SIZE=150 (author decision 2026-11-26: size fixed at 150M, pilot and gate skipped; README §20.1 note)
+2026-11-26T12:00:48Z block 6 at 150M: base cross-encoder/ettin-reranker-150m-v1, --lr 3e-5 --head_lr 3e-4; joint cap 0.6 (pilot peak decides)
+2026-11-26T12:00:48Z train start P150 s0
+2026-11-26T13:30:14Z train done P150 s0 5366s "steps": 6858, "oom_skips": 0, "tokens_total": 161346063, "questions_total": 150000, "train_seconds": 5347.4, "total_planned": 6858, "oom_retry": 0, "tokens_processed": 1
+2026-11-26T13:30:14Z train start P150 s1
+2026-11-26T14:59:43Z train done P150 s1 5369s "steps": 6860, "oom_skips": 0, "tokens_total": 161346063, "questions_total": 150000, "train_seconds": 5351.4, "total_planned": 6860, "oom_retry": 0, "tokens_processed": 1
+2026-11-26T14:59:43Z train start P150 s2
+2026-11-26T16:30:33Z train done P150 s2 5450s "steps": 6859, "oom_skips": 0, "tokens_total": 161346063, "questions_total": 150000, "train_seconds": 5430.9, "total_planned": 6859, "oom_retry": 0, "tokens_processed": 1
+2026-11-26T16:30:33Z train start J150 s0
+2026-11-26T16:30:33Z eval start P150 s0
+2026-11-26T17:13:26Z train done J150 s0 2573s "steps": 2112, "oom_skips": 0, "tokens_total": 42135956, "questions_total": 150000, "train_seconds": 2554.9, "total_planned": 2112}
+2026-11-26T17:13:26Z train start J150 s1
+2026-11-26T17:50:51Z eval ran P150 s0
+2026-11-26T17:50:51Z eval start P150 s1
+2026-11-26T17:58:56Z train done J150 s1 2730s "steps": 2112, "oom_skips": 0, "tokens_total": 42135956, "questions_total": 150000, "train_seconds": 2713.8, "total_planned": 2112}
+2026-11-26T17:58:56Z train start J150 s2
+2026-11-26T18:42:11Z train done J150 s2 2595s "steps": 2114, "oom_skips": 0, "tokens_total": 42135956, "questions_total": 150000, "train_seconds": 2576.8, "total_planned": 2114}
+2026-11-26T18:42:11Z train start Jcomp150 s0
+2026-11-26T19:10:51Z eval ran P150 s1
+2026-11-26T19:10:51Z eval start P150 s2
+2026-11-26T20:31:36Z eval ran P150 s2
+2026-11-26T20:31:36Z eval start J150 s0
+2026-11-26T20:58:42Z train done Jcomp150 s0 8191s "steps": 6858, "oom_skips": 0, "tokens_total": 136769305, "questions_total": 487579, "train_seconds": 8173.3, "total_planned": 6858}
+2026-11-26T20:58:42Z train start Jcomp150 s1
+2026-11-26T21:00:41Z eval ran J150 s0
+2026-11-26T21:00:41Z eval start J150 s1
+2026-11-26T21:29:55Z eval ran J150 s1
+2026-11-26T21:29:55Z eval start J150 s2
+2026-11-26T21:59:03Z eval ran J150 s2
+2026-11-26T21:59:03Z eval start Jcomp150 s0
+2026-11-26T22:28:07Z eval ran Jcomp150 s0
+2026-11-26T22:41:26Z train done Jcomp150 s1 6164s "steps": 6860, "oom_skips": 0, "tokens_total": 136615113, "questions_total": 487730, "train_seconds": 6144.9, "total_planned": 6860}
+2026-11-26T22:41:26Z train start Jcomp150 s2
+2026-11-26T22:41:37Z eval start Jcomp150 s1
+2026-11-26T23:10:46Z eval ran Jcomp150 s1
+2026-11-26T23:59:30Z train done Jcomp150 s2 4684s "steps": 6859, "oom_skips": 0, "tokens_total": 136617609, "questions_total": 487650, "train_seconds": 4665.5, "total_planned": 6859}
+2026-11-26T23:59:30Z train start Jfresh150 s0
+2026-11-26T23:59:32Z eval start Jcomp150 s2
+2026-11-27T00:27:54Z eval ran Jcomp150 s2
+2026-11-27T01:17:33Z train done Jfresh150 s0 4683s "steps": 6858, "oom_skips": 0, "tokens_total": 136894980, "questions_total": 489429, "train_seconds": 4650.0, "total_planned": 6858}
+2026-11-27T01:17:33Z train start Jfresh150 s1
+2026-11-27T01:17:40Z eval start Jfresh150 s0
+2026-11-27T01:46:05Z eval ran Jfresh150 s0
+2026-11-27T02:35:42Z train done Jfresh150 s1 4689s "steps": 6860, "oom_skips": 0, "tokens_total": 137006333, "questions_total": 488454, "train_seconds": 4656.4, "total_planned": 6860}
+2026-11-27T02:35:42Z train start Jfresh150 s2
+2026-11-27T02:35:51Z eval start Jfresh150 s1
+2026-11-27T03:04:18Z eval ran Jfresh150 s1
+2026-11-27T03:53:58Z train done Jfresh150 s2 4696s "steps": 6859, "oom_skips": 0, "tokens_total": 136756688, "questions_total": 489824, "train_seconds": 4661.4, "total_planned": 6859}
+2026-11-27T03:53:58Z joint trainings done; second eval lane starts (GPU free of training)
+2026-11-27T03:53:58Z eval start Jfresh150 s2
+2026-11-27T04:07:14Z eval ran Jfresh150 s2
+2026-11-27T04:07:24Z eval done P150 s0 (0 effective errors)
+2026-11-27T04:07:34Z eval done P150 s1 (0 effective errors)
+2026-11-27T04:07:44Z eval done P150 s2 (0 effective errors)
+2026-11-27T04:07:56Z eval done J150 s0 (0 effective errors)
+2026-11-27T04:08:08Z eval done J150 s1 (0 effective errors)
+2026-11-27T04:08:20Z eval done J150 s2 (0 effective errors)
+2026-11-27T04:08:32Z eval done Jcomp150 s0 (0 effective errors)
+2026-11-27T04:08:45Z eval done Jcomp150 s1 (0 effective errors)
+2026-11-27T04:08:58Z eval done Jcomp150 s2 (0 effective errors)
+2026-11-27T04:09:10Z eval done Jfresh150 s0 (0 effective errors)
+2026-11-27T04:09:22Z eval done Jfresh150 s1 (0 effective errors)
+2026-11-27T04:09:35Z eval done Jfresh150 s2 (0 effective errors)
+2026-11-27T04:09:36Z compare (150 M):  P150-Jcomp150    pub15_skill   -0.0153 [-0.0335, +0.0029] contains 0 (df 3.7)    s1_acc        +0.0002 [-0.0087, +0.0092] contains 0 (df 3.9)    btzsc_all_f1  +0.0048 [-0.0074, +0.0171] contains 0 (df 3.1) 
+2026-11-27T04:09:36Z ALL DONE

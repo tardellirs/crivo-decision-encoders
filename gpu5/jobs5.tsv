@@ -1,0 +1,28 @@
+# GPU-5 inference jobs (README §20 blocks 3-5). Tab-separated: name, set (s1 = s1_all 41,183 requests | btzsc = btzsc_full 172,501 | s1_60 = 12,540),
+# engine, options (space-separated k=v; '-' if none), run_requests --batch (0 = one request per call), est_h (lane-time
+# estimate, used only to start the longest jobs first), block. Outputs: ~/results/gpu5/inf/<set>/<name>.jsonl (+ .score.json).
+# Every engine reads all options natively; unanswered = wrong (as the paper). Models are prefetched at the pinned revisions.
+# --- block 3: same-interface comparators (S1-Arena all tasks + BTZSC full, the GPU-1 request files)
+bekko-400m	s1	engines5:BekkoEngine	model=hotchpotch/bekko-system-one-v0-400m revision=1960df5602bd93cc8d336fdebd9fb68a30926e13	256	1.0	3	0
+bekko-400m	btzsc	engines5:BekkoEngine	model=hotchpotch/bekko-system-one-v0-400m revision=1960df5602bd93cc8d336fdebd9fb68a30926e13	256	1.2	3	0
+bekko-68m	s1	engines5:BekkoEngine	model=hotchpotch/bekko-system-one-v0-68m revision=ab7685f23e5edbc1acb12ced4f2c4e12591efa69	256	0.35	3	0
+bekko-68m	btzsc	engines5:BekkoEngine	model=hotchpotch/bekko-system-one-v0-68m revision=ab7685f23e5edbc1acb12ced4f2c4e12591efa69	256	0.4	3	0
+bekko-17m	s1	engines5:BekkoEngine	model=hotchpotch/bekko-system-one-v0-17m revision=b886a1f9b91f4e8368d7830080d52d955e2c8dfa	256	0.15	3	0
+bekko-17m	btzsc	engines5:BekkoEngine	model=hotchpotch/bekko-system-one-v0-17m revision=b886a1f9b91f4e8368d7830080d52d955e2c8dfa	256	0.25	3	0
+dinah-1	s1	engines5:DinahEngine	model=Lukitaduarte/dinah-1 revision=b518a5e773597a00b13cfdae928ca1fd65c208f1 batch_size=64	64	0.8	3	0
+dinah-1	btzsc	engines5:DinahEngine	model=Lukitaduarte/dinah-1 revision=b518a5e773597a00b13cfdae928ca1fd65c208f1 batch_size=64	64	0.6	3	0
+gliclass-instruct-large	s1	engines5:GLiClassEngine	model=knowledgator/gliclass-instruct-large-v1.0 revision=825e5478c1bf4bffbf297690517097ccbdb2e006 batch_size=32	64	0.45	3	0
+gliclass-instruct-large	btzsc	engines5:GLiClassEngine	model=knowledgator/gliclass-instruct-large-v1.0 revision=825e5478c1bf4bffbf297690517097ccbdb2e006 batch_size=32	64	0.75	3	0
+gliclass-instruct-base	s1	engines5:GLiClassEngine	model=knowledgator/gliclass-instruct-base-v1.0 revision=4f6a108b08a5537f395521d19b5073e197923dd3 batch_size=32	64	0.2	3	0
+gliclass-instruct-base	btzsc	engines5:GLiClassEngine	model=knowledgator/gliclass-instruct-base-v1.0 revision=4f6a108b08a5537f395521d19b5073e197923dd3 batch_size=32	64	0.35	3	0
+mbi-large	s1	engines5:MBIEngine	model=answerdotai/ModernBERT-Large-Instruct revision=9943452941e79c8c35ede72e78a38a8175a79bb5	64	1.0	3	0
+mbi-large	btzsc	engines5:MBIEngine	model=answerdotai/ModernBERT-Large-Instruct revision=9943452941e79c8c35ede72e78a38a8175a79bb5	64	1.1	3	0
+unimc-235m	s1	engines5:UniMCEngine	model=IDEA-CCNL/Erlangshen-UniMC-Albert-235M-English revision=e3aeebc7bd475d559bd0cbd8d17abf4e159d1260 batch_size=32	64	0.6	3	0
+unimc-235m	btzsc	engines5:UniMCEngine	model=IDEA-CCNL/Erlangshen-UniMC-Albert-235M-English revision=e3aeebc7bd475d559bd0cbd8d17abf4e159d1260 batch_size=32	64	0.9	3	0
+# --- block 4: NLI baselines with the premise in windows (S1-Arena only; no truncation; max entailment over windows)
+nli-deberta-v3-large-zs2-win	s1	engines5:NLIWindowEngine	model=MoritzLaurer/deberta-v3-large-zeroshot-v2.0 fp16=1 batch_size=64	0	2.8	4	0
+nli-bart-large-mnli-win	s1	engines5:NLIWindowEngine	model=facebook/bart-large-mnli fp16=1 batch_size=64 max_length=1024	0	1.3	4	0
+# --- block 5: instruction-tuned LLM, chat template, option-letter log-probability, 2 cyclic orders (k=4 on s1_60)
+chat-gemma-3-1b-k2	s1	engines5:ChatLetterEngine	model=google/gemma-3-1b-it revision=dcc83ea841ab6100d6b47a070329e1ba4cf78752 orders=2	32	3.1	5	0
+chat-gemma-3-1b-k2	btzsc	engines5:ChatLetterEngine	model=google/gemma-3-1b-it revision=dcc83ea841ab6100d6b47a070329e1ba4cf78752 orders=2	32	3.9	5	1
+chat-gemma-3-1b-k4	s1_60	engines5:ChatLetterEngine	model=google/gemma-3-1b-it revision=dcc83ea841ab6100d6b47a070329e1ba4cf78752 orders=4	32	1.8	5	1

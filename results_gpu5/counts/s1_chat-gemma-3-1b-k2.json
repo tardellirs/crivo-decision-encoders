@@ -1,0 +1,31 @@
+{
+ "engine": "chat:google/gemma-3-1b-it@k2",
+ "requests_file": "/home/ubuntu/req/s1_all.jsonl",
+ "questions": {
+  "fit": 72158,
+  "unsupported": 659
+ },
+ "requests": {
+  "fit": 40572,
+  "unsupported": 611
+ },
+ "requests_by_class": {
+  "seen-test-overlap": {
+   "fit": 8250,
+   "unsupported": 250
+  },
+  "unseen": {
+   "fit": 27945,
+   "unsupported": 361
+  },
+  "seen-train-split": {
+   "fit": 4377
+  }
+ },
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 348,
+ "tokens_p95": 2791,
+ "seconds": 103.5
+}

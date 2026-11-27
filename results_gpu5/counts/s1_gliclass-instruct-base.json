@@ -1,0 +1,36 @@
+{
+ "engine": "gliclass:knowledgator/gliclass-instruct-base-v1.0@len1024",
+ "requests_file": "/home/ubuntu/req/s1_all.jsonl",
+ "questions": {
+  "fit": 59804,
+  "unsupported": 1424,
+  "truncated": 11589
+ },
+ "requests": {
+  "fit": 32458,
+  "unsupported": 1424,
+  "truncated": 7301
+ },
+ "requests_by_class": {
+  "seen-test-overlap": {
+   "fit": 7762,
+   "unsupported": 356,
+   "truncated": 382
+  },
+  "unseen": {
+   "fit": 21062,
+   "unsupported": 1068,
+   "truncated": 6176
+  },
+  "seen-train-split": {
+   "fit": 3634,
+   "truncated": 743
+  }
+ },
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 302,
+ "tokens_p95": 2623,
+ "seconds": 129.6
+}

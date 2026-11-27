@@ -1,0 +1,131 @@
+{
+ "_method": "What is knowable: each comparator's DECLARED training sources (gpu5/comparator_sources.json, from its card or dataset",
+ "comparators": {
+  "bekko": {
+   "models": [
+    "bekko-17m",
+    "bekko-68m",
+    "bekko-400m"
+   ],
+   "content": "public (3.9 GB): row-level audit possible with common/contam.py on a CPU VM (not run here); note the Crivo mix itself samples this dataset (sources bekko/*), so part of it is already inside the Crivo audits",
+   "provenance": "https://huggingface.co/datasets/hotchpotch/bekko-system-one-dataset-v0 @ 9c673a09c31e145684ab9915871afa72ba40a383 (data/<subset>/ folder names; 153 training subsets per the model card, 182 folders incl. score augmentation)",
+   "licence_model": "none assigned on the model card ('remains to be finalized')",
+   "status": "named",
+   "btzsc_named": [
+    "agnews",
+    "banking77",
+    "massive"
+   ],
+   "btzsc_named_count": 3,
+   "btzsc_unseen4_named": [],
+   "s1_named_count": 28,
+   "s1_named_in_crivo_unseen": 2,
+   "s1_named": [
+    "basic_cls/entity_relation/fewnerd",
+    "basic_cls/intent/clinc150",
+    "basic_cls/intent/massive_en",
+    "basic_cls/multilabel/goemotions",
+    "basic_cls/spam_phishing/sms_spam",
+    "basic_cls/topic/dbpedia_l2",
+    "basic_cls/toxicity/civil_comments",
+    "code/code_search/codesearchnet_challenge",
+    "dialog/end_of_turn/taskmaster1_woz",
+    "judge/pointwise_rating/helpsteer2",
+    "know/answerability/squad_v2",
+    "know/causal/copa",
+    "know/commonsense/commonsense_qa",
+    "know/commonsense/piqa",
+    "know/commonsense/winogrande",
+    "know/factual_judgment/nq_open",
+    "know/multihop/hotpotqa_comparison",
+    "know/multihop/strategyqa",
+    "pro/ecommerce/esci",
+    "pro/legal/contractnli",
+    "pro/medical/pubmedqa",
+    "pro/science/arxiv_cs_category",
+    "pro/support_tickets/banking77",
+    "ret/context_sufficiency/ms_marco_qna",
+    "route/context_pruning/qasper",
+    "safety/harmfulness/aegis2",
+    "social/moral_judgment/ethics_commonsense",
+    "social/perspective_labeling/measuring_hate_speech"
+   ]
+  },
+  "dinah-1": {
+   "models": [
+    "dinah-1"
+   ],
+   "content": "names of public datasets only; rows, splits and filtering not released (card: checked against the Decision Index public rows only)",
+   "provenance": "https://huggingface.co/Lukitaduarte/dinah-1 @ b518a5e (card table 'Training data and licenses')",
+   "licence_model": "Apache-2.0",
+   "status": "named",
+   "btzsc_named": [
+    "banking77",
+    "massive"
+   ],
+   "btzsc_named_count": 2,
+   "btzsc_unseen4_named": [],
+   "s1_named_count": 17,
+   "s1_named_in_crivo_unseen": 1,
+   "s1_named": [
+    "basic_cls/intent/clinc150",
+    "basic_cls/intent/massive_en",
+    "basic_cls/multilabel/goemotions",
+    "basic_cls/stance_sarcasm_humor/isarcasmeval",
+    "basic_cls/toxicity/civil_comments",
+    "judge/rag_faithfulness/ragtruth",
+    "know/answerability/squad_v2",
+    "know/commonsense/commonsense_qa",
+    "know/commonsense/winogrande",
+    "know/multihop/strategyqa",
+    "pro/ecommerce/esci",
+    "pro/legal/contractnli",
+    "pro/legal/cuad",
+    "pro/medical/pubmedqa",
+    "pro/support_tickets/banking77",
+    "social/persuasion_humor/nycc_captions",
+    "struct/data_quality_rules/generated"
+   ]
+  },
+  "gliclass-instruct": {
+   "models": [
+    "gliclass-instruct-large",
+    "gliclass-instruct-base"
+   ],
+   "content": "fine-tuning sets named (BioMike/formal-logic-reasoning-gliclass-2k, knowledgator/gliclass-v3-logic-dataset, tau/commonsense_qa); the GLiClass pre-training mixture is not disclosed on the cards; the cards report zero-shot F1 on banking77, massive, ag_news, imdb, sst2, ... as 'not fine-tuned on these datasets'",
+   "provenance": "model cards (datasets field)",
+   "licence_model": "Apache-2.0",
+   "status": "named",
+   "btzsc_named": [],
+   "btzsc_named_count": 0,
+   "btzsc_unseen4_named": [],
+   "s1_named_count": 1,
+   "s1_named_in_crivo_unseen": 0,
+   "s1_named": [
+    "know/commonsense/commonsense_qa"
+   ]
+  },
+  "mbi": {
+   "models": [
+    "mbi-large"
+   ],
+   "content": "FLAN 2022 collection (Longpre et al. 2023): task list public, not resolved here at dataset level -> UNKNOWN in this audit",
+   "provenance": "https://huggingface.co/answerdotai/ModernBERT-Large-Instruct (20M examples sampled from the FLAN collection; arXiv:2502.03793)",
+   "licence_model": "Apache-2.0",
+   "status": "UNKNOWN (no dataset-level list resolved)",
+   "btzsc_named": null,
+   "s1_named": null
+  },
+  "unimc": {
+   "models": [
+    "unimc-235m"
+   ],
+   "content": "multiple-choice / NLU pre-training datasets listed in the paper, not resolved here at dataset level -> UNKNOWN in this audit",
+   "provenance": "https://huggingface.co/IDEA-CCNL/Erlangshen-UniMC-Albert-235M-English (arXiv:2210.08590)",
+   "licence_model": "Apache-2.0",
+   "status": "UNKNOWN (no dataset-level list resolved)",
+   "btzsc_named": null,
+   "s1_named": null
+  }
+ }
+}

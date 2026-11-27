@@ -1,0 +1,19 @@
+{
+ "engine": "unimc:IDEA-CCNL/Erlangshen-UniMC-Albert-235M-English",
+ "requests_file": "/home/ubuntu/req/btzsc_full.jsonl",
+ "questions": {
+  "fit": 138812,
+  "truncated": 33689
+ },
+ "requests": {
+  "fit": 138812,
+  "truncated": 33689
+ },
+ "requests_by_class": {},
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 274,
+ "tokens_p95": 512,
+ "seconds": 763.9
+}

@@ -20,6 +20,6 @@ v1 mixes were not re-filtered. Crivo-17M was distilled from Crivo-150M v1 logits
 `mix400` rows, not on v1 rows, but the teacher's knowledge of those dialogues can still reach it through the logits.
 The paper's Section III-C and its response to reviewers describe this case.
 
-The external-benchmark audit (S1-Arena, BTZSC; Table 1) is a different procedure, in `exp/common/contam.py`.
+The external-benchmark audit (S1-Arena, BTZSC; Table 2 of the revised paper) is a different procedure, in `exp/common/contam.py`.
 
 Paths in the scripts assume the original layout (`pareto/data`, `pareto/kit/suite-0.3`).

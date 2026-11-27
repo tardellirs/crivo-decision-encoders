@@ -1,0 +1,97 @@
+{
+ "protocol": "unseen tasks of the revised audit (audit_r1). In every unseen task, 10% of the requests (seed 0, at least one) form the calibration set; the rest is the test set. One temperature T per model is fitted on the pooled calibration questions by minimising the negative log-likelihood over a grid (T = 0.5 ... 5.0, step 0.05), with p_T proportional to p^(1/T) (exact temperature scaling of the logits up to a constant). Reported on the test set, task mean as in the benchmark: Brier score (against the soft target), ECE with 10 equal-mass bins, accuracy (unchanged by T), and the same for the uniform guess. Gold, options and probability handling as in stats/paired_bootstrap.py extract_s1.",
+ "calibration_requests": 2856,
+ "test_requests": 25450,
+ "unseen_tasks": 143,
+ "models": {
+  "crivo-17m": {
+   "T": 1.65,
+   "test_brier_before": 0.6227202089073308,
+   "test_brier_after": 0.608375814079532,
+   "test_ece_before": 0.13979120420264096,
+   "test_ece_after": 0.12575697218027557,
+   "test_acc": 0.4116133061765595,
+   "per_task_brier_after": 0.5990337177713773,
+   "per_task_ece_after": 0.11198129303102103,
+   "per_task_T_median": 2.1,
+   "calib_requests_per_task_median": 17.0
+  },
+  "crivo-32m": {
+   "T": 2.05,
+   "test_brier_before": 0.6348569882285603,
+   "test_brier_after": 0.5970687494147046,
+   "test_ece_before": 0.1713060312492667,
+   "test_ece_after": 0.12998144723302177,
+   "test_acc": 0.4264409619007831,
+   "per_task_brier_after": 0.5863595494266709,
+   "per_task_ece_after": 0.11264378067837033,
+   "per_task_T_median": 3.5,
+   "calib_requests_per_task_median": 17.0
+  },
+  "crivo-68m": {
+   "T": 2.2,
+   "test_brier_before": 0.6266091652553631,
+   "test_brier_after": 0.5866738170935711,
+   "test_ece_before": 0.18129895724958778,
+   "test_ece_after": 0.13607837108875215,
+   "test_acc": 0.4372456645574095,
+   "per_task_brier_after": 0.5773107120550182,
+   "per_task_ece_after": 0.12232134587956874,
+   "per_task_T_median": 2.7,
+   "calib_requests_per_task_median": 17.0
+  },
+  "crivo-150m": {
+   "T": 2.8,
+   "test_brier_before": 0.6585057495462114,
+   "test_brier_after": 0.589151216309475,
+   "test_ece_before": 0.21698979852341158,
+   "test_ece_after": 0.15056978180275365,
+   "test_acc": 0.4397736740728294,
+   "per_task_brier_after": 0.5713897074242449,
+   "per_task_ece_after": 0.11992425664881372,
+   "per_task_T_median": 4.6,
+   "calib_requests_per_task_median": 17.0
+  },
+  "crivo-400m": {
+   "T": 2.35,
+   "test_brier_before": 0.6414832374843875,
+   "test_brier_after": 0.580419786979947,
+   "test_ece_before": 0.2131759941512002,
+   "test_ece_after": 0.1585131735799963,
+   "test_acc": 0.4719980172044696,
+   "per_task_brier_after": 0.5616379960328756,
+   "per_task_ece_after": 0.1293236009791525,
+   "per_task_T_median": 3.15,
+   "calib_requests_per_task_median": 17.0
+  },
+  "crivo-1b": {
+   "T": 2.8,
+   "test_brier_before": 0.634314038324174,
+   "test_brier_after": 0.551371674583959,
+   "test_ece_before": 0.23098743353174064,
+   "test_ece_after": 0.15313840343402574,
+   "test_acc": 0.49857624317006427,
+   "per_task_brier_after": 0.5351104871812253,
+   "per_task_ece_after": 0.1255884110985864,
+   "per_task_T_median": 3.8,
+   "calib_requests_per_task_median": 17.0
+  },
+  "nli-deberta-v3-large-zs2": {
+   "T": 2.25,
+   "test_brier_before": 0.6414362723778346,
+   "test_brier_after": 0.6187305545177879,
+   "test_ece_before": 0.174368291422865,
+   "test_ece_after": 0.15232741342537046,
+   "test_acc": 0.4112545121770985,
+   "per_task_brier_after": 0.6013083851522448,
+   "per_task_ece_after": 0.13162113797155772,
+   "per_task_T_median": 2.0,
+   "calib_requests_per_task_median": 17.0
+  }
+ },
+ "uniform": {
+  "brier": 0.6208275823271535,
+  "ece10_mass": 0.09981948148456811,
+  "acc": 0.3336648881635033
+ }
+}

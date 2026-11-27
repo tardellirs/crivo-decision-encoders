@@ -1,0 +1,35 @@
+{
+ "engine": "nli-win:/tmp/gpu5_dry/models/bart-tiny@1024/ov64/max",
+ "requests_file": "stats/gpu1/req/s1_all.jsonl",
+ "questions": {
+  "fit": 61367,
+  "truncated_in_original": 11361,
+  "unsupported": 89
+ },
+ "requests": {
+  "fit": 33860,
+  "truncated_in_original": 7234,
+  "unsupported": 89
+ },
+ "requests_by_class": {
+  "seen-test-overlap": {
+   "fit": 7130,
+   "truncated_in_original": 119
+  },
+  "unseen": {
+   "fit": 22211,
+   "truncated_in_original": 6423,
+   "unsupported": 89
+  },
+  "seen-train-split": {
+   "fit": 4519,
+   "truncated_in_original": 692
+  }
+ },
+ "pairs_windowed": 689508,
+ "pairs_one_window": 436721,
+ "cost_multiplier": 1.5788295044204423,
+ "tokens_median": 243,
+ "tokens_p95": 2510,
+ "seconds": 127.0
+}

@@ -1,0 +1,17 @@
+{
+ "engine": "chat:google/gemma-3-1b-it@k2",
+ "requests_file": "/home/ubuntu/req/btzsc_full.jsonl",
+ "questions": {
+  "fit": 172501
+ },
+ "requests": {
+  "fit": 172501
+ },
+ "requests_by_class": {},
+ "pairs_windowed": null,
+ "pairs_one_window": null,
+ "cost_multiplier": null,
+ "tokens_median": 334,
+ "tokens_p95": 1865,
+ "seconds": 182.7
+}

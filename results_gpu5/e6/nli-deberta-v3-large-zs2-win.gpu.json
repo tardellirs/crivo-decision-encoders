@@ -1,0 +1,20 @@
+{
+ "engine": "nli-win:MoritzLaurer/deberta-v3-large-zeroshot-v2.0@512/ov64/max",
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "threads": 30,
+ "requests": 1000,
+ "timed": 960,
+ "unsupported": 40,
+ "load_s": 5.5,
+ "median_ms": 37.88253500169958,
+ "p95_ms": 7127.032415002759,
+ "mean_ms": 785.6076752114404,
+ "throughput_req_s": 1.27087021104295,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 2632.65625,
+ "cpu_model": "AMD EPYC 7J13 64-Core Processor",
+ "peak_alloc_mb": 5390.69775390625,
+ "peak_reserved_mb": 5496.0
+}

@@ -1,0 +1,36 @@
+{
+ "engine": "nli-win:/tmp/gpu5_dry/models/deberta-tiny@512/ov64/max",
+ "requests_file": "stats/gpu1/req/s1_all.jsonl",
+ "questions": {
+  "fit": 52660,
+  "truncated_in_original": 19987,
+  "unsupported": 170
+ },
+ "requests": {
+  "fit": 28667,
+  "truncated_in_original": 12346,
+  "unsupported": 170
+ },
+ "requests_by_class": {
+  "seen-test-overlap": {
+   "fit": 6639,
+   "truncated_in_original": 603,
+   "unsupported": 7
+  },
+  "unseen": {
+   "fit": 18127,
+   "truncated_in_original": 10433,
+   "unsupported": 163
+  },
+  "seen-train-split": {
+   "fit": 3901,
+   "truncated_in_original": 1310
+  }
+ },
+ "pairs_windowed": 1028598,
+ "pairs_one_window": 436721,
+ "cost_multiplier": 2.355274878011362,
+ "tokens_median": 252,
+ "tokens_p95": 2315,
+ "seconds": 130.0
+}
