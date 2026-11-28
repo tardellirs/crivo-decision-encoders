@@ -1,0 +1,5 @@
+nproc 16
+Model name:                              AMD EPYC 7B12 64-Core Processor
+               total        used        free      shared  buff/cache   available
+Mem:              62           1          33           0          29          61
+/root/pareto/paper/exp/gpu5/cpu_lat1000b.sh: line 20: nvidia-smi: command not found

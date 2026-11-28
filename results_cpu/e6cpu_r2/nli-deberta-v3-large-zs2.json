@@ -1,0 +1,18 @@
+{
+ "engine": "nli:/root/.cache/huggingface/hub/models--MoritzLaurer--deberta-v3-large-zeroshot-v2.0/snapshots/cf44676c28ba7312e5c5f8f8d2c22b3e0c9cdae2",
+ "device": "cpu",
+ "gpu": null,
+ "threads": 16,
+ "requests": 1000,
+ "timed": 960,
+ "unsupported": 40,
+ "load_s": 3.5,
+ "median_ms": 1284.8303285009024,
+ "p95_ms": 67046.30683099822,
+ "mean_ms": 11627.797494304154,
+ "throughput_req_s": 0.08576448008626357,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 7069.671875,
+ "cpu_model": "AMD EPYC 7B12 64-Core Processor"
+}

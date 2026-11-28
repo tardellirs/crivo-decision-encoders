@@ -1,0 +1,51 @@
+=== A. J-fresh gate (pre-registered, README §20): P - Jfresh, Welch 95% CI over seeds ===
+ pub15_skill   NOT AVAILABLE P-Jfresh n/a
+                             P-Jcomp  +0.0283 [+0.0146, +0.0420] above 0 (df 2.7)   Jfresh-Jcomp n/a
+ s1_acc        NOT AVAILABLE P-Jfresh n/a
+                             P-Jcomp  +0.0309 [+0.0104, +0.0515] above 0 (df 2.1)   Jfresh-Jcomp n/a
+ btzsc_all_f1  NOT AVAILABLE P-Jfresh n/a
+                             P-Jcomp  +0.0696 [+0.0185, +0.1207] above 0 (df 2.3)   Jfresh-Jcomp n/a
+ HEADLINE (pub15 skill): NOT AVAILABLE
+=== arms (mean ± sd, n) ===
+ J         pub15_skill 0.180±0.002 (n=3)  s1_acc 0.406±0.003 (n=3)  btzsc_all_f1 0.425±0.069 (n=3)  flip_perm 0.277±0.015 (n=3)
+ Jsteps    pub15_skill 0.187±0.004 (n=3)  s1_acc 0.417±0.014 (n=3)  btzsc_all_f1 0.485±0.029 (n=3)  flip_perm 0.262±0.030 (n=3)
+ Jcomp     pub15_skill 0.217±0.006 (n=3)  s1_acc 0.424±0.008 (n=3)  btzsc_all_f1 0.532±0.006 (n=3)  flip_perm 0.253±0.009 (n=3)
+ P         pub15_skill 0.245±0.003 (n=3)  s1_acc 0.455±0.001 (n=3)  btzsc_all_f1 0.602±0.022 (n=3)  flip_perm 0.000±0.000 (n=3)
+ JrawComp  pub15_skill 0.226±0.013 (n=3)  s1_acc 0.416±0.001 (n=3)  btzsc_all_f1 0.459±0.011 (n=3)
+ Praw      pub15_skill 0.214±0.011 (n=3)  s1_acc 0.419±0.004 (n=3)  btzsc_all_f1 0.478±0.014 (n=3)  flip_perm 0.000±0.000 (n=1)
+=== B. 2x2 contrasts, n = 5 per cell (pre-registered n = 3 in brackets) ===
+ per-option - joint @ raw init       (Praw - JrawComp)
+   pub15_skill   n5: -0.0115 [-0.0382, +0.0152] contains 0 (df 3.9)
+                 n3: -0.0115 [-0.0382, +0.0152] contains 0 (df 3.9)
+   s1_acc        n5: +0.0028 [-0.0072, +0.0127] contains 0 (df 2.2)
+                 n3: +0.0028 [-0.0072, +0.0127] contains 0 (df 2.2)
+   btzsc_all_f1  n5: +0.0196 [-0.0103, +0.0495] contains 0 (df 3.7)
+                 n3: +0.0196 [-0.0103, +0.0495] contains 0 (df 3.7)
+ reranker - raw @ per-option         (P - Praw)
+   pub15_skill   n5: +0.0308 [+0.0063, +0.0553] above 0 (df 2.3)
+                 n3: +0.0308 [+0.0063, +0.0553] above 0 (df 2.3)
+   s1_acc        n5: +0.0355 [+0.0255, +0.0455] above 0 (df 2.2)
+                 n3: +0.0355 [+0.0255, +0.0455] above 0 (df 2.2)
+   btzsc_all_f1  n5: +0.1232 [+0.0775, +0.1690] above 0 (df 3.4)
+                 n3: +0.1232 [+0.0775, +0.1690] above 0 (df 3.4)
+ reranker - raw @ joint              (Jcomp - JrawComp)
+   pub15_skill   n5: -0.0090 [-0.0350, +0.0170] contains 0 (df 3.0)
+                 n3: -0.0090 [-0.0350, +0.0170] contains 0 (df 3.0)
+   s1_acc        n5: +0.0074 [-0.0131, +0.0278] contains 0 (df 2.1)
+                 n3: +0.0074 [-0.0131, +0.0278] contains 0 (df 2.1)
+   btzsc_all_f1  n5: +0.0732 [+0.0513, +0.0952] above 0 (df 3.2)
+                 n3: +0.0732 [+0.0513, +0.0952] above 0 (df 3.2)
+ interaction (P-Praw)-(Jcomp-JrawComp)
+   pub15_skill   n5: +0.0398 [+0.0135, +0.0661] above 0 (df 5.2)
+                 n3: +0.0398 [+0.0135, +0.0661] above 0 (df 5.2)
+   s1_acc        n5: +0.0282 [+0.0110, +0.0454] above 0 (df 3.1)
+                 n3: +0.0282 [+0.0110, +0.0454] above 0 (df 3.1)
+   btzsc_all_f1  n5: +0.0500 [+0.0058, +0.0941] above 0 (df 4.8)
+                 n3: +0.0500 [+0.0058, +0.0941] above 0 (df 4.8)
+ per-option - joint @ reranker init (P - Jcomp)
+   pub15_skill   n5: +0.0283 [+0.0146, +0.0420] above 0 (df 2.7)
+                 n3: +0.0283 [+0.0146, +0.0420] above 0 (df 2.7)
+   s1_acc        n5: +0.0309 [+0.0104, +0.0515] above 0 (df 2.1)
+                 n3: +0.0309 [+0.0104, +0.0515] above 0 (df 2.1)
+   btzsc_all_f1  n5: +0.0696 [+0.0185, +0.1207] above 0 (df 2.3)
+                 n3: +0.0696 [+0.0185, +0.1207] above 0 (df 2.3)

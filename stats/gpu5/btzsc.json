@@ -54,7 +54,8 @@
   "GLiClass-instruct base",
   "ModernBERT-Large-Instruct",
   "UniMC ALBERT-235M (en)",
-  "Gemma-3-1B-it chat, 2 orders"
+  "Gemma-3-1B-it chat, 2 orders",
+  "Qwen3-0.6B chat, 2 orders"
  ],
  "unanswered": {
   "crivo-17m": 0,
@@ -78,7 +79,8 @@
   "gliclass-instruct-base": 20098,
   "mbi-large": 6056,
   "unimc-235m": 0,
-  "chat-gemma-3-1b-k2": 0
+  "chat-gemma-3-1b-k2": 0,
+  "chat-qwen3-0.6b-k2": 0
  },
  "score_mode": {
   "all22": {
@@ -236,6 +238,13 @@
       "ci95": [
        0.3397018165590716,
        0.6067065720467726
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.5385970062540805,
+      "ci95": [
+       0.4283981418610963,
+       0.6447463674838353
       ]
      }
     },
@@ -759,6 +768,43 @@
       "wilcoxon_p_datasets": 0.7502379417419434
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.02565712711986318,
+      "per_dataset": {
+       "amazonpolarity": -0.062454905636407654,
+       "imdb": -0.141871108755669,
+       "appreviews": -0.07825202935941789,
+       "yelpreviews": -0.08739768818134186,
+       "rottentomatoes": -0.14791627931582418,
+       "financialphrasebank": 0.0005543014358955212,
+       "emotiondair": -0.13568179527262075,
+       "empathetic": -0.07887419462322895,
+       "banking77": 0.45800909542099805,
+       "biasframes_intent": -0.020771515621180014,
+       "massive": 0.2135318608383402,
+       "agnews": -0.05661984475812165,
+       "yahootopics": -0.19071802592211695,
+       "trueteacher": 0.1480917235287743,
+       "manifesto": 0.0575963093097453,
+       "capsotu": -0.0667651614214218,
+       "biasframes_offensive": -0.030379357510163185,
+       "biasframes_sex": 0.0004303190569514559,
+       "wikitoxic_toxicaggregated": 0.2613169254483046,
+       "wikitoxic_obscene": -0.249996548065625,
+       "wikitoxic_threat": -0.20223340364598574,
+       "wikitoxic_insult": -0.15405547358687477
+      },
+      "datasets_a_better": 7,
+      "datasets_b_better": 15,
+      "ci95": [
+       -0.08958933663634855,
+       0.05071613012699302
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.19821882247924805
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.19739017069452636,
@@ -1275,6 +1321,43 @@
       ],
       "excludes_0": true,
       "wilcoxon_p_datasets": 0.03907346725463867
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.06412510032463709,
+      "per_dataset": {
+       "amazonpolarity": -0.0011769806383793435,
+       "imdb": -0.022010060140047916,
+       "appreviews": -0.022842126732751433,
+       "yelpreviews": -0.032510236503337286,
+       "rottentomatoes": -0.022196277054898017,
+       "financialphrasebank": 0.30502194487299333,
+       "emotiondair": -0.08966786206945415,
+       "empathetic": -0.0151514100005547,
+       "banking77": 0.6296275108858698,
+       "biasframes_intent": 0.18517366508189936,
+       "massive": 0.33687962400736016,
+       "agnews": 0.004214760825350772,
+       "yahootopics": -0.14994296996274964,
+       "trueteacher": 0.18159793736407998,
+       "manifesto": 0.10957833128264748,
+       "capsotu": -0.037736345629050094,
+       "biasframes_offensive": 0.03232823624172737,
+       "biasframes_sex": -0.0684198266350165,
+       "wikitoxic_toxicaggregated": 0.2951976632736027,
+       "wikitoxic_obscene": 0.030346960329249217,
+       "wikitoxic_threat": -0.27661938951266074,
+       "wikitoxic_insult": 0.03905905785613539
+      },
+      "datasets_a_better": 11,
+      "datasets_b_better": 11,
+      "ci95": [
+       -0.012226908870254315,
+       0.15116848676043504
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.3369474411010742
      },
      {
       "a": "crivo-32m-v1",
@@ -1795,6 +1878,43 @@
       "wilcoxon_p_datasets": 0.6788630485534668
      },
      {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.02492530473410284,
+      "per_dataset": {
+       "amazonpolarity": -0.04956526361517688,
+       "imdb": -0.07426667405644849,
+       "appreviews": -0.07709243279536726,
+       "yelpreviews": -0.09796222681863997,
+       "rottentomatoes": -0.03240854279636052,
+       "financialphrasebank": 0.21116165975633666,
+       "emotiondair": -0.09108307105760027,
+       "empathetic": -0.028366491346514644,
+       "banking77": 0.5113626203775474,
+       "biasframes_intent": 0.045478326866359164,
+       "massive": -0.033016148998351064,
+       "agnews": 0.015518325901454744,
+       "yahootopics": -0.23390096150167972,
+       "trueteacher": 0.1335910140584048,
+       "manifesto": 0.010582640230431699,
+       "capsotu": -0.044702654634716454,
+       "biasframes_offensive": 0.03218600387507842,
+       "biasframes_sex": -0.07024075681376313,
+       "wikitoxic_toxicaggregated": -0.028798141153086043,
+       "wikitoxic_obscene": -0.2856873851425106,
+       "wikitoxic_threat": -0.1757741554398906,
+       "wikitoxic_insult": -0.1853723890457698
+      },
+      "datasets_a_better": 7,
+      "datasets_b_better": 15,
+      "ci95": [
+       -0.08430505925474203,
+       0.046835299923978814
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.09173250198364258
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.13286606033810344,
@@ -2311,6 +2431,43 @@
       ],
       "excludes_0": true,
       "wilcoxon_p_datasets": 0.0005044937133789062
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.12864921068106,
+      "per_dataset": {
+       "amazonpolarity": 0.042784835846436775,
+       "imdb": 0.016806385264530932,
+       "appreviews": 0.02174000826154021,
+       "yelpreviews": 0.031426629134266526,
+       "rottentomatoes": 0.0353928932452483,
+       "financialphrasebank": 0.3445369515271441,
+       "emotiondair": 0.021701095877263765,
+       "empathetic": 0.05710391102664958,
+       "banking77": 0.6755759783559661,
+       "biasframes_intent": 0.19873451030706535,
+       "massive": 0.40656350530893137,
+       "agnews": -0.0309306064349687,
+       "yahootopics": -0.007734672770793538,
+       "trueteacher": 0.10866857257726575,
+       "manifesto": 0.1723880001919509,
+       "capsotu": 0.07491892253005683,
+       "biasframes_offensive": 0.12179010395598688,
+       "biasframes_sex": 0.04514248181953162,
+       "wikitoxic_toxicaggregated": 0.3762901622580313,
+       "wikitoxic_obscene": 0.12153585966725733,
+       "wikitoxic_threat": -0.11773306696188524,
+       "wikitoxic_insult": 0.11358017399584364
+      },
+      "datasets_a_better": 19,
+      "datasets_b_better": 3,
+      "ci95": [
+       0.06168805124534591,
+       0.2092586163010027
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.00017690658569335938
      },
      {
       "a": "crivo-150m",
@@ -2831,6 +2988,43 @@
       "wilcoxon_p_datasets": 0.000255584716796875
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1326243045640305,
+      "per_dataset": {
+       "amazonpolarity": 0.06954629442941318,
+       "imdb": 0.04460921074686797,
+       "appreviews": 0.03888033731434626,
+       "yelpreviews": 0.056763650311371316,
+       "rottentomatoes": 0.08888244813764845,
+       "financialphrasebank": 0.35784171365724066,
+       "emotiondair": 0.01198054354965905,
+       "empathetic": 0.09944331657016353,
+       "banking77": 0.690336937218798,
+       "biasframes_intent": 0.172464860120208,
+       "massive": 0.39842128885878214,
+       "agnews": -0.02496752412873582,
+       "yahootopics": 0.0023446484754503505,
+       "trueteacher": 0.03811087870973967,
+       "manifesto": 0.17868323062937672,
+       "capsotu": 0.12933683655533246,
+       "biasframes_offensive": 0.06056062711897381,
+       "biasframes_sex": 0.06625615289685105,
+       "wikitoxic_toxicaggregated": 0.37244867666668896,
+       "wikitoxic_obscene": 0.09729877746306337,
+       "wikitoxic_threat": -0.13442076768311728,
+       "wikitoxic_insult": 0.10291256279054872
+      },
+      "datasets_a_better": 20,
+      "datasets_b_better": 2,
+      "ci95": [
+       0.06517138371313434,
+       0.21566492189771103
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.00014638900756835938
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.13479006347115285,
@@ -3347,6 +3541,43 @@
       ],
       "excludes_0": true,
       "wilcoxon_p_datasets": 4.1961669921875e-05
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1267252075480106,
+      "per_dataset": {
+       "amazonpolarity": 0.06484776939917092,
+       "imdb": 0.02803627960315691,
+       "appreviews": 0.04300737492137219,
+       "yelpreviews": 0.06680323781992215,
+       "rottentomatoes": 0.04741982038867287,
+       "financialphrasebank": 0.15621112062460601,
+       "emotiondair": -0.06249137298201268,
+       "empathetic": 0.08768108335711028,
+       "banking77": 0.723040511862331,
+       "biasframes_intent": 0.24618145767637434,
+       "massive": 0.3622430079329768,
+       "agnews": 0.051466433997415684,
+       "yahootopics": -0.017659887156338483,
+       "trueteacher": 0.10039780109372298,
+       "manifesto": 0.15453315508279358,
+       "capsotu": 0.0967471530699936,
+       "biasframes_offensive": 0.15787362204315591,
+       "biasframes_sex": -0.010361603985967416,
+       "wikitoxic_toxicaggregated": 0.29647557259805785,
+       "wikitoxic_obscene": 0.1102963550359779,
+       "wikitoxic_threat": -0.03691768322441025,
+       "wikitoxic_insult": 0.12212335689815057
+      },
+      "datasets_a_better": 18,
+      "datasets_b_better": 4,
+      "ci95": [
+       0.06486923123729063,
+       0.20450803363601938
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 6.532669067382812e-05
      },
      {
       "a": "crivo-400m",
@@ -3867,6 +4098,43 @@
       "wilcoxon_p_datasets": 2.384185791015625e-06
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.16064602605547026,
+      "per_dataset": {
+       "amazonpolarity": 0.07194625211239958,
+       "imdb": 0.05699396251399125,
+       "appreviews": 0.05067592480061123,
+       "yelpreviews": 0.08181488358486066,
+       "rottentomatoes": 0.11732571251685964,
+       "financialphrasebank": 0.24977784293317312,
+       "emotiondair": 0.051462676422105835,
+       "empathetic": 0.11550335096420244,
+       "banking77": 0.6703341892420611,
+       "biasframes_intent": 0.3121136211401462,
+       "massive": 0.4147823703836443,
+       "agnews": 0.0064819542413098175,
+       "yahootopics": 0.03317869977768362,
+       "trueteacher": 0.3014625509561301,
+       "manifesto": 0.17314533800149587,
+       "capsotu": 0.1251444339660357,
+       "biasframes_offensive": 0.10186294494314507,
+       "biasframes_sex": 0.14309702154124226,
+       "wikitoxic_toxicaggregated": 0.33625186534494095,
+       "wikitoxic_obscene": 0.1316972979140365,
+       "wikitoxic_threat": -0.1446806406039084,
+       "wikitoxic_insult": 0.13384032052417882
+      },
+      "datasets_a_better": 21,
+      "datasets_b_better": 1,
+      "ci95": [
+       0.09561768877316958,
+       0.23596309190516646
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 6.532669067382812e-05
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.049377167963214424,
@@ -4383,6 +4651,43 @@
       ],
       "excludes_0": true,
       "wilcoxon_p_datasets": 3.337860107421875e-06
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.21213810305594896,
+      "per_dataset": {
+       "amazonpolarity": 0.08734781515225376,
+       "imdb": 0.07161261197987989,
+       "appreviews": 0.0574118698752194,
+       "yelpreviews": 0.08811592756987663,
+       "rottentomatoes": 0.1278911572367789,
+       "financialphrasebank": 0.4260319664636775,
+       "emotiondair": 0.02631626712527102,
+       "empathetic": 0.13439952814315276,
+       "banking77": 0.7549823577262726,
+       "biasframes_intent": 0.4048999320374861,
+       "massive": 0.5130329060617432,
+       "agnews": 0.07235301025188368,
+       "yahootopics": 0.052511101064510624,
+       "trueteacher": 0.42467972511464586,
+       "manifesto": 0.24209092494680312,
+       "capsotu": 0.17601114280783903,
+       "biasframes_offensive": 0.20941356045761272,
+       "biasframes_sex": 0.19779788327093584,
+       "wikitoxic_toxicaggregated": 0.37896288566069486,
+       "wikitoxic_obscene": 0.0643206162126051,
+       "wikitoxic_threat": 0.0041224133450898925,
+       "wikitoxic_insult": 0.15273266472664526
+      },
+      "datasets_a_better": 22,
+      "datasets_b_better": 0,
+      "ci95": [
+       0.13780204939157045,
+       0.2983153964350791
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 4.76837158203125e-07
      },
      {
       "a": "crivo-17m",
@@ -5458,6 +5763,43 @@
       "wilcoxon_p_datasets": 0.0003619194030761719
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.1952731504620635,
+      "per_dataset": {
+       "amazonpolarity": 0.2621363749741539,
+       "imdb": 0.28881496185116984,
+       "appreviews": 0.11653971962629184,
+       "yelpreviews": 0.20188838372135098,
+       "rottentomatoes": 0.36719133406350846,
+       "financialphrasebank": 0.1553828950999649,
+       "emotiondair": 0.12765432917828978,
+       "empathetic": 0.008622846476186052,
+       "banking77": 0.05836480259379288,
+       "biasframes_intent": 0.03126167303325067,
+       "massive": 0.21676431577703298,
+       "agnews": 0.20133873735414498,
+       "yahootopics": 0.1946749680809023,
+       "trueteacher": -0.19868713319241754,
+       "manifesto": 0.011605624799820432,
+       "capsotu": 0.21906620079245506,
+       "biasframes_offensive": 0.07718111762744345,
+       "biasframes_sex": 0.5119364523934382,
+       "wikitoxic_toxicaggregated": 0.04806676878567723,
+       "wikitoxic_obscene": 0.3593541212787434,
+       "wikitoxic_threat": 0.7381264187136001,
+       "wikitoxic_insult": 0.2987243971365977
+      },
+      "datasets_a_better": 21,
+      "datasets_b_better": 1,
+      "ci95": [
+       0.11996039476698854,
+       0.27721262171797434
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 2.6226043701171875e-05
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.27524423153951977,
@@ -5789,6 +6131,43 @@
       ],
       "excludes_0": true,
       "wilcoxon_p_datasets": 4.76837158203125e-07
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.2615152710191634,
+      "per_dataset": {
+       "amazonpolarity": -0.09004695076332259,
+       "imdb": -0.07661040648691797,
+       "appreviews": -0.06445117418992208,
+       "yelpreviews": -0.0896167493895732,
+       "rottentomatoes": -0.16337629259087239,
+       "financialphrasebank": -0.46278567269962584,
+       "emotiondair": -0.14619419095470215,
+       "empathetic": -0.23123606848939599,
+       "banking77": -0.5065572228380416,
+       "biasframes_intent": -0.5484834369583617,
+       "massive": -0.4008057248609511,
+       "agnews": -0.09062131608919721,
+       "yahootopics": -0.11065680110764153,
+       "trueteacher": -0.5200850117361702,
+       "manifesto": -0.2980054754163894,
+       "capsotu": -0.20845761469188528,
+       "biasframes_offensive": -0.4502561374371137,
+       "biasframes_sex": -0.16812469802849628,
+       "wikitoxic_toxicaggregated": -0.5260437897607637,
+       "wikitoxic_obscene": -0.2675754673009876,
+       "wikitoxic_threat": -0.12039878423152883,
+       "wikitoxic_insult": -0.2129469763997348
+      },
+      "datasets_a_better": 0,
+      "datasets_b_better": 22,
+      "ci95": [
+       -0.3328314620070232,
+       -0.1905321333442983
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 4.76837158203125e-07
      }
     ]
    },
@@ -6034,6 +6413,17 @@
       "item_normal_ci95": [
        0.514968021958488,
        0.5208280581159284
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.595607142097546,
+      "ci95": [
+       0.48097197841093914,
+       0.7024550647132848
+      ],
+      "item_normal_ci95": [
+       0.5924738502732589,
+       0.598740433921833
       ]
      }
     },
@@ -6627,6 +7017,48 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.024892370044093916,
+      "per_dataset": {
+       "amazonpolarity": -0.06319999999999992,
+       "imdb": -0.1411,
+       "appreviews": -0.07624999999999993,
+       "yelpreviews": -0.08830000000000005,
+       "rottentomatoes": -0.1313320825515948,
+       "financialphrasebank": 0.014492753623188415,
+       "emotiondair": -0.1305,
+       "empathetic": -0.10385523210070813,
+       "banking77": 0.44285714285714284,
+       "biasframes_intent": -0.016447368421052655,
+       "massive": 0.2972427706792199,
+       "agnews": -0.06342105263157893,
+       "yahootopics": -0.19323585618416955,
+       "trueteacher": -0.013958682300390823,
+       "manifesto": 0.08714302503231872,
+       "capsotu": -0.041430700447093904,
+       "biasframes_offensive": -0.018238665971860357,
+       "biasframes_sex": -0.03837420526793822,
+       "wikitoxic_toxicaggregated": 0.13880000000000003,
+       "wikitoxic_obscene": -0.16212173512829364,
+       "wikitoxic_threat": -0.1301093839953944,
+       "wikitoxic_insult": -0.11629286816186069
+      },
+      "datasets_a_better": 5,
+      "datasets_b_better": 17,
+      "ci95": [
+       -0.08095567245059195,
+       0.04602860494384022
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.07942724227905273,
+      "item_normal_ci95": [
+       -0.02947629245826289,
+       -0.020308447629924942
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.19813437157166733,
@@ -7211,6 +7643,48 @@
       "item_normal_ci95": [
        0.1142285191453321,
        0.12288163558457184
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.04084597530461434,
+      "per_dataset": {
+       "amazonpolarity": -0.0015999999999999348,
+       "imdb": -0.022399999999999975,
+       "appreviews": -0.022499999999999964,
+       "yelpreviews": -0.03210000000000002,
+       "rottentomatoes": -0.0206378986866792,
+       "financialphrasebank": 0.35072463768115947,
+       "emotiondair": -0.029500000000000026,
+       "empathetic": -0.03855232100708106,
+       "banking77": 0.5938311688311688,
+       "biasframes_intent": 0.060581140350877194,
+       "massive": 0.41593813046402156,
+       "agnews": 0.0009210526315789336,
+       "yahootopics": -0.15905959735122882,
+       "trueteacher": 0.03338916806253489,
+       "manifesto": 0.15736279233752498,
+       "capsotu": -0.06408345752608052,
+       "biasframes_offensive": 0.0041688379364252515,
+       "biasframes_sex": -0.22388737511353307,
+       "wikitoxic_toxicaggregated": 0.17110000000000003,
+       "wikitoxic_obscene": -0.005753077896674785,
+       "wikitoxic_threat": -0.27134906927653046,
+       "wikitoxic_insult": 0.0020173252640321993
+      },
+      "datasets_a_better": 10,
+      "datasets_b_better": 12,
+      "ci95": [
+       -0.03609537044114921,
+       0.12710008386922322
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 1.0,
+      "item_normal_ci95": [
+       0.03637925192586378,
+       0.0453126986833649
       ],
       "item_normal_excludes_0": true
      },
@@ -7803,6 +8277,48 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.003591092059408861,
+      "per_dataset": {
+       "amazonpolarity": -0.047599999999999976,
+       "imdb": -0.07240000000000002,
+       "appreviews": -0.07474999999999998,
+       "yelpreviews": -0.09289999999999998,
+       "rottentomatoes": -0.03564727954971858,
+       "financialphrasebank": 0.2681159420289855,
+       "emotiondair": 0.019000000000000017,
+       "empathetic": -0.05468135326514556,
+       "banking77": 0.47824675324675325,
+       "biasframes_intent": 0.007127192982456121,
+       "massive": -0.01580363147276395,
+       "agnews": 0.013026315789473664,
+       "yahootopics": -0.23932269676903245,
+       "trueteacher": 0.014182021217197138,
+       "manifesto": 0.016159360676930308,
+       "capsotu": -0.053949329359165465,
+       "biasframes_offensive": 0.02631578947368418,
+       "biasframes_sex": 0.016348773841961872,
+       "wikitoxic_toxicaggregated": -0.011099999999999999,
+       "wikitoxic_obscene": -0.1287538833275803,
+       "wikitoxic_threat": -0.010938399539435761,
+       "wikitoxic_insult": -0.09967960128159492
+      },
+      "datasets_a_better": 9,
+      "datasets_b_better": 13,
+      "ci95": [
+       -0.05592991288411013,
+       0.05915184138615454
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.20992755889892578,
+      "item_normal_ci95": [
+       -0.008054861604140423,
+       0.0008726774853227023
+      ],
+      "item_normal_excludes_0": false
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.12076654753119213,
@@ -8387,6 +8903,48 @@
       "item_normal_ci95": [
        0.19173238854498792,
        0.20011341426586648
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.11821379934508958,
+      "per_dataset": {
+       "amazonpolarity": 0.042100000000000026,
+       "imdb": 0.01639999999999997,
+       "appreviews": 0.02200000000000002,
+       "yelpreviews": 0.03069999999999995,
+       "rottentomatoes": 0.03470919324577859,
+       "financialphrasebank": 0.4014492753623188,
+       "emotiondair": 0.03700000000000003,
+       "empathetic": 0.044846577498033,
+       "banking77": 0.637012987012987,
+       "biasframes_intent": 0.07401315789473689,
+       "massive": 0.47814391392064565,
+       "agnews": -0.025131578947368394,
+       "yahootopics": -0.0039998222301230735,
+       "trueteacher": 0.04422110552763814,
+       "manifesto": 0.3173698436949113,
+       "capsotu": 0.07183308494783908,
+       "biasframes_offensive": 0.08910891089108908,
+       "biasframes_sex": -0.034287011807447754,
+       "wikitoxic_toxicaggregated": 0.23960000000000004,
+       "wikitoxic_obscene": 0.08652629156598779,
+       "wikitoxic_threat": -0.07541738629821537,
+       "wikitoxic_insult": 0.0725050433131601
+      },
+      "datasets_a_better": 18,
+      "datasets_b_better": 4,
+      "ci95": [
+       0.050595256016060706,
+       0.2018554373008247
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.0005044937133789062,
+      "item_normal_ci95": [
+       0.11387872036679823,
+       0.12254887832338092
       ],
       "item_normal_excludes_0": true
      },
@@ -8979,6 +9537,48 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1208623438196287,
+      "per_dataset": {
+       "amazonpolarity": 0.06880000000000008,
+       "imdb": 0.04420000000000002,
+       "appreviews": 0.039000000000000035,
+       "yelpreviews": 0.05589999999999995,
+       "rottentomatoes": 0.08630393996247654,
+       "financialphrasebank": 0.42028985507246375,
+       "emotiondair": -0.026000000000000023,
+       "empathetic": 0.08851298190401258,
+       "banking77": 0.653896103896104,
+       "biasframes_intent": 0.054002192982456176,
+       "massive": 0.4616677874915938,
+       "agnews": -0.022631578947368447,
+       "yahootopics": -0.007288564952668719,
+       "trueteacher": 0.015857063093243973,
+       "manifesto": 0.31707603713714894,
+       "capsotu": 0.1317436661698957,
+       "biasframes_offensive": 0.02527357998957791,
+       "biasframes_sex": -0.019981834695731115,
+       "wikitoxic_toxicaggregated": 0.23470000000000002,
+       "wikitoxic_obscene": 0.06777125762282821,
+       "wikitoxic_threat": -0.08981001727115723,
+       "wikitoxic_insult": 0.05968909457695504
+      },
+      "datasets_a_better": 17,
+      "datasets_b_better": 5,
+      "ci95": [
+       0.05295642706197755,
+       0.2051794957557526
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.0009412765502929688,
+      "item_normal_ci95": [
+       0.1165758668697467,
+       0.12514882076951067
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.13461323705899197,
@@ -9563,6 +10163,48 @@
       "item_normal_ci95": [
        0.17777935698651104,
        0.18637306676874366
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.10436710981728972,
+      "per_dataset": {
+       "amazonpolarity": 0.06410000000000005,
+       "imdb": 0.027800000000000047,
+       "appreviews": 0.04300000000000004,
+       "yelpreviews": 0.06589999999999996,
+       "rottentomatoes": 0.045966228893058125,
+       "financialphrasebank": 0.1681159420289855,
+       "emotiondair": -0.135,
+       "empathetic": 0.07199055861526354,
+       "banking77": 0.6837662337662338,
+       "biasframes_intent": 0.12774122807017546,
+       "massive": 0.4425016812373907,
+       "agnews": 0.04789473684210532,
+       "yahootopics": -0.02488778276521042,
+       "trueteacher": 0.041652707984366266,
+       "manifesto": 0.2238218357033729,
+       "capsotu": 0.10938897168405365,
+       "biasframes_offensive": 0.12063574778530484,
+       "biasframes_sex": -0.1416893732970027,
+       "wikitoxic_toxicaggregated": 0.17780000000000007,
+       "wikitoxic_obscene": 0.08445518352318482,
+       "wikitoxic_threat": -0.02897716369218961,
+       "wikitoxic_insult": 0.08009967960128161
+      },
+      "datasets_a_better": 18,
+      "datasets_b_better": 4,
+      "ci95": [
+       0.03993036617924532,
+       0.18439958576278007
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.0025048255920410156,
+      "item_normal_ci95": [
+       0.09992915154012819,
+       0.10880506809445126
       ],
       "item_normal_excludes_0": true
      },
@@ -10155,6 +10797,48 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.14400380650206934,
+      "per_dataset": {
+       "amazonpolarity": 0.07120000000000004,
+       "imdb": 0.056599999999999984,
+       "appreviews": 0.05075000000000007,
+       "yelpreviews": 0.08089999999999997,
+       "rottentomatoes": 0.11444652908067543,
+       "financialphrasebank": 0.35507246376811596,
+       "emotiondair": 0.0625,
+       "empathetic": 0.11998426435877257,
+       "banking77": 0.6295454545454546,
+       "biasframes_intent": 0.18859649122807015,
+       "massive": 0.4646940147948891,
+       "agnews": 0.007631578947368434,
+       "yahootopics": 0.03419848006755255,
+       "trueteacher": 0.16839754327191514,
+       "manifesto": 0.2529086849218475,
+       "capsotu": 0.15469448584202677,
+       "biasframes_offensive": 0.07790515893694638,
+       "biasframes_sex": -0.007720254314259711,
+       "wikitoxic_toxicaggregated": 0.20500000000000007,
+       "wikitoxic_obscene": 0.09803244735933725,
+       "wikitoxic_threat": -0.10957589714066396,
+       "wikitoxic_insult": 0.0923222973774771
+      },
+      "datasets_a_better": 20,
+      "datasets_b_better": 2,
+      "ci95": [
+       0.08153975632362334,
+       0.21765405365797966
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 5.245208740234375e-05,
+      "item_normal_ci95": [
+       0.13970151183965482,
+       0.14830610116448387
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.044198023821000465,
@@ -10739,6 +11423,48 @@
       "item_normal_ci95": [
        0.2685358907712083,
        0.2764469594600294
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1947823230552812,
+      "per_dataset": {
+       "amazonpolarity": 0.08660000000000001,
+       "imdb": 0.07120000000000004,
+       "appreviews": 0.057499999999999996,
+       "yelpreviews": 0.08719999999999994,
+       "rottentomatoes": 0.12476547842401498,
+       "financialphrasebank": 0.46811594202898554,
+       "emotiondair": 0.03400000000000003,
+       "empathetic": 0.13099921321793861,
+       "banking77": 0.7133116883116883,
+       "biasframes_intent": 0.27960526315789475,
+       "massive": 0.597511768661735,
+       "agnews": 0.06842105263157894,
+       "yahootopics": 0.05497533442958091,
+       "trueteacher": 0.2666666666666667,
+       "manifesto": 0.43542131860383126,
+       "capsotu": 0.21609538002980627,
+       "biasframes_offensive": 0.17274622199062017,
+       "biasframes_sex": 0.02202543142597646,
+       "wikitoxic_toxicaggregated": 0.24570000000000003,
+       "wikitoxic_obscene": 0.05281325509147394,
+       "wikitoxic_threat": -0.013433122241412354,
+       "wikitoxic_insult": 0.11297021478580749
+      },
+      "datasets_a_better": 21,
+      "datasets_b_better": 1,
+      "ci95": [
+       0.12065056203875196,
+       0.284190320941578
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 9.5367431640625e-07,
+      "item_normal_ci95": [
+       0.19067394580089866,
+       0.19889070030966374
       ],
       "item_normal_excludes_0": true
      },
@@ -11961,6 +12687,48 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.1774063892075832,
+      "per_dataset": {
+       "amazonpolarity": 0.2186999999999999,
+       "imdb": 0.23770000000000002,
+       "appreviews": 0.10824999999999996,
+       "yelpreviews": 0.17930000000000001,
+       "rottentomatoes": 0.22889305816135086,
+       "financialphrasebank": -0.2115942028985507,
+       "emotiondair": 0.14750000000000002,
+       "empathetic": 0.031077891424075577,
+       "banking77": 0.06785714285714285,
+       "biasframes_intent": 0.01315789473684209,
+       "massive": 0.1472763954270343,
+       "agnews": 0.12118421052631578,
+       "yahootopics": 0.2238789387138349,
+       "trueteacher": -0.03271915131211611,
+       "manifesto": -0.004642143612645434,
+       "capsotu": 0.2810730253353204,
+       "biasframes_offensive": -0.08884835852006256,
+       "biasframes_sex": 0.8678474114441417,
+       "wikitoxic_toxicaggregated": 0.01959999999999995,
+       "wikitoxic_obscene": 0.28167069382119436,
+       "wikitoxic_threat": 0.9251583189407023,
+       "wikitoxic_insult": 0.14061943752224992
+      },
+      "datasets_a_better": 18,
+      "datasets_b_better": 4,
+      "ci95": [
+       0.07948009119280704,
+       0.29410021245223517
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.0005927085876464844,
+      "item_normal_ci95": [
+       0.17296420824516523,
+       0.18184857017000117
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.24883466595972764,
@@ -12337,6 +13105,48 @@
        -0.3128632046910169
       ],
       "item_normal_excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.23898034687628175,
+      "per_dataset": {
+       "amazonpolarity": -0.08930000000000005,
+       "imdb": -0.07620000000000005,
+       "appreviews": -0.0645,
+       "yelpreviews": -0.0887,
+       "rottentomatoes": -0.16041275797373356,
+       "financialphrasebank": -0.5014492753623189,
+       "emotiondair": -0.12449999999999994,
+       "empathetic": -0.21833202202989765,
+       "banking77": -0.4928571428571429,
+       "biasframes_intent": -0.4237938596491228,
+       "massive": -0.5013449899125757,
+       "agnews": -0.08605263157894738,
+       "yahootopics": -0.11663926047731221,
+       "trueteacher": -0.35421552205471807,
+       "manifesto": -0.5129862498530967,
+       "capsotu": -0.2614008941877794,
+       "biasframes_offensive": -0.41245440333507033,
+       "biasframes_sex": 0.021571298819255236,
+       "wikitoxic_toxicaggregated": -0.3882,
+       "wikitoxic_obscene": -0.21999769876884123,
+       "wikitoxic_threat": -0.015160237958165457,
+       "wikitoxic_insult": -0.17064198409873022
+      },
+      "datasets_a_better": 1,
+      "datasets_b_better": 21,
+      "ci95": [
+       -0.31304194069513985,
+       -0.16770357178882644
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 1.430511474609375e-06,
+      "item_normal_ci95": [
+       -0.24296439716983,
+       -0.2349962965827335
+      ],
+      "item_normal_excludes_0": true
      }
     ]
    }
@@ -12409,6 +13219,9 @@
      },
      "chat-gemma-3-1b-k2": {
       "value": 0.3457798939968973
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.48775920125340966
      }
     },
     "pairs": [
@@ -12595,6 +13408,19 @@
       "datasets_b_better": 1
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.018949915468823582,
+      "per_dataset": {
+       "appreviews": -0.07825202935941789,
+       "empathetic": -0.07887419462322895,
+       "trueteacher": 0.1480917235287743,
+       "capsotu": -0.0667651614214218
+      },
+      "datasets_a_better": 1,
+      "datasets_b_better": 3
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.22959045352641244,
@@ -12775,6 +13601,19 @@
       },
       "datasets_a_better": 3,
       "datasets_b_better": 1
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.026467013750430937,
+      "per_dataset": {
+       "appreviews": -0.022842126732751433,
+       "empathetic": -0.0151514100005547,
+       "trueteacher": 0.18159793736407998,
+       "capsotu": -0.037736345629050094
+      },
+      "datasets_a_better": 1,
+      "datasets_b_better": 3
      },
      {
       "a": "crivo-32m-v1",
@@ -12959,6 +13798,19 @@
       "datasets_b_better": 1
      },
      {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.0041426411795483925,
+      "per_dataset": {
+       "appreviews": -0.07709243279536726,
+       "empathetic": -0.028366491346514644,
+       "trueteacher": 0.1335910140584048,
+       "capsotu": -0.044702654634716454
+      },
+      "datasets_a_better": 1,
+      "datasets_b_better": 3
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.1904496136779653,
@@ -13136,6 +13988,19 @@
        "empathetic": 0.3219090833264949,
        "trueteacher": 0.10753519219920693,
        "capsotu": 0.3604041410676572
+      },
+      "datasets_a_better": 4,
+      "datasets_b_better": 0
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0656078535988781,
+      "per_dataset": {
+       "appreviews": 0.02174000826154021,
+       "empathetic": 0.05710391102664958,
+       "trueteacher": 0.10866857257726575,
+       "capsotu": 0.07491892253005683
       },
       "datasets_a_better": 4,
       "datasets_b_better": 0
@@ -13323,6 +14188,19 @@
       "datasets_b_better": 0
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.07644284228739548,
+      "per_dataset": {
+       "appreviews": 0.03888033731434626,
+       "empathetic": 0.09944331657016353,
+       "trueteacher": 0.03811087870973967,
+       "capsotu": 0.12933683655533246
+      },
+      "datasets_a_better": 4,
+      "datasets_b_better": 0
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.17409911416629362,
@@ -13500,6 +14378,19 @@
        "empathetic": 0.3524862556569556,
        "trueteacher": 0.09926442071566416,
        "capsotu": 0.382232371607594
+      },
+      "datasets_a_better": 4,
+      "datasets_b_better": 0
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.08195835311054976,
+      "per_dataset": {
+       "appreviews": 0.04300737492137219,
+       "empathetic": 0.08768108335711028,
+       "trueteacher": 0.10039780109372298,
+       "capsotu": 0.0967471530699936
       },
       "datasets_a_better": 4,
       "datasets_b_better": 0
@@ -13687,6 +14578,19 @@
       "datasets_b_better": 0
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.14819656517174487,
+      "per_dataset": {
+       "appreviews": 0.05067592480061123,
+       "empathetic": 0.11550335096420244,
+       "trueteacher": 0.3014625509561301,
+       "capsotu": 0.1251444339660357
+      },
+      "datasets_a_better": 4,
+      "datasets_b_better": 0
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.05793190079162913,
@@ -13864,6 +14768,19 @@
        "empathetic": 0.3992047004429981,
        "trueteacher": 0.42354634473658703,
        "capsotu": 0.4614963613454394
+      },
+      "datasets_a_better": 4,
+      "datasets_b_better": 0
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.19812556648521426,
+      "per_dataset": {
+       "appreviews": 0.0574118698752194,
+       "empathetic": 0.13439952814315276,
+       "trueteacher": 0.42467972511464586,
+       "capsotu": 0.17601114280783903
       },
       "datasets_a_better": 4,
       "datasets_b_better": 0
@@ -14246,6 +15163,19 @@
       "datasets_b_better": 1
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.03638540842562885,
+      "per_dataset": {
+       "appreviews": 0.11653971962629184,
+       "empathetic": 0.008622846476186052,
+       "trueteacher": -0.19868713319241754,
+       "capsotu": 0.21906620079245506
+      },
+      "datasets_a_better": 3,
+      "datasets_b_better": 1
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.29023282465632344,
@@ -14358,6 +15288,19 @@
        "empathetic": -0.49604124078924133,
        "trueteacher": -0.5189516313581114,
        "capsotu": -0.4939428332294857
+      },
+      "datasets_a_better": 0,
+      "datasets_b_better": 4
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.25605746727684336,
+      "per_dataset": {
+       "appreviews": -0.06445117418992208,
+       "empathetic": -0.23123606848939599,
+       "trueteacher": -0.5200850117361702,
+       "capsotu": -0.20845761469188528
       },
       "datasets_a_better": 0,
       "datasets_b_better": 4
@@ -14518,6 +15461,13 @@
       "item_normal_ci95": [
        0.4115926095640555,
        0.42284560873287147
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.5405823805679233,
+      "item_normal_ci95": [
+       0.533438765853297,
+       0.5477259952825496
       ]
      }
     },
@@ -14775,6 +15725,24 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.058873653712048196,
+      "per_dataset": {
+       "appreviews": -0.07624999999999993,
+       "empathetic": -0.10385523210070813,
+       "trueteacher": -0.013958682300390823,
+       "capsotu": -0.041430700447093904
+      },
+      "datasets_a_better": 0,
+      "datasets_b_better": 4,
+      "item_normal_ci95": [
+       -0.06888056365516707,
+       -0.04886674376892933
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.24754876218575544,
@@ -15023,6 +15991,24 @@
       "item_normal_ci95": [
        0.09139421547090099,
        0.10945902213270522
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.022936652617656664,
+      "per_dataset": {
+       "appreviews": -0.022499999999999964,
+       "empathetic": -0.03855232100708106,
+       "trueteacher": 0.03338916806253489,
+       "capsotu": -0.06408345752608052
+      },
+      "datasets_a_better": 1,
+      "datasets_b_better": 3,
+      "item_normal_ci95": [
+       -0.03298444061053227,
+       -0.012888864624781062
       ],
       "item_normal_excludes_0": true
      },
@@ -15279,6 +16265,24 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.04229966535177847,
+      "per_dataset": {
+       "appreviews": -0.07474999999999998,
+       "empathetic": -0.05468135326514556,
+       "trueteacher": 0.014182021217197138,
+       "capsotu": -0.053949329359165465
+      },
+      "datasets_a_better": 1,
+      "datasets_b_better": 3,
+      "item_normal_ci95": [
+       -0.052422035346614826,
+       -0.03217729535694211
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.17888691757472122,
@@ -15527,6 +16531,24 @@
       "item_normal_ci95": [
        0.15998144183099447,
        0.17819548499468021
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.04572519199337756,
+      "per_dataset": {
+       "appreviews": 0.02200000000000002,
+       "empathetic": 0.044846577498033,
+       "trueteacher": 0.04422110552763814,
+       "capsotu": 0.07183308494783908
+      },
+      "datasets_a_better": 4,
+      "datasets_b_better": 0,
+      "item_normal_ci95": [
+       0.03561027352065445,
+       0.05584011046610067
       ],
       "item_normal_excludes_0": true
      },
@@ -15783,6 +16805,24 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.06877842779178807,
+      "per_dataset": {
+       "appreviews": 0.039000000000000035,
+       "empathetic": 0.08851298190401258,
+       "trueteacher": 0.015857063093243973,
+       "capsotu": 0.1317436661698957
+      },
+      "datasets_a_better": 4,
+      "datasets_b_better": 0,
+      "item_normal_ci95": [
+       0.058683782178043827,
+       0.0788730734055323
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.15810404999717792,
@@ -16031,6 +17071,24 @@
       "item_normal_ci95": [
        0.18080268654224066,
        0.19893997543852063
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.06650805957092087,
+      "per_dataset": {
+       "appreviews": 0.04300000000000004,
+       "empathetic": 0.07199055861526354,
+       "trueteacher": 0.041652707984366266,
+       "capsotu": 0.10938897168405365
+      },
+      "datasets_a_better": 4,
+      "datasets_b_better": 0,
+      "item_normal_ci95": [
+       0.05642768032485758,
+       0.07658843881698417
       ],
       "item_normal_excludes_0": true
      },
@@ -16287,6 +17345,24 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.12345657336817864,
+      "per_dataset": {
+       "appreviews": 0.05075000000000007,
+       "empathetic": 0.11998426435877257,
+       "trueteacher": 0.16839754327191514,
+       "capsotu": 0.15469448584202677
+      },
+      "datasets_a_better": 4,
+      "datasets_b_better": 0,
+      "item_normal_ci95": [
+       0.11342247649752316,
+       0.13349067023883412
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.05679679458949588,
@@ -16535,6 +17611,24 @@
       "item_normal_ci95": [
        0.2823155614307045,
        0.3000416113654208
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.16781531497860291,
+      "per_dataset": {
+       "appreviews": 0.057499999999999996,
+       "empathetic": 0.13099921321793861,
+       "trueteacher": 0.2666666666666667,
+       "capsotu": 0.21609538002980627
+      },
+      "datasets_a_better": 4,
+      "datasets_b_better": 0,
+      "item_normal_ci95": [
+       0.15791951055502534,
+       0.17771111940218048
       ],
       "item_normal_excludes_0": true
      },
@@ -17061,6 +18155,24 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.09692044136181996,
+      "per_dataset": {
+       "appreviews": 0.10824999999999996,
+       "empathetic": 0.031077891424075577,
+       "trueteacher": -0.03271915131211611,
+       "capsotu": 0.2810730253353204
+      },
+      "datasets_a_better": 3,
+      "datasets_b_better": 1,
+      "item_normal_ci95": [
+       0.08700422402362239,
+       0.10683665870001753
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.29523552847629847,
@@ -17219,6 +18331,24 @@
       "item_normal_ci95": [
        -0.3566715085957549,
        -0.33927925337936216
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.2246121095680988,
+      "per_dataset": {
+       "appreviews": -0.0645,
+       "empathetic": -0.21833202202989765,
+       "trueteacher": -0.35421552205471807,
+       "capsotu": -0.2614008941877794
+      },
+      "datasets_a_better": 0,
+      "datasets_b_better": 4,
+      "item_normal_ci95": [
+       -0.23435871764453844,
+       -0.21486550149165914
       ],
       "item_normal_excludes_0": true
      }
@@ -17380,6 +18510,13 @@
       "ci95": [
        0.3663857547395947,
        0.6410548926437271
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.5498942962542296,
+      "ci95": [
+       0.42823753049203805,
+       0.6631281090339628
       ]
      }
     },
@@ -17847,6 +18984,39 @@
       "wilcoxon_p_datasets": 0.7337265014648438
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.02714761859787198,
+      "per_dataset": {
+       "amazonpolarity": -0.062454905636407654,
+       "imdb": -0.141871108755669,
+       "yelpreviews": -0.08739768818134186,
+       "rottentomatoes": -0.14791627931582418,
+       "financialphrasebank": 0.0005543014358955212,
+       "emotiondair": -0.13568179527262075,
+       "banking77": 0.45800909542099805,
+       "biasframes_intent": -0.020771515621180014,
+       "massive": 0.2135318608383402,
+       "agnews": -0.05661984475812165,
+       "yahootopics": -0.19071802592211695,
+       "manifesto": 0.0575963093097453,
+       "biasframes_offensive": -0.030379357510163185,
+       "biasframes_sex": 0.0004303190569514559,
+       "wikitoxic_toxicaggregated": 0.2613169254483046,
+       "wikitoxic_obscene": -0.249996548065625,
+       "wikitoxic_threat": -0.20223340364598574,
+       "wikitoxic_insult": -0.15405547358687477
+      },
+      "datasets_a_better": 6,
+      "datasets_b_better": 12,
+      "ci95": [
+       -0.10336907140544768,
+       0.06348675385655775
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.2645263671875
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.19023455228744054,
@@ -18307,6 +19477,39 @@
       ],
       "excludes_0": true,
       "wilcoxon_p_datasets": 0.16735076904296875
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.072493564007794,
+      "per_dataset": {
+       "amazonpolarity": -0.0011769806383793435,
+       "imdb": -0.022010060140047916,
+       "yelpreviews": -0.032510236503337286,
+       "rottentomatoes": -0.022196277054898017,
+       "financialphrasebank": 0.30502194487299333,
+       "emotiondair": -0.08966786206945415,
+       "banking77": 0.6296275108858698,
+       "biasframes_intent": 0.18517366508189936,
+       "massive": 0.33687962400736016,
+       "agnews": 0.004214760825350772,
+       "yahootopics": -0.14994296996274964,
+       "manifesto": 0.10957833128264748,
+       "biasframes_offensive": 0.03232823624172737,
+       "biasframes_sex": -0.0684198266350165,
+       "wikitoxic_toxicaggregated": 0.2951976632736027,
+       "wikitoxic_obscene": 0.030346960329249217,
+       "wikitoxic_threat": -0.27661938951266074,
+       "wikitoxic_insult": 0.03905905785613539
+      },
+      "datasets_a_better": 10,
+      "datasets_b_better": 8,
+      "ci95": [
+       -0.017725968970635327,
+       0.1746102912090597
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.28372955322265625
      },
      {
       "a": "crivo-32m-v1",
@@ -18771,6 +19974,39 @@
       "wilcoxon_p_datasets": 0.83172607421875
      },
      {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.029543674412892722,
+      "per_dataset": {
+       "amazonpolarity": -0.04956526361517688,
+       "imdb": -0.07426667405644849,
+       "yelpreviews": -0.09796222681863997,
+       "rottentomatoes": -0.03240854279636052,
+       "financialphrasebank": 0.21116165975633666,
+       "emotiondair": -0.09108307105760027,
+       "banking77": 0.5113626203775474,
+       "biasframes_intent": 0.045478326866359164,
+       "massive": -0.033016148998351064,
+       "agnews": 0.015518325901454744,
+       "yahootopics": -0.23390096150167972,
+       "manifesto": 0.010582640230431699,
+       "biasframes_offensive": 0.03218600387507842,
+       "biasframes_sex": -0.07024075681376313,
+       "wikitoxic_toxicaggregated": -0.028798141153086043,
+       "wikitoxic_obscene": -0.2856873851425106,
+       "wikitoxic_threat": -0.1757741554398906,
+       "wikitoxic_insult": -0.1853723890457698
+      },
+      "datasets_a_better": 6,
+      "datasets_b_better": 12,
+      "ci95": [
+       -0.10045917856713726,
+       0.05476150170714484
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.0987396240234375
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.12006971515146743,
@@ -19231,6 +20467,39 @@
       ],
       "excludes_0": true,
       "wilcoxon_p_datasets": 0.0076904296875
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.14265840114376707,
+      "per_dataset": {
+       "amazonpolarity": 0.042784835846436775,
+       "imdb": 0.016806385264530932,
+       "yelpreviews": 0.031426629134266526,
+       "rottentomatoes": 0.0353928932452483,
+       "financialphrasebank": 0.3445369515271441,
+       "emotiondair": 0.021701095877263765,
+       "banking77": 0.6755759783559661,
+       "biasframes_intent": 0.19873451030706535,
+       "massive": 0.40656350530893137,
+       "agnews": -0.0309306064349687,
+       "yahootopics": -0.007734672770793538,
+       "manifesto": 0.1723880001919509,
+       "biasframes_offensive": 0.12179010395598688,
+       "biasframes_sex": 0.04514248181953162,
+       "wikitoxic_toxicaggregated": 0.3762901622580313,
+       "wikitoxic_obscene": 0.12153585966725733,
+       "wikitoxic_threat": -0.11773306696188524,
+       "wikitoxic_insult": 0.11358017399584364
+      },
+      "datasets_a_better": 15,
+      "datasets_b_better": 3,
+      "ci95": [
+       0.05963102266838407,
+       0.24120682849283273
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.00104522705078125
      },
      {
       "a": "crivo-150m",
@@ -19695,6 +20964,39 @@
       "wilcoxon_p_datasets": 0.0023345947265625
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.14510907395883824,
+      "per_dataset": {
+       "amazonpolarity": 0.06954629442941318,
+       "imdb": 0.04460921074686797,
+       "yelpreviews": 0.056763650311371316,
+       "rottentomatoes": 0.08888244813764845,
+       "financialphrasebank": 0.35784171365724066,
+       "emotiondair": 0.01198054354965905,
+       "banking77": 0.690336937218798,
+       "biasframes_intent": 0.172464860120208,
+       "massive": 0.39842128885878214,
+       "agnews": -0.02496752412873582,
+       "yahootopics": 0.0023446484754503505,
+       "manifesto": 0.17868323062937672,
+       "biasframes_offensive": 0.06056062711897381,
+       "biasframes_sex": 0.06625615289685105,
+       "wikitoxic_toxicaggregated": 0.37244867666668896,
+       "wikitoxic_obscene": 0.09729877746306337,
+       "wikitoxic_threat": -0.13442076768311728,
+       "wikitoxic_insult": 0.10291256279054872
+      },
+      "datasets_a_better": 16,
+      "datasets_b_better": 2,
+      "ci95": [
+       0.06111329315924325,
+       0.24459872490783102
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.00104522705078125
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.12605471887223266,
@@ -20155,6 +21457,39 @@
       ],
       "excludes_0": true,
       "wilcoxon_p_datasets": 0.0005340576171875
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.13667339742300186,
+      "per_dataset": {
+       "amazonpolarity": 0.06484776939917092,
+       "imdb": 0.02803627960315691,
+       "yelpreviews": 0.06680323781992215,
+       "rottentomatoes": 0.04741982038867287,
+       "financialphrasebank": 0.15621112062460601,
+       "emotiondair": -0.06249137298201268,
+       "banking77": 0.723040511862331,
+       "biasframes_intent": 0.24618145767637434,
+       "massive": 0.3622430079329768,
+       "agnews": 0.051466433997415684,
+       "yahootopics": -0.017659887156338483,
+       "manifesto": 0.15453315508279358,
+       "biasframes_offensive": 0.15787362204315591,
+       "biasframes_sex": -0.010361603985967416,
+       "wikitoxic_toxicaggregated": 0.29647557259805785,
+       "wikitoxic_obscene": 0.1102963550359779,
+       "wikitoxic_threat": -0.03691768322441025,
+       "wikitoxic_insult": 0.12212335689815057
+      },
+      "datasets_a_better": 14,
+      "datasets_b_better": 4,
+      "ci95": [
+       0.062169187762731566,
+       0.23109151621594698
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.0008392333984375
      },
      {
       "a": "crivo-400m",
@@ -20619,6 +21954,39 @@
       "wilcoxon_p_datasets": 3.814697265625e-05
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.16341257291852035,
+      "per_dataset": {
+       "amazonpolarity": 0.07194625211239958,
+       "imdb": 0.05699396251399125,
+       "yelpreviews": 0.08181488358486066,
+       "rottentomatoes": 0.11732571251685964,
+       "financialphrasebank": 0.24977784293317312,
+       "emotiondair": 0.051462676422105835,
+       "banking77": 0.6703341892420611,
+       "biasframes_intent": 0.3121136211401462,
+       "massive": 0.4147823703836443,
+       "agnews": 0.0064819542413098175,
+       "yahootopics": 0.03317869977768362,
+       "manifesto": 0.17314533800149587,
+       "biasframes_offensive": 0.10186294494314507,
+       "biasframes_sex": 0.14309702154124226,
+       "wikitoxic_toxicaggregated": 0.33625186534494095,
+       "wikitoxic_obscene": 0.1316972979140365,
+       "wikitoxic_threat": -0.1446806406039084,
+       "wikitoxic_insult": 0.13384032052417882
+      },
+      "datasets_a_better": 17,
+      "datasets_b_better": 1,
+      "ci95": [
+       0.08528016479180052,
+       0.25769876333936215
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.0005340576171875
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.047476116223566706,
@@ -21079,6 +22447,39 @@
       ],
       "excludes_0": true,
       "wilcoxon_p_datasets": 5.340576171875e-05
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.21525200007166784,
+      "per_dataset": {
+       "amazonpolarity": 0.08734781515225376,
+       "imdb": 0.07161261197987989,
+       "yelpreviews": 0.08811592756987663,
+       "rottentomatoes": 0.1278911572367789,
+       "financialphrasebank": 0.4260319664636775,
+       "emotiondair": 0.02631626712527102,
+       "banking77": 0.7549823577262726,
+       "biasframes_intent": 0.4048999320374861,
+       "massive": 0.5130329060617432,
+       "agnews": 0.07235301025188368,
+       "yahootopics": 0.052511101064510624,
+       "manifesto": 0.24209092494680312,
+       "biasframes_offensive": 0.20941356045761272,
+       "biasframes_sex": 0.19779788327093584,
+       "wikitoxic_toxicaggregated": 0.37896288566069486,
+       "wikitoxic_obscene": 0.0643206162126051,
+       "wikitoxic_threat": 0.0041224133450898925,
+       "wikitoxic_insult": 0.15273266472664526
+      },
+      "datasets_a_better": 18,
+      "datasets_b_better": 0,
+      "ci95": [
+       0.12974400700122835,
+       0.3179907676795165
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 7.62939453125e-06
      },
      {
       "a": "crivo-17m",
@@ -22038,6 +23439,39 @@
       "wilcoxon_p_datasets": 0.0008392333984375
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.23058153758127123,
+      "per_dataset": {
+       "amazonpolarity": 0.2621363749741539,
+       "imdb": 0.28881496185116984,
+       "yelpreviews": 0.20188838372135098,
+       "rottentomatoes": 0.36719133406350846,
+       "financialphrasebank": 0.1553828950999649,
+       "emotiondair": 0.12765432917828978,
+       "banking77": 0.05836480259379288,
+       "biasframes_intent": 0.03126167303325067,
+       "massive": 0.21676431577703298,
+       "agnews": 0.20133873735414498,
+       "yahootopics": 0.1946749680809023,
+       "manifesto": 0.011605624799820432,
+       "biasframes_offensive": 0.07718111762744345,
+       "biasframes_sex": 0.5119364523934382,
+       "wikitoxic_toxicaggregated": 0.04806676878567723,
+       "wikitoxic_obscene": 0.3593541212787434,
+       "wikitoxic_threat": 0.7381264187136001,
+       "wikitoxic_insult": 0.2987243971365977
+      },
+      "datasets_a_better": 18,
+      "datasets_b_better": 0,
+      "ci95": [
+       0.15497239065881563,
+       0.3195670565382706
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 7.62939453125e-06
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.27191343306911897,
@@ -22333,6 +23767,39 @@
       ],
       "excludes_0": true,
       "wilcoxon_p_datasets": 7.62939453125e-06
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.26272811629523457,
+      "per_dataset": {
+       "amazonpolarity": -0.09004695076332259,
+       "imdb": -0.07661040648691797,
+       "yelpreviews": -0.0896167493895732,
+       "rottentomatoes": -0.16337629259087239,
+       "financialphrasebank": -0.46278567269962584,
+       "emotiondair": -0.14619419095470215,
+       "banking77": -0.5065572228380416,
+       "biasframes_intent": -0.5484834369583617,
+       "massive": -0.4008057248609511,
+       "agnews": -0.09062131608919721,
+       "yahootopics": -0.11065680110764153,
+       "manifesto": -0.2980054754163894,
+       "biasframes_offensive": -0.4502561374371137,
+       "biasframes_sex": -0.16812469802849628,
+       "wikitoxic_toxicaggregated": -0.5260437897607637,
+       "wikitoxic_obscene": -0.2675754673009876,
+       "wikitoxic_threat": -0.12039878423152883,
+       "wikitoxic_insult": -0.2129469763997348
+      },
+      "datasets_a_better": 0,
+      "datasets_b_better": 18,
+      "ci95": [
+       -0.3439757426426838,
+       -0.18605795913329107
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 7.62939453125e-06
      }
     ]
    },
@@ -22578,6 +24045,17 @@
       "item_normal_ci95": [
        0.5369153673484441,
        0.5436269042320812
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.6078348668819066,
+      "ci95": [
+       0.4760301568137101,
+       0.7328801657373115
+      ],
+      "item_normal_ci95": [
+       0.6043498111113603,
+       0.6113199226524528
       ]
      }
     },
@@ -23115,6 +24593,44 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.01734097367343741,
+      "per_dataset": {
+       "amazonpolarity": -0.06319999999999992,
+       "imdb": -0.1411,
+       "yelpreviews": -0.08830000000000005,
+       "rottentomatoes": -0.1313320825515948,
+       "financialphrasebank": 0.014492753623188415,
+       "emotiondair": -0.1305,
+       "banking77": 0.44285714285714284,
+       "biasframes_intent": -0.016447368421052655,
+       "massive": 0.2972427706792199,
+       "agnews": -0.06342105263157893,
+       "yahootopics": -0.19323585618416955,
+       "manifesto": 0.08714302503231872,
+       "biasframes_offensive": -0.018238665971860357,
+       "biasframes_sex": -0.03837420526793822,
+       "wikitoxic_toxicaggregated": 0.13880000000000003,
+       "wikitoxic_obscene": -0.16212173512829364,
+       "wikitoxic_threat": -0.1301093839953944,
+       "wikitoxic_insult": -0.11629286816186069
+      },
+      "datasets_a_better": 5,
+      "datasets_b_better": 13,
+      "ci95": [
+       -0.08359892203144213,
+       0.06845581242363417
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.2121429443359375,
+      "item_normal_ci95": [
+       -0.022483318724014587,
+       -0.012198628622860232
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.18715339587964777,
@@ -23643,6 +25159,44 @@
       "item_normal_ci95": [
        0.11769135898185147,
        0.12747588844278532
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.05501989262067456,
+      "per_dataset": {
+       "amazonpolarity": -0.0015999999999999348,
+       "imdb": -0.022399999999999975,
+       "yelpreviews": -0.03210000000000002,
+       "rottentomatoes": -0.0206378986866792,
+       "financialphrasebank": 0.35072463768115947,
+       "emotiondair": -0.029500000000000026,
+       "banking77": 0.5938311688311688,
+       "biasframes_intent": 0.060581140350877194,
+       "massive": 0.41593813046402156,
+       "agnews": 0.0009210526315789336,
+       "yahootopics": -0.15905959735122882,
+       "manifesto": 0.15736279233752498,
+       "biasframes_offensive": 0.0041688379364252515,
+       "biasframes_sex": -0.22388737511353307,
+       "wikitoxic_toxicaggregated": 0.17110000000000003,
+       "wikitoxic_obscene": -0.005753077896674785,
+       "wikitoxic_threat": -0.27134906927653046,
+       "wikitoxic_insult": 0.0020173252640321993
+      },
+      "datasets_a_better": 9,
+      "datasets_b_better": 9,
+      "ci95": [
+       -0.037163374230550134,
+       0.15705525694247768
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.7660293579101562,
+      "item_normal_ci95": [
+       0.05003805700699923,
+       0.06000172823434989
       ],
       "item_normal_excludes_0": true
      },
@@ -24179,6 +25733,44 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.005010813116673273,
+      "per_dataset": {
+       "amazonpolarity": -0.047599999999999976,
+       "imdb": -0.07240000000000002,
+       "yelpreviews": -0.09289999999999998,
+       "rottentomatoes": -0.03564727954971858,
+       "financialphrasebank": 0.2681159420289855,
+       "emotiondair": 0.019000000000000017,
+       "banking77": 0.47824675324675325,
+       "biasframes_intent": 0.007127192982456121,
+       "massive": -0.01580363147276395,
+       "agnews": 0.013026315789473664,
+       "yahootopics": -0.23932269676903245,
+       "manifesto": 0.016159360676930308,
+       "biasframes_offensive": 0.02631578947368418,
+       "biasframes_sex": 0.016348773841961872,
+       "wikitoxic_toxicaggregated": -0.011099999999999999,
+       "wikitoxic_obscene": -0.1287538833275803,
+       "wikitoxic_threat": -0.010938399539435761,
+       "wikitoxic_insult": -0.09967960128159492
+      },
+      "datasets_a_better": 8,
+      "datasets_b_better": 10,
+      "ci95": [
+       -0.05585900696471582,
+       0.07840320943326202
+      ],
+      "excludes_0": false,
+      "wilcoxon_p_datasets": 0.522613525390625,
+      "item_normal_ci95": [
+       4.0401444928708265e-05,
+       0.009981224788417838
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.1078509097437412,
@@ -24707,6 +26299,44 @@
       "item_normal_ci95": [
        0.19718116525495405,
        0.206591054441496
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.13432237875658115,
+      "per_dataset": {
+       "amazonpolarity": 0.042100000000000026,
+       "imdb": 0.01639999999999997,
+       "yelpreviews": 0.03069999999999995,
+       "rottentomatoes": 0.03470919324577859,
+       "financialphrasebank": 0.4014492753623188,
+       "emotiondair": 0.03700000000000003,
+       "banking77": 0.637012987012987,
+       "biasframes_intent": 0.07401315789473689,
+       "massive": 0.47814391392064565,
+       "agnews": -0.025131578947368394,
+       "yahootopics": -0.0039998222301230735,
+       "manifesto": 0.3173698436949113,
+       "biasframes_offensive": 0.08910891089108908,
+       "biasframes_sex": -0.034287011807447754,
+       "wikitoxic_toxicaggregated": 0.23960000000000004,
+       "wikitoxic_obscene": 0.08652629156598779,
+       "wikitoxic_threat": -0.07541738629821537,
+       "wikitoxic_insult": 0.0725050433131601
+      },
+      "datasets_a_better": 14,
+      "datasets_b_better": 4,
+      "ci95": [
+       0.05261029507547923,
+       0.23199833789793192
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.0028076171875,
+      "item_normal_ci95": [
+       0.12952436505146703,
+       0.13912039246169527
       ],
       "item_normal_excludes_0": true
      },
@@ -25243,6 +26873,44 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.13243654738137106,
+      "per_dataset": {
+       "amazonpolarity": 0.06880000000000008,
+       "imdb": 0.04420000000000002,
+       "yelpreviews": 0.05589999999999995,
+       "rottentomatoes": 0.08630393996247654,
+       "financialphrasebank": 0.42028985507246375,
+       "emotiondair": -0.026000000000000023,
+       "banking77": 0.653896103896104,
+       "biasframes_intent": 0.054002192982456176,
+       "massive": 0.4616677874915938,
+       "agnews": -0.022631578947368447,
+       "yahootopics": -0.007288564952668719,
+       "manifesto": 0.31707603713714894,
+       "biasframes_offensive": 0.02527357998957791,
+       "biasframes_sex": -0.019981834695731115,
+       "wikitoxic_toxicaggregated": 0.23470000000000002,
+       "wikitoxic_obscene": 0.06777125762282821,
+       "wikitoxic_threat": -0.08981001727115723,
+       "wikitoxic_insult": 0.05968909457695504
+      },
+      "datasets_a_better": 13,
+      "datasets_b_better": 5,
+      "ci95": [
+       0.045928317356822845,
+       0.2320527823044682
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.0055999755859375,
+      "item_normal_ci95": [
+       0.12770207625912508,
+       0.13717101850361704
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.12939305640606177,
@@ -25771,6 +27439,44 @@
       "item_normal_ci95": [
        0.175494300924423,
        0.1851936254473858
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.11278023209426058,
+      "per_dataset": {
+       "amazonpolarity": 0.06410000000000005,
+       "imdb": 0.027800000000000047,
+       "yelpreviews": 0.06589999999999996,
+       "rottentomatoes": 0.045966228893058125,
+       "financialphrasebank": 0.1681159420289855,
+       "emotiondair": -0.135,
+       "banking77": 0.6837662337662338,
+       "biasframes_intent": 0.12774122807017546,
+       "massive": 0.4425016812373907,
+       "agnews": 0.04789473684210532,
+       "yahootopics": -0.02488778276521042,
+       "manifesto": 0.2238218357033729,
+       "biasframes_offensive": 0.12063574778530484,
+       "biasframes_sex": -0.1416893732970027,
+       "wikitoxic_toxicaggregated": 0.17780000000000007,
+       "wikitoxic_obscene": 0.08445518352318482,
+       "wikitoxic_threat": -0.02897716369218961,
+       "wikitoxic_insult": 0.08009967960128161
+      },
+      "datasets_a_better": 14,
+      "datasets_b_better": 4,
+      "ci95": [
+       0.03371186842414743,
+       0.2107146993438418
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.01203155517578125,
+      "item_normal_ci95": [
+       0.10784022643240652,
+       0.11772023775611463
       ],
       "item_normal_excludes_0": true
      },
@@ -26307,6 +28013,44 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1485698583096006,
+      "per_dataset": {
+       "amazonpolarity": 0.07120000000000004,
+       "imdb": 0.056599999999999984,
+       "yelpreviews": 0.08089999999999997,
+       "rottentomatoes": 0.11444652908067543,
+       "financialphrasebank": 0.35507246376811596,
+       "emotiondair": 0.0625,
+       "banking77": 0.6295454545454546,
+       "biasframes_intent": 0.18859649122807015,
+       "massive": 0.4646940147948891,
+       "agnews": 0.007631578947368434,
+       "yahootopics": 0.03419848006755255,
+       "manifesto": 0.2529086849218475,
+       "biasframes_offensive": 0.07790515893694638,
+       "biasframes_sex": -0.007720254314259711,
+       "wikitoxic_toxicaggregated": 0.20500000000000007,
+       "wikitoxic_obscene": 0.09803244735933725,
+       "wikitoxic_threat": -0.10957589714066396,
+       "wikitoxic_insult": 0.0923222973774771
+      },
+      "datasets_a_better": 16,
+      "datasets_b_better": 2,
+      "ci95": [
+       0.07256695775704758,
+       0.23713203400249375
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.00067138671875,
+      "item_normal_ci95": [
+       0.14380767955883683,
+       0.15333203706036436
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.04139829698355704,
@@ -26835,6 +28579,44 @@
       "item_normal_ci95": [
        0.2639235640403926,
        0.2727538811764257
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.20077499151676528,
+      "per_dataset": {
+       "amazonpolarity": 0.08660000000000001,
+       "imdb": 0.07120000000000004,
+       "yelpreviews": 0.08719999999999994,
+       "rottentomatoes": 0.12476547842401498,
+       "financialphrasebank": 0.46811594202898554,
+       "emotiondair": 0.03400000000000003,
+       "banking77": 0.7133116883116883,
+       "biasframes_intent": 0.27960526315789475,
+       "massive": 0.597511768661735,
+       "agnews": 0.06842105263157894,
+       "yahootopics": 0.05497533442958091,
+       "manifesto": 0.43542131860383126,
+       "biasframes_offensive": 0.17274622199062017,
+       "biasframes_sex": 0.02202543142597646,
+       "wikitoxic_toxicaggregated": 0.24570000000000003,
+       "wikitoxic_obscene": 0.05281325509147394,
+       "wikitoxic_threat": -0.013433122241412354,
+       "wikitoxic_insult": 0.11297021478580749
+      },
+      "datasets_a_better": 17,
+      "datasets_b_better": 1,
+      "ci95": [
+       0.11126079314529877,
+       0.30637987228193964
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 1.52587890625e-05,
+      "item_normal_ci95": [
+       0.19626078537731584,
+       0.20528919765621473
       ],
       "item_normal_excludes_0": true
      },
@@ -27941,6 +29723,44 @@
       "item_normal_excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.19529215539553058,
+      "per_dataset": {
+       "amazonpolarity": 0.2186999999999999,
+       "imdb": 0.23770000000000002,
+       "yelpreviews": 0.17930000000000001,
+       "rottentomatoes": 0.22889305816135086,
+       "financialphrasebank": -0.2115942028985507,
+       "emotiondair": 0.14750000000000002,
+       "banking77": 0.06785714285714285,
+       "biasframes_intent": 0.01315789473684209,
+       "massive": 0.1472763954270343,
+       "agnews": 0.12118421052631578,
+       "yahootopics": 0.2238789387138349,
+       "manifesto": -0.004642143612645434,
+       "biasframes_offensive": -0.08884835852006256,
+       "biasframes_sex": 0.8678474114441417,
+       "wikitoxic_toxicaggregated": 0.01959999999999995,
+       "wikitoxic_obscene": 0.28167069382119436,
+       "wikitoxic_threat": 0.9251583189407023,
+       "wikitoxic_insult": 0.14061943752224992
+      },
+      "datasets_a_better": 15,
+      "datasets_b_better": 3,
+      "ci95": [
+       0.07707575329994396,
+       0.334473649819955
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 0.00157928466796875,
+      "item_normal_ci95": [
+       0.19033012162434956,
+       0.2002541891667116
+      ],
+      "item_normal_excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.23852336317826747,
@@ -28281,6 +30101,44 @@
        -0.3054784523276001
       ],
       "item_normal_excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.24217328850032235,
+      "per_dataset": {
+       "amazonpolarity": -0.08930000000000005,
+       "imdb": -0.07620000000000005,
+       "yelpreviews": -0.0887,
+       "rottentomatoes": -0.16041275797373356,
+       "financialphrasebank": -0.5014492753623189,
+       "emotiondair": -0.12449999999999994,
+       "banking77": -0.4928571428571429,
+       "biasframes_intent": -0.4237938596491228,
+       "massive": -0.5013449899125757,
+       "agnews": -0.08605263157894738,
+       "yahootopics": -0.11663926047731221,
+       "manifesto": -0.5129862498530967,
+       "biasframes_offensive": -0.41245440333507033,
+       "biasframes_sex": 0.021571298819255236,
+       "wikitoxic_toxicaggregated": -0.3882,
+       "wikitoxic_obscene": -0.21999769876884123,
+       "wikitoxic_threat": -0.015160237958165457,
+       "wikitoxic_insult": -0.17064198409873022
+      },
+      "datasets_a_better": 1,
+      "datasets_b_better": 17,
+      "ci95": [
+       -0.33354186863423324,
+       -0.1569534123426763
+      ],
+      "excludes_0": true,
+      "wilcoxon_p_datasets": 2.288818359375e-05,
+      "item_normal_ci95": [
+       -0.24653446116760383,
+       -0.23781211583304088
+      ],
+      "item_normal_excludes_0": true
      }
     ]
    }
@@ -28460,6 +30318,13 @@
        0.47663798954216907,
        0.48268433451202936
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.5385970062540805,
+      "ci95": [
+       0.5339646405555988,
+       0.5422467817776156
+      ]
      }
     },
     "pairs": [
@@ -28613,6 +30478,17 @@
       "ci95": [
        0.028393216256775725,
        0.03680593328453178
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.025657127119863232,
+      "ci95": [
+       -0.030594778738996287,
+       -0.020852143539959143
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -28772,6 +30648,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.06412510032463703,
+      "ci95": [
+       0.05941210190266693,
+       0.06876771886650833
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.2864405757532662,
@@ -28921,6 +30808,17 @@
       "ci95": [
        0.028884689277569885,
        0.037684646362517484
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.024925304734102927,
+      "ci95": [
+       -0.02945549947304269,
+       -0.02016580294419319
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -29080,6 +30978,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.12864921068105994,
+      "ci95": [
+       0.12412468206675957,
+       0.133540584297611
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.12889096645513276,
@@ -29229,6 +31138,17 @@
       "ci95": [
        0.18669724993724038,
        0.19509288588246107
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.13262430456403052,
+      "ci95": [
+       0.1279799153261717,
+       0.13724018852780576
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -29388,6 +31308,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.12672520754801042,
+      "ci95": [
+       0.12205031976656708,
+       0.1314677417789311
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.1008692449636931,
@@ -29542,6 +31473,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.16064602605547018,
+      "ci95": [
+       0.15556908749847922,
+       0.16558472184677225
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.04937716796321434,
@@ -29691,6 +31633,17 @@
       "ci95": [
        0.2664915427845522,
        0.27463810386305626
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.21213810305594893,
+      "ci95": [
+       0.2077715814982233,
+       0.2167734355338042
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -30015,6 +31968,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.19527315046206362,
+      "ci95": [
+       0.19042159443777243,
+       0.19940154378254915
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.2752442315395197,
@@ -30109,6 +32073,17 @@
       "ci95": [
        -0.3238521106723656,
        -0.3159495366304227
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.2615152710191633,
+      "ci95": [
+       -0.2667224681582483,
+       -0.2567281302199374
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -30270,6 +32245,13 @@
        0.5149247108186208,
        0.5208176825425442
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.595607142097546,
+      "ci95": [
+       0.5925900626544598,
+       0.598776275190295
+      ]
      }
     },
     "pairs": [
@@ -30423,6 +32405,17 @@
       "ci95": [
        0.048829713094482224,
        0.05695198595006548
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.024892370044093948,
+      "ci95": [
+       -0.028790497075384166,
+       -0.020887942127138966
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -30582,6 +32575,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0408459753046142,
+      "ci95": [
+       0.036892769143797494,
+       0.04462616565800785
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.24257143893569055,
@@ -30736,6 +32740,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.0035910920594088847,
+      "ci95": [
+       -0.007232235341228388,
+       0.00010131667455713978
+      ],
+      "p_boot_two_sided": 0.06,
+      "excludes_0": false
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.12076654753119209,
@@ -30885,6 +32900,17 @@
       "ci95": [
        0.19218602958214004,
        0.199877072478799
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.11821379934508958,
+      "ci95": [
+       0.11447759680901474,
+       0.12187802541533216
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -31044,6 +33070,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.12086234381962857,
+      "ci95": [
+       0.11711980735463211,
+       0.12464946334050925
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.13461323705899197,
@@ -31193,6 +33230,17 @@
       "ci95": [
        0.17848049910271954,
        0.18585307230717377
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1043671098172897,
+      "ci95": [
+       0.10069824792164386,
+       0.1080582801823385
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -31352,6 +33400,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.14400380650206923,
+      "ci95": [
+       0.13983738683794972,
+       0.14785266782530207
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.044198023821000465,
@@ -31501,6 +33560,17 @@
       "ci95": [
        0.2688294221739753,
        0.27639083411876253
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1947823230552812,
+      "ci95": [
+       0.19105136782337326,
+       0.19851275731526946
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -31825,6 +33895,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.17740638920758328,
+      "ci95": [
+       0.17297823529991221,
+       0.18208049951063401
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.2488346659597277,
@@ -31919,6 +34000,17 @@
       "ci95": [
        -0.3206268363079399,
        -0.313089340718985
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.23898034687628167,
+      "ci95": [
+       -0.24272376862958345,
+       -0.2351185642860324
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -32080,6 +34172,13 @@
        0.21349659268135335,
        0.219628762295491
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.1452234398771137,
+      "ci95": [
+       0.14191767938545635,
+       0.14848690487041163
+      ]
      }
     },
     "pairs": [
@@ -32233,6 +34332,17 @@
       "ci95": [
        -0.19123348499269988,
        -0.1822969615823684
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.11575822405831228,
+      "ci95": [
+       -0.12037554479814376,
+       -0.11085402719590462
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -32392,6 +34502,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.12356608006563997,
+      "ci95": [
+       -0.12683962452482087,
+       -0.1185267544216164
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.04964601693189408,
@@ -32541,6 +34662,17 @@
       "ci95": [
        -0.1713485682220337,
        -0.16283463349661134
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09617701716142754,
+      "ci95": [
+       -0.1003345491517431,
+       -0.09107260375689903
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -32700,6 +34832,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.10555262759161363,
+      "ci95": [
+       -0.10964127271831485,
+       -0.1013578863806924
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.012360537970712557,
@@ -32849,6 +34992,17 @@
       "ci95": [
        -0.13412549166560536,
        -0.12619196581726372
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.05889153820024602,
+      "ci95": [
+       -0.06309238062814626,
+       -0.05467085284407818
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -33008,6 +35162,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09854196884188804,
+      "ci95": [
+       -0.10253044786887992,
+       -0.0944678024322292
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.04004959711658864,
@@ -33162,6 +35327,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.08658059734612211,
+      "ci95": [
+       -0.09067258896050277,
+       -0.08211292957169199
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.04965747105970449,
@@ -33311,6 +35487,17 @@
       "ci95": [
        -0.17140141297791497,
        -0.16364890514087302
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09618847128923796,
+      "ci95": [
+       -0.10018219416225337,
+       -0.09198659646163115
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -33635,6 +35822,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.11218346953235234,
+      "ci95": [
+       -0.11683028832542126,
+       -0.10761651135324796
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.04118307563689692,
@@ -33729,6 +35927,17 @@
       "ci95": [
        0.11435671214228273,
        0.12129638866107924
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.046531000229533465,
+      "ci95": [
+       0.04252511400059787,
+       0.050552391420063375
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -33890,6 +36099,13 @@
        0.6994501214739808,
        0.7087245991865534
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.5634423008973121,
+      "ci95": [
+       0.5595308073562306,
+       0.567056166090502
+      ]
      }
     },
     "pairs": [
@@ -34043,6 +36259,17 @@
       "ci95": [
        -0.1750288061589916,
        -0.16531909107578524
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.029499603402893704,
+      "ci95": [
+       -0.033207237089726165,
+       -0.02558146328077065
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -34202,6 +36429,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.095378866890999,
+      "ci95": [
+       -0.09944483401540653,
+       -0.09116080760737721
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.23347475949019536,
@@ -34351,6 +36589,17 @@
       "ci95": [
        -0.19475477743844868,
        -0.18522065918348443
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.04937596357387619,
+      "ci95": [
+       -0.05274642551614769,
+       -0.045711504204369084
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -34510,6 +36759,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1771435829881356,
+      "ci95": [
+       -0.18136037351756532,
+       -0.17266484752749187
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.11840778906889637,
@@ -34659,6 +36919,17 @@
       "ci95": [
        -0.31062633159148695,
        -0.29974696381952703
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.16444293399517518,
+      "ci95": [
+       -0.16874295170083026,
+       -0.15986918405945336
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -34818,6 +37089,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1661554953110519,
+      "ci95": [
+       -0.17002682033881092,
+       -0.16177662678867447
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.07650183344218542,
@@ -34972,6 +37254,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.20634888962188613,
+      "ci95": [
+       -0.21119079123920112,
+       -0.2011378289361651
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.01751852679694854,
@@ -35121,6 +37414,17 @@
       "ci95": [
        -0.4115061794901488,
        -0.40041738007249533
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.265332196267123,
+      "ci95": [
+       -0.2695504569068932,
+       -0.2606798404868298
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -35445,6 +37749,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.20364692880354107,
+      "ci95": [
+       -0.20799131137279356,
+       -0.19942035754072931
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.24496596920309377,
@@ -35539,6 +37854,17 @@
       "ci95": [
        0.418565134477479,
        0.42831971441522143
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.28285072306407155,
+      "ci95": [
+       0.2785274671076092,
+       0.28715558056551194
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -35702,6 +38028,13 @@
        0.3412902332604243,
        0.35058907617173435
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.48775920125340966,
+      "ci95": [
+       0.4739096155517787,
+       0.4953708751310617
+      ]
      }
     },
     "pairs": [
@@ -35860,6 +38193,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.018949915468823575,
+      "ci95": [
+       -0.028793329320143893,
+       -0.006223918715693802
+      ],
+      "p_boot_two_sided": 0.004,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.2295904535264125,
@@ -36009,6 +38353,17 @@
       "ci95": [
        0.15973286055172745,
        0.17540369701974823
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.026467013750430923,
+      "ci95": [
+       0.01699805868500603,
+       0.04007253556033472
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -36168,6 +38523,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.004142641179548323,
+      "ci95": [
+       -0.01415012269082993,
+       0.009082479408267079
+      ],
+      "p_boot_two_sided": 0.667,
+      "excludes_0": false
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.1904496136779653,
@@ -36317,6 +38683,17 @@
       "ci95": [
        0.1976331562304234,
        0.21502656594440495
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.06560785359887811,
+      "ci95": [
+       0.05592815885475936,
+       0.0786575479113131
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -36476,6 +38853,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0764428422873954,
+      "ci95": [
+       0.06634404566471466,
+       0.0898676253422695
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.17409911416629364,
@@ -36625,6 +39013,17 @@
       "ci95": [
        0.2121022842777819,
        0.23258220113737468
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.08195835311054978,
+      "ci95": [
+       0.07151396718973697,
+       0.09607182916775882
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -36784,6 +39183,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.14819656517174484,
+      "ci95": [
+       0.1378340668748135,
+       0.16177342030648809
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.05793190079162913,
@@ -36933,6 +39343,17 @@
       "ci95": [
        0.33033564647406916,
        0.3476015956866634
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1981255664852143,
+      "ci95": [
+       0.18773798254739796,
+       0.21172217101890434
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -37257,6 +39678,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.03638540842562887,
+      "ci95": [
+       0.02288034156652717,
+       0.04586974457292437
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.29023282465632344,
@@ -37351,6 +39783,17 @@
       "ci95": [
        -0.407058629007747,
        -0.3862469889829902
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.2560574672768434,
+      "ci95": [
+       -0.2725895510717655,
+       -0.24276056648080024
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -37512,6 +39955,13 @@
        0.4117135145172116,
        0.4229239383202092
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.5405823805679233,
+      "ci95": [
+       0.5334498583183459,
+       0.5471710706176023
+      ]
      }
     },
     "pairs": [
@@ -37665,6 +40115,17 @@
       "ci95": [
        0.05594999378122358,
        0.07280607881557867
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.058873653712048224,
+      "ci95": [
+       -0.06777954445585839,
+       -0.04944701251167165
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -37824,6 +40285,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.02293665261765665,
+      "ci95": [
+       -0.030541393874492905,
+       -0.014692998583047227
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.26691177491987716,
@@ -37973,6 +40445,17 @@
       "ci95": [
        0.07277245577824712,
        0.08952503767276108
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.042299665351778426,
+      "ci95": [
+       -0.050228287483769764,
+       -0.03442315885728077
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -38132,6 +40615,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.045725191993377545,
+      "ci95": [
+       0.038425091913907056,
+       0.05327859094368939
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.15583368177631063,
@@ -38281,6 +40775,17 @@
       "ci95": [
        0.18463021755660727,
        0.19998246183523471
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.06877842779178811,
+      "ci95": [
+       0.06121485736382447,
+       0.07645783787123561
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -38440,6 +40945,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.06650805957092087,
+      "ci95": [
+       0.05903069098184214,
+       0.07427962475677953
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.10115553619992013,
@@ -38594,6 +41110,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.12345657336817861,
+      "ci95": [
+       0.11581453967342335,
+       0.13168183406362646
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.056796794589495825,
@@ -38743,6 +41270,17 @@
       "ci95": [
        0.28318434365693335,
        0.29955116348179933
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.16781531497860291,
+      "ci95": [
+       0.1602238640153499,
+       0.17583149194444517
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -39067,6 +41605,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.09692044136182004,
+      "ci95": [
+       0.0891822392199744,
+       0.10461337513738542
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.29523552847629847,
@@ -39161,6 +41710,17 @@
       "ci95": [
        -0.35663901994432257,
        -0.3396550355056929
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.22461210956809874,
+      "ci95": [
+       -0.2333398220205938,
+       -0.2162683820497393
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -39322,6 +41882,13 @@
        0.19775256157118634,
        0.20900196082342265
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.17055489750193345,
+      "ci95": [
+       0.16452599764155618,
+       0.17820159772954283
+      ]
      }
     },
     "pairs": [
@@ -39475,6 +42042,17 @@
       "ci95": [
        -0.15068815513536368,
        -0.1332645228949777
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.10967400117755591,
+      "ci95": [
+       -0.1194334885556823,
+       -0.10033814289400847
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -39634,6 +42212,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.15781681773290815,
+      "ci95": [
+       -0.16435777103768057,
+       -0.14683948471522312
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.01569645541800918,
@@ -39783,6 +42372,17 @@
       "ci95": [
        -0.10287820382397356,
        -0.08572208673582156
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.06244714756356802,
+      "ci95": [
+       -0.07220051975113653,
+       -0.05198800072782654
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -39942,6 +42542,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.08320618010510684,
+      "ci95": [
+       -0.0917002286995066,
+       -0.07591072206521927
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.06844517509696711,
@@ -40096,6 +42707,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.009698427884610089,
+      "ci95": [
+       -0.018620960682526132,
+       -0.0024922501784739345
+      ],
+      "p_boot_two_sided": 0.01,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.012578073379027943,
@@ -40245,6 +42867,17 @@
       "ci95": [
        -0.10701872635471898,
        -0.09025719568061877
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.06556552960254926,
+      "ci95": [
+       -0.07491333521212762,
+       -0.0580310305582116
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -40404,6 +43037,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.10451818076458924,
+      "ci95": [
+       -0.1135869360110768,
+       -0.09668046271613989
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.04957811567602985,
@@ -40553,6 +43197,17 @@
       "ci95": [
        -0.16745822283386377,
        -0.15202007858894706
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.12772171865760706,
+      "ci95": [
+       -0.13525988099476172,
+       -0.11964440785291086
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -40877,6 +43532,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.08616811327881033,
+      "ci95": [
+       0.07837727917184273,
+       0.09527741102101339
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.04915075859955081,
@@ -40971,6 +43637,17 @@
       "ci95": [
        0.102613334243217,
        0.11904768271073891
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.0781436029815772,
+      "ci95": [
+       0.06833370437315389,
+       0.08824529269342539
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -41132,6 +43809,13 @@
        0.7946972661463096,
        0.8063347909164287
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.6658237768420386,
+      "ci95": [
+       0.6574405567961269,
+       0.6745809842704609
+      ]
      }
     },
     "pairs": [
@@ -41285,6 +43969,17 @@
       "ci95": [
        -0.19066720948388768,
        -0.17795064318852746
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.04961380795523895,
+      "ci95": [
+       -0.058230783764023,
+       -0.04106248200883225
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -41444,6 +44139,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.08893930996980892,
+      "ci95": [
+       -0.09716623755711547,
+       -0.08110041823305357
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.274014334900773,
@@ -41593,6 +44299,17 @@
       "ci95": [
        -0.18130143014772138,
        -0.16897112216146906
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.040586810485417346,
+      "ci95": [
+       -0.04853990049758831,
+       -0.0329406446936233
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -41752,6 +44469,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1454438268128646,
+      "ci95": [
+       -0.15362496942141485,
+       -0.13693921702644934
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.20878812717483464,
@@ -41901,6 +44629,17 @@
       "ci95": [
        -0.24943886068109325,
        -0.23123627200229918
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.10581301821135569,
+      "ci95": [
+       -0.11412063204402582,
+       -0.0974194737151046
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -42060,6 +44799,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.16449640168525026,
+      "ci95": [
+       -0.17307175315832177,
+       -0.15609460683832843
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.09488769924767271,
@@ -42214,6 +44964,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.21971344613851762,
+      "ci95": [
+       -0.22835833170005104,
+       -0.2119054350599514
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.043753374767786624,
@@ -42363,6 +45124,17 @@
       "ci95": [
        -0.4139146732275119,
        -0.3974944854661166
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2708477706184037,
+      "ci95": [
+       -0.27956047357209135,
+       -0.26270053060928616
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -42687,6 +45459,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.001816757114451395,
+      "ci95": [
+       -0.010300511386673506,
+       0.00610755208754458
+      ],
+      "p_boot_two_sided": 0.677,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.2703009124285901,
@@ -42781,6 +45564,17 @@
       "ci95": [
        0.4420711593566251,
        0.4566308616958475
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.31460114538619033,
+      "ci95": [
+       0.30527993947137533,
+       0.32383110756402045
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -42944,6 +45738,13 @@
        0.5059079392005048,
        0.5130380675505943
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.5498942962542296,
+      "ci95": [
+       0.5455064096208135,
+       0.5539595550444344
+      ]
      }
     },
     "pairs": [
@@ -43097,6 +45898,17 @@
       "ci95": [
        0.007923067365844699,
        0.01747129217787815
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.02714761859787218,
+      "ci95": [
+       -0.0328912228475412,
+       -0.0219591063166596
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -43256,6 +46068,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.07249356400779383,
+      "ci95": [
+       0.06696132593233343,
+       0.07727970204596955
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.29227179070812737,
@@ -43405,6 +46228,17 @@
       "ci95": [
        0.005468384123567533,
        0.015482970720767791
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.02954367441289285,
+      "ci95": [
+       -0.03494865268745323,
+       -0.02443776403195824
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -43564,6 +46398,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.14265840114376682,
+      "ci95": [
+       0.13721909497793902,
+       0.1474607740422571
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.11761904233639642,
@@ -43713,6 +46558,17 @@
       "ci95": [
        0.1803065327514792,
        0.18968053393238277
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1451090739588381,
+      "ci95": [
+       0.13982219911771857,
+       0.14984365399528288
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -43872,6 +46728,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.13667339742300177,
+      "ci95": [
+       0.13137018980331108,
+       0.1414674681317476
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.09931554337671433,
@@ -44026,6 +46893,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.16341257291852018,
+      "ci95": [
+       0.1577699917204034,
+       0.1685300141825425
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.047476116223566844,
@@ -44175,6 +47053,17 @@
       "ci95": [
        0.25078627060962083,
        0.25977595174265494
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.21525200007166767,
+      "ci95": [
+       0.210135357752161,
+       0.22004738199995336
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -44499,6 +47388,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.2305815375812713,
+      "ci95": [
+       0.22578863417723638,
+       0.23505998058290822
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.2719134330691192,
@@ -44593,6 +47493,17 @@
       "ci95": [
        -0.307104813740816,
        -0.29834271301403675
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.2627281162952345,
+      "ci95": [
+       -0.2676046649280477,
+       -0.2575163386241838
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -44754,6 +47665,13 @@
        0.5369029829948458,
        0.5434603511720902
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.6078348668819066,
+      "ci95": [
+       0.604585627941208,
+       0.6114107063442208
+      ]
      }
     },
     "pairs": [
@@ -44907,6 +47825,17 @@
       "ci95": [
        0.04562367037076483,
        0.05506043055602475
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.017340973673437565,
+      "ci95": [
+       -0.02177969200162062,
+       -0.013005773204466806
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -45066,6 +47995,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.055019892620674304,
+      "ci95": [
+       0.05035956108176648,
+       0.05929616974101467
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.2371624753836491,
@@ -45220,6 +48160,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.005010813116673174,
+      "ci95": [
+       0.0008650728538571433,
+       0.009134795122201824
+      ],
+      "p_boot_two_sided": 0.013,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.10785090974374134,
@@ -45369,6 +48320,17 @@
       "ci95": [
        0.19755569433887304,
        0.20626465699825536
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.13432237875658093,
+      "ci95": [
+       0.1298238090187696,
+       0.1385999215506514
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -45528,6 +48490,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1324365473813709,
+      "ci95": [
+       0.12802206033501976,
+       0.13660573666147433
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.1293930564060618,
@@ -45677,6 +48650,17 @@
       "ci95": [
        0.1764181594830378,
        0.18452737692167773
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.11278023209426047,
+      "ci95": [
+       0.10859298620927121,
+       0.11689912634752447
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -45836,6 +48820,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.14856985830960057,
+      "ci95": [
+       0.1439382145719608,
+       0.15305335175987742
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.041398296983557015,
@@ -45985,6 +48980,17 @@
       "ci95": [
        0.2640538333071075,
        0.27282686693508973
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.20077499151676526,
+      "ci95": [
+       0.1964714974521561,
+       0.2048621442420622
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -46309,6 +49315,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.19529215539553063,
+      "ci95": [
+       0.19056014183693892,
+       0.20066185042274212
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.2385233631782674,
@@ -46403,6 +49420,17 @@
       "ci95": [
        -0.31405976637066646,
        -0.30558549101339744
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.24217328850032227,
+      "ci95": [
+       -0.24640511460276843,
+       -0.23773609111826127
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -46564,6 +49592,13 @@
        0.21592456881575178,
        0.22258114104655052
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.14014413616763677,
+      "ci95": [
+       0.135835064595864,
+       0.14318845455205634
+      ]
      }
     },
     "pairs": [
@@ -46717,6 +49752,17 @@
       "ci95": [
        -0.19460340459197276,
        -0.18499871235598925
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.111056088678077,
+      "ci95": [
+       -0.11536121486616838,
+       -0.1049553854565093
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -46876,6 +49922,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.11344180664536363,
+      "ci95": [
+       -0.11692441089419607,
+       -0.10753274137338323
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.05750542673355288,
@@ -47025,6 +50082,17 @@
       "ci95": [
        -0.17894646517924195,
        -0.16995896899429744
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09593754822748965,
+      "ci95": [
+       -0.09985220580258274,
+       -0.08974970473267682
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -47184,6 +50252,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.111068413906876,
+      "ci95": [
+       -0.11504114033188406,
+       -0.10580009178064786
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.03194112809471128,
@@ -47333,6 +50412,17 @@
       "ci95": [
        -0.15376848376015503,
        -0.1451910889482225
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.07037324958864805,
+      "ci95": [
+       -0.07440065142152176,
+       -0.06517646023885264
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -47492,6 +50582,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.10641997554666846,
+      "ci95": [
+       -0.11036456964827204,
+       -0.10114139935199688
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.04343855868789217,
@@ -47646,6 +50747,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.08187068018182894,
+      "ci95": [
+       -0.08598287481340068,
+       -0.07640780992481301
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.05000718110786798,
@@ -47795,6 +50907,17 @@
       "ci95": [
        -0.17159896428542062,
        -0.16337568470157302
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.08843930260180474,
+      "ci95": [
+       -0.09238330317724831,
+       -0.0834339293913504
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -48119,6 +51242,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.15571168994990403,
+      "ci95": [
+       -0.16166646844549884,
+       -0.1512396754177035
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.041780002853512306,
@@ -48213,6 +51347,17 @@
       "ci95": [
        0.11340402275706309,
        0.12150971275577281
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.038432121493936766,
+      "ci95": [
+       0.03346143061347079,
+       0.042183239095458826
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -48374,6 +51519,13 @@
        0.6771513481766772,
        0.6880136368406142
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.540690861798484,
+      "ci95": [
+       0.5362401858376016,
+       0.5444206671065691
+      ]
      }
     },
     "pairs": [
@@ -48527,6 +51679,17 @@
       "ci95": [
        -0.17268860348861256,
        -0.16108340185226036
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.02502978016903934,
+      "ci95": [
+       -0.02907262508624829,
+       -0.020658061157663346
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -48686,6 +51849,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09680987954015247,
+      "ci95": [
+       -0.10146726518532447,
+       -0.09198761261241332
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.2244659649545115,
@@ -48835,6 +52009,17 @@
       "ci95": [
        -0.19900118594963426,
        -0.18759997088452557
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.05132910870464491,
+      "ci95": [
+       -0.05509758338403961,
+       -0.04726027542243483
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -48994,6 +52179,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.18418797324930702,
+      "ci95": [
+       -0.18902530832913955,
+       -0.17886214096346656
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.09832326948979908,
@@ -49143,6 +52339,17 @@
       "ci95": [
        -0.3255218902161186,
        -0.31337577961915863
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.17747180416935732,
+      "ci95": [
+       -0.18229627048491123,
+       -0.1722995512412485
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -49302,6 +52509,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.16652418278345232,
+      "ci95": [
+       -0.17064386386207842,
+       -0.1617979954778052
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.07241608548541051,
@@ -49456,6 +52674,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2033789881737459,
+      "ci95": [
+       -0.20859143390897472,
+       -0.19738776497373203
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.011688560581206764,
@@ -49605,6 +52834,17 @@
       "ci95": [
        -0.41228603179014234,
        -0.3996217016459134
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.26410651307794963,
+      "ci95": [
+       -0.2689774362321719,
+       -0.2587476634447414
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -49929,6 +53169,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.24849807806778323,
+      "ci95": [
+       -0.2537177863568266,
+       -0.24373531651053695
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.23933598181965016,
@@ -50023,6 +53274,17 @@
       "ci95": [
        0.4120104174714419,
        0.42340898434893265
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.2757950736591564,
+      "ci95": [
+       0.27083126513869105,
+       0.2805390353105863
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -50188,6 +53450,12 @@
      "accuracy": 0,
      "vectorized_f1_vs_sklearn": 0,
      "n": 0
+    },
+    "chat-qwen3-0.6b-k2": {
+     "macro_f1": 0,
+     "accuracy": 0,
+     "vectorized_f1_vs_sklearn": 0,
+     "n": 0
     }
    },
    "choice_not_argmax": {
@@ -50212,7 +53480,8 @@
     "gliclass-instruct-base": 0,
     "mbi-large": 0,
     "unimc-235m": 0,
-    "chat-gemma-3-1b-k2": 0
+    "chat-gemma-3-1b-k2": 0,
+    "chat-qwen3-0.6b-k2": 0
    }
   }
  }

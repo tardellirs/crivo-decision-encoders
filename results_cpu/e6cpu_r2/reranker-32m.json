@@ -1,0 +1,18 @@
+{
+ "engine": "reranker:cross-encoder/ettin-reranker-32m-v1",
+ "device": "cpu",
+ "gpu": null,
+ "threads": 16,
+ "requests": 1000,
+ "timed": 1000,
+ "unsupported": 0,
+ "load_s": 3.0,
+ "median_ms": 75.25723300022946,
+ "p95_ms": 32323.391856001763,
+ "mean_ms": 4856.281370942026,
+ "throughput_req_s": 0.2059162882774337,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 10890.78125,
+ "cpu_model": "AMD EPYC 7B12 64-Core Processor"
+}

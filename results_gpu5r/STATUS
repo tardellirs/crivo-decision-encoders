@@ -1,0 +1,27 @@
+2026-11-27T17:27:52Z inputs md5 ok; prefetch ok (5 checks); code=c14221dd5cb4953fa83dc40ccf3b90b37126668e; GPU NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-27T17:28:00Z smoke chat-qwen3-0.6b-k2: {'ok': 4} P(terrible)=0.897 
+2026-11-27T17:28:00Z train start Jfresh s3
+2026-11-27T17:40:15Z train done Jfresh s3 735s "steps": 6859, "oom_skips": 0, "tokens_total": 136912951, "questions_total": 488271, "train_seconds": 708.0, "total_planned": 6859}
+2026-11-27T17:40:15Z train start Jfresh s4
+2026-11-27T17:40:15Z eval start Jfresh s3
+2026-11-27T17:51:09Z eval ran Jfresh s3
+2026-11-27T17:55:24Z train done Jfresh s4 909s "steps": 6859, "oom_skips": 0, "tokens_total": 136911939, "questions_total": 488756, "train_seconds": 881.7, "total_planned": 6859}
+2026-11-27T17:55:24Z train start P s3
+2026-11-27T18:08:23Z restart: NSEEDS was empty and defaulted to 3 4 (P s3 started by mistake, killed and removed); NSEEDS set to a blank
+2026-11-27T18:08:23Z joint trainings done; the eval lane goes on beside the inference lanes
+2026-11-27T18:08:23Z eval start Jfresh s4
+2026-11-27T18:08:23Z inference lanes start (2; the last one after the eval lane and the gate)
+2026-11-27T18:08:23Z inf start [w1] btzsc/chat-qwen3-0.6b-k2
+2026-11-27T18:19:36Z eval ran Jfresh s4
+2026-11-27T18:19:53Z eval done Jfresh s3 (0 effective errors)
+2026-11-27T18:20:04Z eval done Jfresh s4 (0 effective errors)
+2026-11-27T18:20:05Z GATE (pre-registered, README §20):  HEADLINE (pub15 skill): NOT AVAILABLE |  pub15_skill   NOT AVAILABLE P-Jfresh n/a
+2026-11-27T18:20:05Z TRAIN+EVAL DONE (blocks 1-2)
+2026-11-27T18:20:05Z inf start [w2] s1/chat-qwen3-0.6b-k2
+2026-11-27T20:00:58Z inf done [w2] s1/chat-qwen3-0.6b-k2 6053s
+2026-11-27T20:08:25Z inf done [w1] btzsc/chat-qwen3-0.6b-k2 7202s
+2026-11-27T20:08:38Z inf scored btzsc/chat-qwen3-0.6b-k2
+2026-11-27T20:08:47Z inf scored s1/chat-qwen3-0.6b-k2
+2026-11-27T20:08:47Z INFERENCE DONE (blocks 3-5)
+2026-11-27T20:08:47Z waiting for the CPU census lane
+2026-11-27T20:08:47Z ALL DONE

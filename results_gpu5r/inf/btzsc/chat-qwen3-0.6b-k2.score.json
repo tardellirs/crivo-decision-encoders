@@ -1,0 +1,146 @@
+{
+ "summary": {
+  "overall_macro_f1": 0.5385970062540804,
+  "n_datasets": 22,
+  "by_task": {
+   "sentiment": 0.7874954657684435,
+   "emotion": 0.3559522063665394,
+   "intent": 0.23289786230595236,
+   "topic": 0.5194148493934703
+  }
+ },
+ "by_dataset": {
+  "amazonpolarity": {
+   "n": 10000,
+   "answered": 10000,
+   "macro_f1": 0.8767520810964464,
+   "accuracy": 0.8775
+  },
+  "imdb": {
+   "n": 10000,
+   "answered": 10000,
+   "macro_f1": 0.8787865944074222,
+   "accuracy": 0.8792
+  },
+  "appreviews": {
+   "n": 4000,
+   "answered": 4000,
+   "macro_f1": 0.8802320273185995,
+   "accuracy": 0.88025
+  },
+  "yelpreviews": {
+   "n": 10000,
+   "answered": 10000,
+   "macro_f1": 0.8981830353986304,
+   "accuracy": 0.8991
+  },
+  "rottentomatoes": {
+   "n": 1066,
+   "answered": 1066,
+   "macro_f1": 0.7462617509795269,
+   "accuracy": 0.7495309568480301
+  },
+  "financialphrasebank": {
+   "n": 690,
+   "answered": 690,
+   "macro_f1": 0.4447573054100353,
+   "accuracy": 0.4217391304347826
+  },
+  "emotiondair": {
+   "n": 2000,
+   "answered": 2000,
+   "macro_f1": 0.43023071936210927,
+   "accuracy": 0.517
+  },
+  "empathetic": {
+   "n": 2542,
+   "answered": 2542,
+   "macro_f1": 0.28167369337096954,
+   "accuracy": 0.30881195908733283
+  },
+  "banking77": {
+   "n": 3080,
+   "answered": 3080,
+   "macro_f1": 0.10074627668920251,
+   "accuracy": 0.11915584415584415
+  },
+  "biasframes_intent": {
+   "n": 3648,
+   "answered": 3648,
+   "macro_f1": 0.34914757532153284,
+   "accuracy": 0.4745065789473684
+  },
+  "massive": {
+   "n": 2974,
+   "answered": 2974,
+   "macro_f1": 0.2487997349071217,
+   "accuracy": 0.19737726967047747
+  },
+  "agnews": {
+   "n": 7600,
+   "answered": 7600,
+   "macro_f1": 0.8099790511805217,
+   "accuracy": 0.8146052631578947
+  },
+  "yahootopics": {
+   "n": 45002,
+   "answered": 45002,
+   "macro_f1": 0.5752594907797186,
+   "accuracy": 0.6382160792853651
+  },
+  "trueteacher": {
+   "n": 8955,
+   "answered": 8955,
+   "macro_f1": 0.3339030690315155,
+   "accuracy": 0.49994416527079844
+  },
+  "manifesto": {
+   "n": 17018,
+   "answered": 17018,
+   "macro_f1": 0.013162793304661302,
+   "accuracy": 0.008461628863556234
+  },
+  "capsotu": {
+   "n": 3355,
+   "answered": 3355,
+   "macro_f1": 0.4552280152925541,
+   "accuracy": 0.47332339791356187
+  },
+  "biasframes_offensive": {
+   "n": 3838,
+   "answered": 3838,
+   "macro_f1": 0.4428037621149806,
+   "accuracy": 0.4833246482542991
+  },
+  "biasframes_sex": {
+   "n": 4404,
+   "answered": 4404,
+   "macro_f1": 0.5669219417963052,
+   "accuracy": 0.9259763851044505
+  },
+  "wikitoxic_toxicaggregated": {
+   "n": 10000,
+   "answered": 10000,
+   "macro_f1": 0.3814888014982642,
+   "accuracy": 0.5194
+  },
+  "wikitoxic_obscene": {
+   "n": 8691,
+   "answered": 8691,
+   "macro_f1": 0.6578961261246241,
+   "accuracy": 0.7065930272695893
+  },
+  "wikitoxic_threat": {
+   "n": 5211,
+   "answered": 5211,
+   "macro_f1": 0.7780768688541924,
+   "accuracy": 0.9666090961427749
+  },
+  "wikitoxic_insult": {
+   "n": 8427,
+   "answered": 8427,
+   "macro_f1": 0.6988434233508348,
+   "accuracy": 0.7427316957398837
+  }
+ }
+}

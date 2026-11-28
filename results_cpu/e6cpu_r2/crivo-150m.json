@@ -1,0 +1,18 @@
+{
+ "engine": "crivo:/root/.cache/huggingface/hub/models--tardellirs--crivo-150m/snapshots/455b3c22138ceded1cbb190ebda8f415bed7bb84",
+ "device": "cpu",
+ "gpu": null,
+ "threads": 16,
+ "requests": 1000,
+ "timed": 1000,
+ "unsupported": 0,
+ "load_s": 12.2,
+ "median_ms": 174.03445899981307,
+ "p95_ms": 8389.856396000141,
+ "mean_ms": 1138.8705495289983,
+ "throughput_req_s": 0.8780175487642272,
+ "questions": 1386,
+ "options_per_request_mean": 19.556,
+ "peak_rss_mb": 3449.27734375,
+ "cpu_model": "AMD EPYC 7B12 64-Core Processor"
+}

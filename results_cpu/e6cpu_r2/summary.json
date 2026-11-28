@@ -1,0 +1,230 @@
+{
+ "common_requests": 960,
+ "systems": {
+  "crivo-150m": {
+   "engine": "crivo:/root/.cache/huggingface/hub/models--tardellirs--crivo-150m/snapshots/455b3c22138ceded1cbb190ebda8f415bed7bb84",
+   "device": "cpu",
+   "gpu": null,
+   "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+   "threads": 16,
+   "requests": 1000,
+   "skipped_unsupported": 0,
+   "all_answered": {
+    "n": 1000,
+    "median_ms": 174.03,
+    "p95_ms": 8389.86,
+    "mean_ms": 1138.87,
+    "sum_s": 1138.87
+   },
+   "common_subset": {
+    "n": 960,
+    "median_ms": 163.68,
+    "p95_ms": 6920.13,
+    "mean_ms": 1026.56,
+    "sum_s": 985.5
+   },
+   "peak_rss_mb": 3449.27734375,
+   "peak_alloc_mb": null
+  },
+  "crivo-17m": {
+   "engine": "crivo:/root/.cache/huggingface/hub/models--tardellirs--crivo-17m/snapshots/8e42a0dbc309ca3360bfa94ebfd30061d6994ba7",
+   "device": "cpu",
+   "gpu": null,
+   "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+   "threads": 16,
+   "requests": 1000,
+   "skipped_unsupported": 0,
+   "all_answered": {
+    "n": 1000,
+    "median_ms": 18.99,
+    "p95_ms": 811.83,
+    "mean_ms": 114.84,
+    "sum_s": 114.84
+   },
+   "common_subset": {
+    "n": 960,
+    "median_ms": 18.18,
+    "p95_ms": 778.45,
+    "mean_ms": 106.08,
+    "sum_s": 101.84
+   },
+   "peak_rss_mb": 2005.59375,
+   "peak_alloc_mb": null
+  },
+  "crivo-1b": {
+   "engine": "crivo:/root/.cache/huggingface/hub/models--tardellirs--crivo-1b/snapshots/b55d6e9fea9a80384059be2f639c78fe1fa0a892",
+   "device": "cpu",
+   "gpu": null,
+   "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+   "threads": 16,
+   "requests": 1000,
+   "skipped_unsupported": 0,
+   "all_answered": {
+    "n": 1000,
+    "median_ms": 1188.88,
+    "p95_ms": 36840.92,
+    "mean_ms": 5802.42,
+    "sum_s": 5802.42
+   },
+   "common_subset": {
+    "n": 960,
+    "median_ms": 1127.97,
+    "p95_ms": 33541.39,
+    "mean_ms": 5148.8,
+    "sum_s": 4942.85
+   },
+   "peak_rss_mb": 10422.2734375,
+   "peak_alloc_mb": null
+  },
+  "crivo-32m-per-option": {
+   "engine": "peropt:/root/.cache/huggingface/hub/models--tardellirs--crivo-32m-per-option-ablation/snapshots/f72f9cf2cff9c57f66ad173c9f9b3aecc5d77d50/seed0 [request-batched]",
+   "device": "cpu",
+   "gpu": null,
+   "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+   "threads": 16,
+   "requests": 1000,
+   "skipped_unsupported": 0,
+   "all_answered": {
+    "n": 1000,
+    "median_ms": 71.15,
+    "p95_ms": 30910.26,
+    "mean_ms": 4832.18,
+    "sum_s": 4832.18
+   },
+   "common_subset": {
+    "n": 960,
+    "median_ms": 69.45,
+    "p95_ms": 31614.12,
+    "mean_ms": 4990.39,
+    "sum_s": 4790.78
+   },
+   "peak_rss_mb": 3807.765625,
+   "peak_alloc_mb": null
+  },
+  "crivo-32m": {
+   "engine": "crivo:/root/.cache/huggingface/hub/models--tardellirs--crivo-32m/snapshots/c14221dd5cb4953fa83dc40ccf3b90b37126668e",
+   "device": "cpu",
+   "gpu": null,
+   "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+   "threads": 16,
+   "requests": 1000,
+   "skipped_unsupported": 0,
+   "all_answered": {
+    "n": 1000,
+    "median_ms": 39.55,
+    "p95_ms": 1805.03,
+    "mean_ms": 242.14,
+    "sum_s": 242.14
+   },
+   "common_subset": {
+    "n": 960,
+    "median_ms": 37.88,
+    "p95_ms": 1481.83,
+    "mean_ms": 221.81,
+    "sum_s": 212.94
+   },
+   "peak_rss_mb": 2280.70703125,
+   "peak_alloc_mb": null
+  },
+  "crivo-400m": {
+   "engine": "crivo:/root/.cache/huggingface/hub/models--tardellirs--crivo-400m/snapshots/1620098013c2dd8bb9763e79a76740a2d278ee0e",
+   "device": "cpu",
+   "gpu": null,
+   "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+   "threads": 16,
+   "requests": 1000,
+   "skipped_unsupported": 0,
+   "all_answered": {
+    "n": 1000,
+    "median_ms": 471.35,
+    "p95_ms": 17289.07,
+    "mean_ms": 2584.52,
+    "sum_s": 2584.52
+   },
+   "common_subset": {
+    "n": 960,
+    "median_ms": 449.06,
+    "p95_ms": 14292.37,
+    "mean_ms": 2301.74,
+    "sum_s": 2209.67
+   },
+   "peak_rss_mb": 5943.296875,
+   "peak_alloc_mb": null
+  },
+  "crivo-68m": {
+   "engine": "crivo:/root/.cache/huggingface/hub/models--tardellirs--crivo-68m/snapshots/9c93d5f78dbe2ff0aed00d82fcb7a4cc8c908a75",
+   "device": "cpu",
+   "gpu": null,
+   "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+   "threads": 16,
+   "requests": 1000,
+   "skipped_unsupported": 0,
+   "all_answered": {
+    "n": 1000,
+    "median_ms": 89.0,
+    "p95_ms": 4648.17,
+    "mean_ms": 607.6,
+    "sum_s": 607.6
+   },
+   "common_subset": {
+    "n": 960,
+    "median_ms": 87.02,
+    "p95_ms": 3853.63,
+    "mean_ms": 551.53,
+    "sum_s": 529.47
+   },
+   "peak_rss_mb": 2633.25390625,
+   "peak_alloc_mb": null
+  },
+  "nli-deberta-v3-large-zs2": {
+   "engine": "nli:/root/.cache/huggingface/hub/models--MoritzLaurer--deberta-v3-large-zeroshot-v2.0/snapshots/cf44676c28ba7312e5c5f8f8d2c22b3e0c9cdae2",
+   "device": "cpu",
+   "gpu": null,
+   "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+   "threads": 16,
+   "requests": 1000,
+   "skipped_unsupported": 40,
+   "all_answered": {
+    "n": 960,
+    "median_ms": 1284.83,
+    "p95_ms": 67046.31,
+    "mean_ms": 11627.8,
+    "sum_s": 11162.69
+   },
+   "common_subset": {
+    "n": 960,
+    "median_ms": 1284.83,
+    "p95_ms": 67046.31,
+    "mean_ms": 11627.8,
+    "sum_s": 11162.69
+   },
+   "peak_rss_mb": 7069.671875,
+   "peak_alloc_mb": null
+  },
+  "reranker-32m": {
+   "engine": "reranker:cross-encoder/ettin-reranker-32m-v1",
+   "device": "cpu",
+   "gpu": null,
+   "cpu_model": "AMD EPYC 7B12 64-Core Processor",
+   "threads": 16,
+   "requests": 1000,
+   "skipped_unsupported": 0,
+   "all_answered": {
+    "n": 1000,
+    "median_ms": 75.26,
+    "p95_ms": 32323.39,
+    "mean_ms": 4856.28,
+    "sum_s": 4856.28
+   },
+   "common_subset": {
+    "n": 960,
+    "median_ms": 71.0,
+    "p95_ms": 33072.42,
+    "mean_ms": 5030.0,
+    "sum_s": 4828.8
+   },
+   "peak_rss_mb": 10890.78125,
+   "peak_alloc_mb": null
+  }
+ }
+}

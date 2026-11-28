@@ -29,7 +29,13 @@ SESSION=$SESSION ~/venv/bin/python - <<'PY'
 import os
 from huggingface_hub import snapshot_download as s
 W = ["*.json", "*.safetensors", "*.py", "*.txt", "*.model", "tokenizer*", "spm*", "spiece*", "special_tokens_map.json", "vocab*", "merges*"]
-if os.environ["SESSION"] == "b":
+if os.environ["SESSION"] == "r":   # GPU-5r: J-fresh seeds 3-4 + Qwen3-0.6B chat readout
+    todo = [("tardellirs/crivo-32m", "c14221dd5cb4953fa83dc40ccf3b90b37126668e", W),
+            ("cross-encoder/ettin-reranker-32m-v1", None, W),
+            ("jhu-clsp/ettin-encoder-32m", None, W + ["*.bin"]),
+            ("tardellirs/crivo-32m-per-option-ablation", "f72f9cf2cff9c57f66ad173c9f9b3aecc5d77d50", ["seed0/*", "*.py", "README.md"]),
+            ("Qwen/Qwen3-0.6B", "c1899de289a04d12100db370d81485cdf75e47ca", W)]
+elif os.environ["SESSION"] == "b":
     todo = [("tardellirs/crivo-32m", "c14221dd5cb4953fa83dc40ccf3b90b37126668e", W),
             ("cross-encoder/ettin-reranker-150m-v1", "025501c4e0f9bbeb4c5b198318e0089ff061cc14", W),
             ("cross-encoder/ettin-reranker-68m-v1", "d166fa88ddde3c42bc3ee92f7df476d941c8204a", W)]
@@ -56,7 +62,7 @@ for r, rev, pat in todo:
         print("FAIL", r, rev, repr(e)[:200], flush=True)
 PY
 # Bekko's remote code, fetched once online (HF_HUB_OFFLINE=1 later reuses the modules cache)
-[ "$SESSION" = b ] || ~/venv/bin/python - <<'PY'
+[ "$SESSION" = a ] && ~/venv/bin/python - <<'PY'
 from transformers.dynamic_module_utils import get_class_from_dynamic_module as g
 for size, rev in (("17m", "b886a1f9b91f4e8368d7830080d52d955e2c8dfa"), ("68m", "ab7685f23e5edbc1acb12ced4f2c4e12591efa69"),
                   ("400m", "1960df5602bd93cc8d336fdebd9fb68a30926e13")):

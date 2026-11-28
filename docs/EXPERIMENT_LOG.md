@@ -2743,3 +2743,16 @@ latency sample > 80 and the decontaminated re-scores are CPU work, outside GPU-5
   the 150M trainer's gradient equivalence, the tables, both sessions end to end with real code (serial) and their
   parallel control flow with a stub interpreter. Bugs found and fixed are listed there.
 - **Not launched.** No instance, no push, no upload. Launch commands in `gpu5/README.md` §3.
+### 20.3 GPU-5r (2026-11-27, after an internal review of the revision; written after the runs)
+
+Added after the J-fresh verdict was known, so these are sensitivity analyses, not part of the recorded plan:
+- **J-fresh seeds 3 and 4** (`gpu5/launch.sh ... r`, results in `results_gpu5r/`), so that all compared 32M arms have
+  five seeds. The verdict recorded in 20.1 uses seeds 0-2 (CLOSED on pub15); with five seeds P - J-fresh on pub15 is
+  +0.007 [-0.004, +0.019] (still CLOSED), S1-60 +0.017 [+0.001, +0.032], BTZSC-500 +0.053 [+0.020, +0.086]; on the
+  unseen S1-60 tasks +0.006 and on unseen-4 -0.004 (intervals include zero). The paper reports both.
+- **Qwen3-0.6B with its chat template**, two cyclic option orders (`jobs5r.tsv`), on S1-Arena and BTZSC.
+- **Per-system CPU latency on all 1,000 lat1000 requests** (`gpu5/cpu_lat1000.sh`, one Verda CPU VM, AMD EPYC 7B12,
+  16 threads; results in `results_cpu/e6cpu_r2/`), replacing the first-80-request table of GPU-3 on one machine.
+  The per-option run failed once (missing `model.py` on PYTHONPATH) and was rerun alone after the others.
+- Session r first trained P s3 by mistake (an empty NSEEDS fell back to "3 4"); it was killed after ~13 minutes and
+  removed. Cost: Lambda ~3 h (A100 SXM4), Verda ~9 h (CPU).

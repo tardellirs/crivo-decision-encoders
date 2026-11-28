@@ -9,10 +9,10 @@
 # it is not written on the box and never appears on a command line.
 set -euo pipefail
 H=$1; WHAT=${2:-a}; SES=${3:-a}
-case $WHAT in a|b) SES=$WHAT; WHAT=start;; esac
+case $WHAT in a|b|r) SES=$WHAT; WHAT=start;; esac
 P=${PARETO:-<local-pareto-dir>}; X=$P/paper/exp; I=$X/gpu3/inputs; G5=$X/gpu5
 SSH="${SSH_CMD:-ssh -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=15}"   # SSH_CMD: e.g. add -J <jump host>
-R=gpu5; [ $SES = b ] && R=gpu5b
+R=gpu5; [ $SES = b ] && R=gpu5b; [ $SES = r ] && R=gpu5r
 case $WHAT in
 status)
   $SSH $H "tail -14 ~/results/$R/STATUS; nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader; f=\$(ls -t ~/results/$R/logs/*.train.log 2>/dev/null | head -1); [ -n \"\$f\" ] && { echo \$f; grep '^{\"step\"' \$f | tail -1; }; ls ~/results/$R/inf/*/*.done 2>/dev/null | wc -l"; exit 0;;
@@ -52,10 +52,10 @@ if [ $SES = b ] && [ -d $X/results_gpu5/ev ]; then   # session A's score files, 
   rsync -az -e "$SSH" --include '*/' --include '*.score.json' --include 'flips.json' --include 'DONE' --include 'config.json' --exclude '*' \
     $X/results_gpu5/ev $X/results_gpu5/ck $H:exp/gpu5_ref/
 fi
-if [ $SES = a ] || [ "${ADD_JFRESH:-0}" = 1 ]; then
+if [ $SES = a ] || [ $SES = r ] || [ "${ADD_JFRESH:-0}" = 1 ]; then
   rsync -az -e "$SSH" $G5/inputs/fresh/fresh500k.jsonl.gz $G5/inputs/fresh/fresh500k.t400.npz $H:exp/fresh/
 fi
-if [ $SES = a ]; then
+if [ $SES = a ] || [ $SES = r ]; then
   rsync -az -e "$SSH" $I/lat1000.jsonl $H:req/
   for f in s1_all btzsc_full; do   # 167 + 427 MB -> ~60 MB gzipped (decompressed by setup_gpu5.sh; md5 checked by run_gpu5.sh)
     [ -s $G5/inputs/req/$f.jsonl.gz ] || { mkdir -p $G5/inputs/req; gzip -c $X/stats/gpu1/req/$f.jsonl > $G5/inputs/req/$f.jsonl.gz; }
@@ -66,6 +66,8 @@ fi
 cat ~/.cache/huggingface/token 2>/dev/null | $SSH $H "read -r HF_TOKEN; export HF_TOKEN; SESSION=$SES bash ~/pareto/paper/exp/gpu5/setup_gpu5.sh > ~/setup_gpu5$SES.log 2>&1; grep -E '^(ok|FAIL)' ~/setup_gpu5$SES.log | tail -20"
 if [ $SES = a ]; then
   $SSH $H 'mkdir -p ~/results/gpu5; tmux new -d -s gpu5 "bash ~/pareto/paper/exp/gpu5/run_gpu5.sh > ~/results/gpu5/run.log 2>&1"'
+elif [ $SES = r ]; then   # GPU-5r: J-fresh s3-s4 (blocks 2 and 3 empty), Qwen chat jobs only, no CPU lane, no E6
+  $SSH $H 'mkdir -p ~/results/gpu5r; tmux new -d -s gpu5r "O=~/results/gpu5r FSEEDS=\"3 4\" NSEEDS=\" \" JOBS=~/pareto/paper/exp/gpu5/jobs5r.tsv SKIP_CPU_LANE=1 SKIP_E6=1 INF_LANES=2 bash ~/pareto/paper/exp/gpu5/run_gpu5.sh > ~/results/gpu5r/run.log 2>&1"'
 else
   $SSH $H "mkdir -p ~/results/gpu5b; tmux new -d -s gpu5b 'FORCE_SIZE=${FORCE_SIZE:-} ADD_JFRESH=${ADD_JFRESH:-0} CAP=${CAP:-45} bash ~/pareto/paper/exp/gpu5/run_gpu5b.sh > ~/results/gpu5b/run.log 2>&1'"
 fi

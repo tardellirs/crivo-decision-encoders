@@ -22,13 +22,15 @@ NEW = {"bekko-17m": "Bekko v0 17M", "bekko-68m": "Bekko v0 68M", "bekko-400m": "
        "gliclass-instruct-large": "GLiClass-instruct large", "gliclass-instruct-base": "GLiClass-instruct base",
        "mbi-large": "ModernBERT-Large-Instruct", "unimc-235m": "UniMC ALBERT-235M (en)",
        "nli-deberta-v3-large-zs2-win": "DeBERTa-v3-large zs-v2, windows", "nli-bart-large-mnli-win": "BART-large-MNLI, windows",
-       "chat-gemma-3-1b-k2": "Gemma-3-1B-it chat, 2 orders"}
+       "chat-gemma-3-1b-k2": "Gemma-3-1B-it chat, 2 orders",
+       "chat-qwen3-0.6b-k2": "Qwen3-0.6B chat, 2 orders"}   # GPU-5r
 EXTRA_PAIRS = [("nli-deberta-v3-large-zs2-win", "nli-deberta-v3-large-zs2"), ("nli-bart-large-mnli-win", "nli-bart-large-mnli"),
-               ("chat-gemma-3-1b-k2", "letter-gemma-3-1b")] + [(n, "nli-deberta-v3-large-zs2") for n in NEW if not n.startswith("nli-deberta")]
+               ("chat-gemma-3-1b-k2", "letter-gemma-3-1b"), ("chat-qwen3-0.6b-k2", "letter-qwen3-0.6b")] + [(n, "nli-deberta-v3-large-zs2") for n in NEW if not n.startswith("nli-deberta")]
 REF = ["crivo-17m", "crivo-32m", "crivo-68m", "crivo-150m", "crivo-400m", "nli-deberta-v3-large-zs2", "nli-bart-large-mnli", "letter-gemma-3-1b"]
 
 
-ORIG = {"nli-bart-large-mnli-win": "nli-bart-large-mnli", "chat-gemma-3-1b-k2": "letter-gemma-3-1b"}
+ORIG = {"nli-bart-large-mnli-win": "nli-bart-large-mnli", "chat-gemma-3-1b-k2": "letter-gemma-3-1b",
+        "chat-qwen3-0.6b-k2": "letter-qwen3-0.6b"}
 
 
 def merge(res1, res5, bench, out):

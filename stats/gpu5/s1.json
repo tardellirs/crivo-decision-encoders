@@ -31,7 +31,8 @@
   "UniMC ALBERT-235M (en)",
   "DeBERTa-v3-large zs-v2, windows",
   "BART-large-MNLI, windows",
-  "Gemma-3-1B-it chat, 2 orders"
+  "Gemma-3-1B-it chat, 2 orders",
+  "Qwen3-0.6B chat, 2 orders"
  ],
  "unanswered_questions": {
   "crivo-17m": 72,
@@ -57,7 +58,8 @@
   "unimc-235m": 0,
   "nli-deberta-v3-large-zs2-win": 170,
   "nli-bart-large-mnli-win": 89,
-  "chat-gemma-3-1b-k2": 659
+  "chat-gemma-3-1b-k2": 659,
+  "chat-qwen3-0.6b-k2": 642
  },
  "score_mode": {
   "all": {
@@ -325,6 +327,17 @@
       "item_normal_ci95": [
        0.3547244885455916,
        0.36294104527243476
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.40150317905801525,
+      "ci95": [
+       0.3796561032255104,
+       0.4247376895947587
+      ],
+      "item_normal_ci95": [
+       0.39729828530614003,
+       0.40570807280989046
       ]
      }
     },
@@ -670,6 +683,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.026343520545009713,
+      "ci95": [
+       0.0033054738539785773,
+       0.05007903747415772
+      ],
+      "p_boot_two_sided": 0.027,
+      "item_normal_ci95": [
+       0.020281671522405766,
+       0.03240536956761358
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 104,
+      "tasks_b_better": 91,
+      "tasks_tied": 14,
+      "wilcoxon_p_tasks": 0.16446368257428756,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.03142804165784119,
@@ -1007,6 +1040,26 @@
       "tasks_b_better": 63,
       "tasks_tied": 3,
       "wilcoxon_p_tasks": 1.9676282297444267e-11,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.04637048730349841,
+      "ci95": [
+       0.023466240809784444,
+       0.06996155869584043
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.04029493506386825,
+       0.052446039543128514
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 122,
+      "tasks_b_better": 80,
+      "tasks_tied": 7,
+      "wilcoxon_p_tasks": 0.0005728730409971126,
       "excludes_0": true
      },
      {
@@ -1350,6 +1403,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0641301547171349,
+      "ci95": [
+       0.03982280765636624,
+       0.08813547331195246
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.0580501117857453,
+       0.07021019764852446
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 131,
+      "tasks_b_better": 72,
+      "tasks_tied": 6,
+      "wilcoxon_p_tasks": 1.6198397022688571e-06,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.05865033842067746,
@@ -1687,6 +1760,26 @@
       "tasks_b_better": 48,
       "tasks_tied": 7,
       "wilcoxon_p_tasks": 1.622178133375769e-14,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.07359278406633468,
+      "ci95": [
+       0.04977346008098206,
+       0.09863712595283719
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.06754046530496324,
+       0.07964510282770601
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 131,
+      "tasks_b_better": 69,
+      "tasks_tied": 9,
+      "wilcoxon_p_tasks": 1.726087537166267e-07,
       "excludes_0": true
      },
      {
@@ -2030,6 +2123,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.08119297102114592,
+      "ci95": [
+       0.05725401312139824,
+       0.10553513039405778
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.07514838128184609,
+       0.08723756076044561
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 129,
+      "tasks_b_better": 72,
+      "tasks_tied": 8,
+      "wilcoxon_p_tasks": 2.369807278749831e-08,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.09325190043416837,
@@ -2370,6 +2483,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.10819434607982559,
+      "ci95": [
+       0.08261187302872446,
+       0.1329908516806882
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.10212956804395293,
+       0.11425912411569822
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 151,
+      "tasks_b_better": 48,
+      "tasks_tied": 10,
+      "wilcoxon_p_tasks": 4.2777832969229225e-13,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.12287406034965348,
@@ -2707,6 +2840,26 @@
       "tasks_b_better": 37,
       "tasks_tied": 5,
       "wilcoxon_p_tasks": 4.413713851181634e-24,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1378165059953107,
+      "ci95": [
+       0.11391617400225466,
+       0.16187767804743144
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.13181049125819652,
+       0.14382252073242477
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 156,
+      "tasks_b_better": 49,
+      "tasks_tied": 4,
+      "wilcoxon_p_tasks": 2.5559459093460705e-19,
       "excludes_0": true
      },
      {
@@ -3190,6 +3343,26 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.0030253407623729855,
+      "ci95": [
+       -0.02349778541343795,
+       0.029417063309321468
+      ],
+      "p_boot_two_sided": 0.832,
+      "item_normal_ci95": [
+       -0.0029308419588389106,
+       0.008981523483584932
+      ],
+      "item_normal_excludes_0": false,
+      "tasks_a_better": 112,
+      "tasks_b_better": 84,
+      "tasks_tied": 13,
+      "wilcoxon_p_tasks": 0.08132010086516395,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.006127573769221573,
@@ -3388,6 +3561,26 @@
       "tasks_tied": 18,
       "wilcoxon_p_tasks": 1.6332687556863397e-06,
       "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.01494244564565722,
+      "ci95": [
+       -0.03811980771667401,
+       0.007796272238044926
+      ],
+      "p_boot_two_sided": 0.211,
+      "item_normal_ci95": [
+       -0.02089798461779389,
+       -0.00898690667352068
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 89,
+      "tasks_b_better": 106,
+      "tasks_tied": 14,
+      "wilcoxon_p_tasks": 0.6337180871723744,
+      "excludes_0": false
      }
     ]
    },
@@ -3655,6 +3848,17 @@
       "item_normal_ci95": [
        0.3536112317183596,
        0.35984853729162436
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.39099386132359204,
+      "ci95": [
+       0.3197786918598824,
+       0.4624539530818143
+      ],
+      "item_normal_ci95": [
+       0.3878143706068772,
+       0.3941733520403069
       ]
      }
     },
@@ -3932,6 +4136,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.09418130381641648,
+      "ci95": [
+       -0.010030281740336378,
+       0.21548344909577286
+      ],
+      "p_boot_two_sided": 0.103,
+      "item_normal_ci95": [
+       0.08951657459802115,
+       0.09884603303481182
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": false
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.04184462419489954,
@@ -4199,6 +4419,22 @@
       "item_normal_ci95": [
        0.12617397557515928,
        0.13541329113453762
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0965296565362484,
+      "ci95": [
+       0.015979604973351172,
+       0.18766470562301998
+      ],
+      "p_boot_two_sided": 0.01,
+      "item_normal_ci95": [
+       0.09186871199511205,
+       0.10119060107738474
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
@@ -4476,6 +4712,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.11384704121290357,
+      "ci95": [
+       0.01135141580905072,
+       0.23555829703973943
+      ],
+      "p_boot_two_sided": 0.015,
+      "item_normal_ci95": [
+       0.10921758025339447,
+       0.11847650217241266
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.10071823887279069,
@@ -4743,6 +4995,22 @@
       "item_normal_ci95": [
        0.18514472292190837,
        0.19418977314357083
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.15540327121413955,
+      "ci95": [
+       0.03887753585000096,
+       0.2959847302033505
+      ],
+      "p_boot_two_sided": 0.001,
+      "item_normal_ci95": [
+       0.1508385807106985,
+       0.1599679617175806
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
@@ -5020,6 +5288,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.15654311493195272,
+      "ci95": [
+       0.04808321017826338,
+       0.28018255363095945
+      ],
+      "p_boot_two_sided": 0.001,
+      "item_normal_ci95": [
+       0.15193019602960847,
+       0.16115603383429697
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.11267973138140813,
@@ -5292,6 +5576,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.167364763722757,
+      "ci95": [
+       0.05624624159377118,
+       0.30013961164234865
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.16281818608758422,
+       0.17191134135792976
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.1294340607275773,
@@ -5559,6 +5859,22 @@
       "item_normal_ci95": [
        0.21392393069338983,
        0.22284220908166258
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.18411909306892615,
+      "ci95": [
+       0.0775404953070117,
+       0.3203476167109452
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.17961719476190174,
+       0.18862099137595056
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
@@ -5948,6 +6264,22 @@
       "excludes_0": false
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.10106156529381871,
+      "ci95": [
+       -0.24148101072140815,
+       0.027578041041703187
+      ],
+      "p_boot_two_sided": 0.18,
+      "item_normal_ci95": [
+       -0.10555877439908558,
+       -0.09656435618855184
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.060809975692489415,
@@ -6103,6 +6435,22 @@
       "item_normal_ci95": [
        -0.0933770663233305,
        -0.08452095199656733
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.05468503234134886,
+      "ci95": [
+       -0.10676629460743245,
+       -0.009383422804522841
+      ],
+      "p_boot_two_sided": 0.013,
+      "item_normal_ci95": [
+       -0.05915614587784969,
+       -0.05021391880484803
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
@@ -6277,6 +6625,13 @@
       "ci95": [
        0.9193308098899355,
        0.985317234452998
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.7701946140727589,
+      "ci95": [
+       0.7365240037015974,
+       0.8059481131962658
       ]
      }
     },
@@ -6469,6 +6824,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.16768205994270535,
+      "ci95": [
+       -0.2021589296181205,
+       -0.13358998761512442
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.022185759643389313,
@@ -6651,6 +7017,17 @@
       "ci95": [
        -0.3737752345386521,
        -0.30986872370209284
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.16042752331216448,
+      "ci95": [
+       -0.19566855972482483,
+       -0.12767135313612235
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -6843,6 +7220,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1751758968277819,
+      "ci95": [
+       -0.21111028205855556,
+       -0.13948684690948623
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.014830414084681665,
@@ -7025,6 +7413,17 @@
       "ci95": [
        -0.37364152309076326,
        -0.29663420041950544
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.15307217775345683,
+      "ci95": [
+       -0.1919616298875032,
+       -0.11525784313217881
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -7217,6 +7616,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.13593120938988934,
+      "ci95": [
+       -0.1749607423024491,
+       -0.09786324884227429
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.03874700057465208,
@@ -7404,6 +7814,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.17698876424342724,
+      "ci95": [
+       -0.21514600857008545,
+       -0.1388171103071757
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.05289346781069493,
@@ -7586,6 +8007,17 @@
       "ci95": [
        -0.4101637573089684,
        -0.3345438808067692
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1911352314794701,
+      "ci95": [
+       -0.2304750312422615,
+       -0.15312234501941008
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -7855,6 +8287,17 @@
       "excludes_0": false
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.05781076037006083,
+      "ci95": [
+       0.02235776206793544,
+       0.09663101092980005
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.01912742803499501,
@@ -7960,6 +8403,17 @@
       "ci95": [
        0.2879260110856447,
        0.3491158142091521
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.13824176366877516,
+      "ci95": [
+       0.10548355404424047,
+       0.17083044901715191
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -8134,6 +8588,13 @@
       "ci95": [
        0.3630935445185006,
        0.40235304129049254
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.2924559859541036,
+      "ci95": [
+       0.26871164816910226,
+       0.3163512706006348
       ]
      }
     },
@@ -8326,6 +8787,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.15555798533135007,
+      "ci95": [
+       -0.18084187035354815,
+       -0.13112664978311098
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.016608535917083916,
@@ -8508,6 +8980,17 @@
       "ci95": [
        -0.24075605691364926,
        -0.19795355083006846
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.12898251332898097,
+      "ci95": [
+       -0.1560950037728064,
+       -0.10407958764653959
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -8700,6 +9183,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.12091543524038076,
+      "ci95": [
+       -0.14697650529829825,
+       -0.09453946513549176
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.021188742826423773,
@@ -8882,6 +9376,17 @@
       "ci95": [
        -0.20688415485325004,
        -0.15580331097302472
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09118523458547328,
+      "ci95": [
+       -0.11903765848822558,
+       -0.061433519744533774
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -9074,6 +9579,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.07999635566947949,
+      "ci95": [
+       -0.10801448256261693,
+       -0.05207575518353881
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.018596896946965674,
@@ -9261,6 +9777,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09377708046493138,
+      "ci95": [
+       -0.12147913239137392,
+       -0.06549700535631163
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.029936512007495975,
@@ -9443,6 +9970,17 @@
       "ci95": [
        -0.19595763888361145,
        -0.14921326271581686
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.08243746540440108,
+      "ci95": [
+       -0.11124064057511558,
+       -0.05554632630402928
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -9712,6 +10250,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.036296624269589406,
+      "ci95": [
+       0.009916074757703314,
+       0.0632954083957085
+      ],
+      "p_boot_two_sided": 0.009,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.027334161272479146,
@@ -9817,6 +10366,17 @@
       "ci95": [
        0.1808058535546886,
        0.22472202546260056
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.11237397741189706,
+      "ci95": [
+       0.08720279874732761,
+       0.13747004135150706
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -10089,6 +10649,17 @@
       "item_normal_ci95": [
        0.3566978446909272,
        0.3667222973305551
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.4058090285547242,
+      "ci95": [
+       0.37837798493154984,
+       0.43464761887770204
+      ],
+      "item_normal_ci95": [
+       0.4007123662533342,
+       0.4109056908561143
       ]
      }
     },
@@ -10434,6 +11005,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.005729059601011499,
+      "ci95": [
+       -0.017945831115120537,
+       0.030116150592424527
+      ],
+      "p_boot_two_sided": 0.648,
+      "item_normal_ci95": [
+       -0.0016023003619385781,
+       0.013060419563961655
+      ],
+      "item_normal_excludes_0": false,
+      "tasks_a_better": 68,
+      "tasks_b_better": 66,
+      "tasks_tied": 9,
+      "wilcoxon_p_tasks": 0.8878520478615191,
+      "excludes_0": false
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.015007494865371451,
@@ -10774,6 +11365,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.020506460008192118,
+      "ci95": [
+       -0.004139988975849078,
+       0.04654951644581931
+      ],
+      "p_boot_two_sided": 0.114,
+      "item_normal_ci95": [
+       0.013187282079681294,
+       0.027825637936703045
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 76,
+      "tasks_b_better": 63,
+      "tasks_tied": 4,
+      "wilcoxon_p_tasks": 0.15893250293698835,
+      "excludes_0": false
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.027073286820455122,
@@ -11111,6 +11722,26 @@
       "tasks_b_better": 40,
       "tasks_tied": 4,
       "wilcoxon_p_tasks": 7.88244254072517e-08,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.03257225196327579,
+      "ci95": [
+       0.008060684078263703,
+       0.057574246647138984
+      ],
+      "p_boot_two_sided": 0.006,
+      "item_normal_ci95": [
+       0.0252399330600708,
+       0.039904570866480665
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 85,
+      "tasks_b_better": 52,
+      "tasks_tied": 6,
+      "wilcoxon_p_tasks": 0.0036244491614743257,
       "excludes_0": true
      },
      {
@@ -11454,6 +12085,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0341211598878971,
+      "ci95": [
+       0.010380152899475376,
+       0.060321939184437054
+      ],
+      "p_boot_two_sided": 0.005,
+      "item_normal_ci95": [
+       0.026816719607224423,
+       0.041425600168569776
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 83,
+      "tasks_b_better": 52,
+      "tasks_tied": 8,
+      "wilcoxon_p_tasks": 0.0055951652504676866,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.0344118069436552,
@@ -11791,6 +12442,26 @@
       "tasks_b_better": 34,
       "tasks_tied": 8,
       "wilcoxon_p_tasks": 1.014681881573753e-10,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.039910772086475865,
+      "ci95": [
+       0.017080097167447593,
+       0.06601695076450682
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.03260065053965127,
+       0.04722089363330056
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 78,
+      "tasks_b_better": 57,
+      "tasks_tied": 8,
+      "wilcoxon_p_tasks": 0.005652142799109898,
       "excludes_0": true
      },
      {
@@ -12134,6 +12805,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.06637378493287976,
+      "ci95": [
+       0.04044063322271609,
+       0.0925050663575131
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.05902152368360728,
+       0.07372604618215234
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 95,
+      "tasks_b_better": 39,
+      "tasks_tied": 9,
+      "wilcoxon_p_tasks": 2.9419996387421513e-06,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.08604144752832116,
@@ -12471,6 +13162,26 @@
       "tasks_b_better": 31,
       "tasks_tied": 4,
       "wilcoxon_p_tasks": 2.254107131728638e-14,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.09154041267114182,
+      "ci95": [
+       0.06965307848656184,
+       0.11650463309679744
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.08423418994873097,
+       0.09884663539355262
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 98,
+      "tasks_b_better": 41,
+      "tasks_tied": 4,
+      "wilcoxon_p_tasks": 6.92957198116048e-10,
       "excludes_0": true
      },
      {
@@ -12954,6 +13665,26 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.006623472400182129,
+      "ci95": [
+       -0.02000024128769319,
+       0.03289880269794957
+      ],
+      "p_boot_two_sided": 0.627,
+      "item_normal_ci95": [
+       -0.000611110941719473,
+       0.01385805574208369
+      ],
+      "item_normal_excludes_0": false,
+      "tasks_a_better": 76,
+      "tasks_b_better": 59,
+      "tasks_tied": 8,
+      "wilcoxon_p_tasks": 0.3045293392498637,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.01045616576972469,
@@ -13152,6 +13883,26 @@
       "tasks_tied": 16,
       "wilcoxon_p_tasks": 1.264754791983269e-05,
       "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.0054989651428206665,
+      "ci95": [
+       -0.03000408798015678,
+       0.020782386576491722
+      ],
+      "p_boot_two_sided": 0.655,
+      "item_normal_ci95": [
+       -0.012730368164450676,
+       0.0017324378788093654
+      ],
+      "item_normal_excludes_0": false,
+      "tasks_a_better": 63,
+      "tasks_b_better": 69,
+      "tasks_tied": 11,
+      "wilcoxon_p_tasks": 0.8335941718935552,
+      "excludes_0": false
      }
     ]
    },
@@ -13419,6 +14170,17 @@
       "item_normal_ci95": [
        0.39771731629493634,
        0.4063094677813799
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.4534259768849752,
+      "ci95": [
+       0.40712170830933875,
+       0.49991702585077963
+      ],
+      "item_normal_ci95": [
+       0.4491048197157248,
+       0.4577471340542256
       ]
      }
     },
@@ -13696,6 +14458,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.01940011007154646,
+      "ci95": [
+       -0.0614036971929834,
+       0.023236515710191027
+      ],
+      "p_boot_two_sided": 0.36,
+      "item_normal_ci95": [
+       -0.02560725722370736,
+       -0.013192962919385563
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": false
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.0016281416253898229,
@@ -13966,6 +14744,22 @@
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.023688314070812733,
+      "ci95": [
+       -0.013042935272169414,
+       0.0642792643736197
+      ],
+      "p_boot_two_sided": 0.248,
+      "item_normal_ci95": [
+       0.017550698840800717,
+       0.029825929300824748
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": false
      },
      {
       "a": "crivo-68m",
@@ -14240,6 +15034,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.01064024949550546,
+      "ci95": [
+       -0.026325866367750465,
+       0.04668850200037988
+      ],
+      "p_boot_two_sided": 0.575,
+      "item_normal_ci95": [
+       0.004467307494521268,
+       0.016813191496489653
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": false
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.006535498073747925,
@@ -14510,6 +15320,22 @@
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.01878095762245463,
+      "ci95": [
+       -0.02087650155363945,
+       0.05739382182020521
+      ],
+      "p_boot_two_sided": 0.352,
+      "item_normal_ci95": [
+       0.012635643886434306,
+       0.024926271358474954
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": false
      },
      {
       "a": "crivo-150m-v1",
@@ -14784,6 +15610,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.025408181984956923,
+      "ci95": [
+       -0.020841206968378007,
+       0.07269512379214137
+      ],
+      "p_boot_two_sided": 0.296,
+      "item_normal_ci95": [
+       0.019240471111588144,
+       0.0315758928583257
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": false
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.03180609062557327,
@@ -15056,6 +15898,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.057122546321775824,
+      "ci95": [
+       0.009971735510215702,
+       0.10140657985198909
+      ],
+      "p_boot_two_sided": 0.015,
+      "item_normal_ci95": [
+       0.0510065421911842,
+       0.06323855045236745
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.04496881306182354,
@@ -15323,6 +16181,22 @@
       "item_normal_ci95": [
        0.11567023263253126,
        0.12772547457715513
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0702852687580261,
+      "ci95": [
+       0.03572149555690232,
+       0.1024621267099144
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.06423974586288125,
+       0.07633079165317094
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
@@ -15712,6 +16586,22 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.016235553109521184,
+      "ci95": [
+       -0.01629936450786527,
+       0.05185672934230399
+      ],
+      "p_boot_two_sided": 0.342,
+      "item_normal_ci95": [
+       0.01011475521217861,
+       0.022356351006863756
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.044235002751788655,
@@ -15870,6 +16760,22 @@
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.025316455696202556,
+      "ci95": [
+       -0.06281387076758675,
+       0.008361634462925144
+      ],
+      "p_boot_two_sided": 0.185,
+      "item_normal_ci95": [
+       -0.031411555949466055,
+       -0.019221355442939056
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": false
      }
     ]
    },
@@ -16041,6 +16947,13 @@
       "ci95": [
        0.9171738770958537,
        0.9898009093519503
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.7498342818096078,
+      "ci95": [
+       0.7098915943540095,
+       0.7911943148025781
       ]
      }
     },
@@ -16233,6 +17146,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.12718891133923793,
+      "ci95": [
+       -0.1646394720549155,
+       -0.09344730189154067
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.005962903238061146,
@@ -16415,6 +17339,17 @@
       "ci95": [
        -0.3525174860211531,
        -0.2858163811325185
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.11525431839969857,
+      "ci95": [
+       -0.15246634469974157,
+       -0.08089902665266789
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -16607,6 +17542,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1235983746243915,
+      "ci95": [
+       -0.16113670413089848,
+       -0.08874213980674185
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.018074167177857814,
@@ -16789,6 +17735,17 @@
       "ci95": [
        -0.33712152366793535,
        -0.2536354545638239
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09121724798377961,
+      "ci95": [
+       -0.1316185888083509,
+       -0.0532255871347349
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -16981,6 +17938,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.06980036754991603,
+      "ci95": [
+       -0.10898708801913898,
+       -0.033020862507615684
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.0003227912783309028,
@@ -17168,6 +18136,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.10896862388330653,
+      "ci95": [
+       -0.14808356274420512,
+       -0.07043239688914087
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.005512739819244827,
@@ -17350,6 +18329,17 @@
       "ci95": [
        -0.36098476151046094,
        -0.2771613727179452
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.11480415498088226,
+      "ci95": [
+       -0.1538364667296748,
+       -0.07769116360499276
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -17619,6 +18609,17 @@
       "excludes_0": false
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.04121716110767126,
+      "ci95": [
+       0.00223270407668289,
+       0.08053094271369315
+      ],
+      "p_boot_two_sided": 0.039,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.01381776347315622,
@@ -17724,6 +18725,17 @@
       "ci95": [
        0.27627696630467763,
        0.3475783396910298
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.10929141516163743,
+      "ci95": [
+       0.07200229571550298,
+       0.14583884485343718
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -17898,6 +18910,13 @@
       "ci95": [
        0.3566361636391684,
        0.4021205659990637
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.27352635074680415,
+      "ci95": [
+       0.25009513175948184,
+       0.298910104781812
       ]
      }
     },
@@ -18090,6 +19109,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.13493333024158702,
+      "ci95": [
+       -0.1624860622321364,
+       -0.1094526009914453
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.0026930225593294332,
@@ -18272,6 +19302,17 @@
       "ci95": [
        -0.23307533113114406,
        -0.18595587509027145
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.10389229173239806,
+      "ci95": [
+       -0.13218189051547785,
+       -0.07746401461916035
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -18464,6 +19505,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09557764684849271,
+      "ci95": [
+       -0.12474513121357673,
+       -0.06864730112246169
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.04103607737738077,
@@ -18646,6 +19698,17 @@
       "ci95": [
        -0.19587999576540055,
        -0.13744424693207632
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.060163191795687854,
+      "ci95": [
+       -0.09119914494438174,
+       -0.030072805758020533
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -18838,6 +19901,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.04725075616484836,
+      "ci95": [
+       -0.07793409279419337,
+       -0.018726246157522962
+      ],
+      "p_boot_two_sided": 0.002,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.038715004345792337,
@@ -19020,6 +20094,17 @@
       "ci95": [
        -0.1945509471945898,
        -0.14225420604397113
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.06248426482727629,
+      "ci95": [
+       -0.09343572050853007,
+       -0.033592530265231575
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -19209,6 +20294,17 @@
        -0.12006602621837469
       ],
       "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.0425774195662692,
+      "ci95": [
+       -0.0723680314444701,
+       -0.013998791443098057
+      ],
+      "p_boot_two_sided": 0.004,
       "excludes_0": true
      },
      {
@@ -19476,6 +20572,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.0308930596331628,
+      "ci95": [
+       0.0008631107791533888,
+       0.06082855501210063
+      ],
+      "p_boot_two_sided": 0.042,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.024964919463275753,
@@ -19581,6 +20688,17 @@
       "ci95": [
        0.1791529665319072,
        0.2319367993745035
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.10119926917306862,
+      "ci95": [
+       0.07339988887481559,
+       0.13026864078861117
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -19853,6 +20971,17 @@
       "item_normal_ci95": [
        0.3454353285741296,
        0.35976188746974247
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.3921738384818127,
+      "ci95": [
+       0.35359912572690316,
+       0.43176839713711646
+      ],
+      "item_normal_ci95": [
+       0.3847334268652299,
+       0.3996142500983955
       ]
      }
     },
@@ -20198,6 +21327,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.07100818592367225,
+      "ci95": [
+       0.017026396953338935,
+       0.12345307698503374
+      ],
+      "p_boot_two_sided": 0.007,
+      "item_normal_ci95": [
+       0.06023043476081642,
+       0.08178593708652811
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 36,
+      "tasks_b_better": 25,
+      "tasks_tied": 5,
+      "wilcoxon_p_tasks": 0.03501730285989585,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.06700589304152516,
@@ -20535,6 +21684,26 @@
       "tasks_b_better": 16,
       "tasks_tied": 0,
       "wilcoxon_p_tasks": 1.3396777524330878e-05,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.10240921310999507,
+      "ci95": [
+       0.05468047348927249,
+       0.1477130703462294
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.09151583953406424,
+       0.11330258668592612
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 46,
+      "tasks_b_better": 17,
+      "tasks_tied": 3,
+      "wilcoxon_p_tasks": 0.00015526441527688342,
       "excludes_0": true
      },
      {
@@ -20878,6 +22047,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.13250561068382966,
+      "ci95": [
+       0.0776232261992948,
+       0.1863247256911755
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.1216286106443095,
+       0.14338261072334985
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 46,
+      "tasks_b_better": 20,
+      "tasks_tied": 0,
+      "wilcoxon_p_tasks": 5.7083692286988696e-05,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.12371131638447935,
@@ -21215,6 +22404,26 @@
       "tasks_b_better": 13,
       "tasks_tied": 2,
       "wilcoxon_p_tasks": 3.121095226488073e-07,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.15911463645294927,
+      "ci95": [
+       0.10607779253959417,
+       0.21474601444110786
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.14830483670410108,
+       0.1699244362017975
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 48,
+      "tasks_b_better": 17,
+      "tasks_tied": 1,
+      "wilcoxon_p_tasks": 1.2198605965894542e-06,
       "excludes_0": true
      },
      {
@@ -21558,6 +22767,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.17063773537959742,
+      "ci95": [
+       0.12029652994507076,
+       0.2225471549803956
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.15988950646983746,
+       0.18138596428935738
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 51,
+      "tasks_b_better": 15,
+      "tasks_tied": 0,
+      "wilcoxon_p_tasks": 8.048886880222174e-08,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.16340224182973812,
@@ -21898,6 +23127,26 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.19880556189820803,
+      "ci95": [
+       0.14625699106263304,
+       0.25222494580826094
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.18807824436602924,
+       0.20953287943038681
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 56,
+      "tasks_b_better": 9,
+      "tasks_tied": 1,
+      "wilcoxon_p_tasks": 2.8320135101715493e-08,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.20267805479587314,
@@ -22235,6 +23484,26 @@
       "tasks_b_better": 6,
       "tasks_tied": 1,
       "wilcoxon_p_tasks": 1.4788747940964012e-10,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.23808137486434305,
+      "ci95": [
+       0.18677257728504165,
+       0.2896450480776454
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.22753952913232367,
+       0.24862322059636266
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 58,
+      "tasks_b_better": 8,
+      "tasks_tied": 0,
+      "wilcoxon_p_tasks": 6.652972422418373e-10,
       "excludes_0": true
      },
      {
@@ -22718,6 +23987,26 @@
       "excludes_0": false
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.004770611119546686,
+      "ci95": [
+       -0.06286808017935211,
+       0.04994941885859153
+      ],
+      "p_boot_two_sided": 0.916,
+      "item_normal_ci95": [
+       -0.015260755310815347,
+       0.005719533071721912
+      ],
+      "item_normal_excludes_0": false,
+      "tasks_a_better": 36,
+      "tasks_b_better": 25,
+      "tasks_tied": 5,
+      "wilcoxon_p_tasks": 0.13610469599694494,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.04205900943693813,
@@ -22916,6 +24205,26 @@
       "tasks_tied": 2,
       "wilcoxon_p_tasks": 0.022381668340889324,
       "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.03540332006846991,
+      "ci95": [
+       -0.08401000860283084,
+       0.011390818847373616
+      ],
+      "p_boot_two_sided": 0.145,
+      "item_normal_ci95": [
+       -0.04590009125616909,
+       -0.024906548880770877
+      ],
+      "item_normal_excludes_0": true,
+      "tasks_a_better": 26,
+      "tasks_b_better": 37,
+      "tasks_tied": 3,
+      "wilcoxon_p_tasks": 0.27333760477880453,
+      "excludes_0": false
      }
     ]
    },
@@ -23183,6 +24492,17 @@
       "item_normal_ci95": [
        0.28472914573628766,
        0.2935172851582996
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.2977849293026122,
+      "ci95": [
+       0.2030095973051644,
+       0.4307463105339821
+      ],
+      "item_normal_ci95": [
+       0.29317977682376173,
+       0.30239008178146265
       ]
      }
     },
@@ -23460,6 +24780,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.2637543222979219,
+      "ci95": [
+       0.03982008145027627,
+       0.4243528214504523
+      ],
+      "p_boot_two_sided": 0.007,
+      "item_normal_ci95": [
+       0.2567289739112391,
+       0.2707796706846047
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.10674792016159396,
@@ -23727,6 +25063,22 @@
       "item_normal_ci95": [
        0.20693021594174285,
        0.2209516013063655
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.20527919476873563,
+      "ci95": [
+       0.029957855862343247,
+       0.34022583263330475
+      ],
+      "p_boot_two_sided": 0.007,
+      "item_normal_ci95": [
+       0.19813430900239223,
+       0.21242408053507902
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
@@ -24004,6 +25356,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.2679311171214352,
+      "ci95": [
+       0.03438698410079559,
+       0.44770061585785087
+      ],
+      "p_boot_two_sided": 0.005,
+      "item_normal_ci95": [
+       0.2609840154134307,
+       0.2748782188294397
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.26084426033071995,
@@ -24271,6 +25639,22 @@
       "item_normal_ci95": [
        0.36144784764211213,
        0.3746266499442482
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.3593755349378616,
+      "ci95": [
+       0.10789376565281433,
+       0.5587825816511339
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.3526435375924982,
+       0.366107532283225
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
@@ -24548,6 +25932,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.35232291417029,
+      "ci95": [
+       0.14108562450009368,
+       0.5117859744978787
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.345434087453162,
+       0.359211740887418
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.23342120579273506,
@@ -24820,6 +26220,22 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.33195248039987674,
+      "ci95": [
+       0.08350476344109946,
+       0.5351545998343673
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.32523718699572696,
+       0.3386677738040265
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.2555376767434695,
@@ -25087,6 +26503,22 @@
       "item_normal_ci95": [
        0.35620428818965194,
        0.3692570422222075
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.35406895135061117,
+      "ci95": [
+       0.10952861694287444,
+       0.5592506960252884
+      ],
+      "p_boot_two_sided": 0.0,
+      "item_normal_ci95": [
+       0.34739863069213595,
+       0.3607392720090864
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
@@ -25476,6 +26908,22 @@
       "excludes_0": false
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.2761819986990311,
+      "ci95": [
+       -0.48433906797684917,
+       0.03419171833488022
+      ],
+      "p_boot_two_sided": 0.087,
+      "item_normal_ci95": [
+       -0.28267735153193946,
+       -0.26968664586612273
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.21763839912355776,
@@ -25631,6 +27079,22 @@
       "item_normal_ci95": [
        -0.11348069463561306,
        -0.1009052822893074
+      ],
+      "item_normal_excludes_0": true,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.09853127460714167,
+      "ci95": [
+       -0.21411091168962842,
+       -0.00213989559141586
+      ],
+      "p_boot_two_sided": 0.044,
+      "item_normal_ci95": [
+       -0.10496826378285005,
+       -0.09209428543143329
       ],
       "item_normal_excludes_0": true,
       "excludes_0": true
@@ -25805,6 +27269,13 @@
       "ci95": [
        0.881022068526528,
        1.0087374153388664
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.8143086673095866,
+      "ci95": [
+       0.748489505033499,
+       0.8815069501342575
       ]
      }
     },
@@ -25997,6 +27468,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2554172152502181,
+      "ci95": [
+       -0.32389932590727094,
+       -0.18617513186518164
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.05733528185493331,
@@ -26179,6 +27661,17 @@
       "ci95": [
        -0.4543475218493626,
        -0.3245157628293289
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2583028006225071,
+      "ci95": [
+       -0.3232328604755027,
+       -0.19336045796206103
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -26371,6 +27864,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.28692719493512775,
+      "ci95": [
+       -0.35975122090904077,
+       -0.21777056513200665
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.08612367348685068,
@@ -26553,6 +28057,17 @@
       "ci95": [
        -0.49570406807639833,
        -0.34355322315099396
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2870911922544245,
+      "ci95": [
+       -0.3629601041034049,
+       -0.21574610317311996
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -26745,6 +28260,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2792147000431652,
+      "ci95": [
+       -0.35632623110271255,
+       -0.2044491503644241
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.12339821625611508,
@@ -26932,6 +28458,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.3243657350236889,
+      "ci95": [
+       -0.40242012675039884,
+       -0.250578754353179
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.1555517117921703,
@@ -27114,6 +28651,17 @@
       "ci95": [
        -0.5572487927010823,
        -0.41974558700575343
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.3565192305597441,
+      "ci95": [
+       -0.4305776227931224,
+       -0.283470666392316
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -27383,6 +28931,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.09376355877190456,
+      "ci95": [
+       0.014190885159237396,
+       0.1793764428519975
+      ],
+      "p_boot_two_sided": 0.016,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.030631701252312404,
@@ -27488,6 +29047,17 @@
       "ci95": [
        0.2714264338568902,
        0.39374313138758704
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.2009675187675738,
+      "ci95": [
+       0.1364307479848992,
+       0.26513306575738904
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -27662,6 +29232,13 @@
       "ci95": [
        0.3512129549345185,
        0.4292838781413721
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.3334701955699192,
+      "ci95": [
+       0.28482891554085,
+       0.38175288772979343
       ]
      }
     },
@@ -27854,6 +29431,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.20024473802583684,
+      "ci95": [
+       -0.24545635226845278,
+       -0.15572025033259176
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.04675881485888539,
@@ -28036,6 +29624,17 @@
       "ci95": [
        -0.28280368109438175,
        -0.19707683444064214
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.18334466012157755,
+      "ci95": [
+       -0.2358451313539126,
+       -0.1332096893423593
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -28228,6 +29827,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.17581397675613838,
+      "ci95": [
+       -0.22712725565424396,
+       -0.12601537012384462
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.021813815367316247,
@@ -28410,6 +30020,17 @@
       "ci95": [
        -0.2582872668172011,
        -0.17284598433378542
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1583996606300084,
+      "ci95": [
+       -0.20971397268852424,
+       -0.1101916911935743
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -28602,6 +30223,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1509451545961804,
+      "ci95": [
+       -0.20126117781525382,
+       -0.10109256269105132
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.024992335750492034,
@@ -28789,6 +30421,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1615781810131842,
+      "ci95": [
+       -0.21425055619194489,
+       -0.10966827730087336
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.032215052790994764,
@@ -28971,6 +30614,17 @@
       "ci95": [
        -0.26418793318260875,
        -0.1848741000228708
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.16880089805368692,
+      "ci95": [
+       -0.22088416638725636,
+       -0.11695921336994043
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -29240,6 +30894,17 @@
       "excludes_0": false
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.0480043476485138,
+      "ci95": [
+       -0.007516094884884193,
+       0.10483438458685145
+      ],
+      "p_boot_two_sided": 0.099,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.032467518525753136,
@@ -29345,6 +31010,17 @@
       "ci95": [
        0.14690868917430497,
        0.2332879031958086
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.13658584526269216,
+      "ci95": [
+       0.08488148643756332,
+       0.18498105345025392
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -29541,6 +31217,13 @@
        0.3544863105766169,
        0.36299746012405704
       ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.40150317905801525,
+      "ci95": [
+       0.3973051434783108,
+       0.40573614175702266
+      ]
      }
     },
     "pairs": [
@@ -29727,6 +31410,17 @@
       "ci95": [
        0.06282774071462216,
        0.07516768268847211
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.026343520545009713,
+      "ci95": [
+       0.020259826206480487,
+       0.03250926840812517
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -29919,6 +31613,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.04637048730349841,
+      "ci95": [
+       0.04074412099097147,
+       0.05220959452404467
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-68m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.04918770907147768,
@@ -30101,6 +31806,17 @@
       "ci95": [
        0.10091504417727956,
        0.11279107897606581
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0641301547171349,
+      "ci95": [
+       0.05814659275365224,
+       0.06997638593093689
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -30293,6 +32009,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.07359278406633468,
+      "ci95": [
+       0.067504186814426,
+       0.07946686282322293
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m-v1",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.0662505253754887,
@@ -30475,6 +32202,17 @@
       "ci95": [
        0.11823491339902287,
        0.13007646754051513
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.08119297102114592,
+      "ci95": [
+       0.07562188377236112,
+       0.08696634117604815
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -30667,6 +32405,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.10819434607982559,
+      "ci95": [
+       0.10225468800474162,
+       0.11440956816571436
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.12287406034965348,
@@ -30849,6 +32598,17 @@
       "ci95": [
        0.17440314543104457,
        0.18642276416560125
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.1378165059953107,
+      "ci95": [
+       0.13191033581484302,
+       0.14360860222758623
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -31118,6 +32878,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.0030253407623729855,
+      "ci95": [
+       -0.0036235734835641073,
+       0.009063439158847353
+      ],
+      "p_boot_two_sided": 0.373,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.006127573769221573,
@@ -31223,6 +32994,17 @@
       "ci95": [
        -0.06336257666889315,
        -0.051885624190770495
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.01494244564565722,
+      "ci95": [
+       -0.02056032202259415,
+       -0.009436956410700983
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -31397,6 +33179,13 @@
       "ci95": [
        0.3530359857394058,
        0.36047345843217676
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.39099386132359204,
+      "ci95": [
+       0.38710933454903845,
+       0.39479446860938033
       ]
      }
     },
@@ -31589,6 +33378,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.09418130381641648,
+      "ci95": [
+       0.08734668267104226,
+       0.10080930609729312
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.04184462419489954,
@@ -31771,6 +33571,17 @@
       "ci95": [
        0.12458972675611173,
        0.13732751892946074
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0965296565362484,
+      "ci95": [
+       0.08959288074461111,
+       0.10359095506682116
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -31963,6 +33774,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.11384704121290357,
+      "ci95": [
+       0.1076941319435394,
+       0.12006133547834334
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.10071823887279069,
@@ -32145,6 +33967,17 @@
       "ci95": [
        0.18394081726222838,
        0.19552859724225996
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.15540327121413955,
+      "ci95": [
+       0.14931072756340014,
+       0.16142958502419213
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -32337,6 +34170,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.15654311493195272,
+      "ci95": [
+       0.15054063319256922,
+       0.1626148344989562
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.11267973138140813,
@@ -32524,6 +34368,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.167364763722757,
+      "ci95": [
+       0.16118285128334547,
+       0.17341090020750713
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.1294340607275773,
@@ -32706,6 +34561,17 @@
       "ci95": [
        0.21190026684054541,
        0.22419427431136413
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.18411909306892615,
+      "ci95": [
+       0.17840055829849547,
+       0.18980259582657416
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -32975,6 +34841,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.10106156529381871,
+      "ci95": [
+       -0.10678144507723902,
+       -0.09533320627306813
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.060809975692489415,
@@ -33080,6 +34957,17 @@
       "ci95": [
        -0.09375396436959452,
        -0.08435811600704259
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.05468503234134886,
+      "ci95": [
+       -0.059717001997042926,
+       -0.04977306546443991
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -33254,6 +35142,13 @@
       "ci95": [
        0.3638513852582932,
        0.37270860710742354
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.27123381408244646,
+      "ci95": [
+       0.267024588621983,
+       0.27540934795465905
       ]
      }
     },
@@ -33446,6 +35341,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2021729309159523,
+      "ci95": [
+       -0.20805194415600425,
+       -0.1958822923062714
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.034611672018787315,
@@ -33628,6 +35534,17 @@
       "ci95": [
        -0.24990439743325477,
        -0.23749070249519302
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1467202158477853,
+      "ci95": [
+       -0.15254158789883468,
+       -0.14102662034479208
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -33820,6 +35737,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1383428613812866,
+      "ci95": [
+       -0.14436785495542573,
+       -0.13247630079602665
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.08361761343687088,
@@ -34002,6 +35930,17 @@
       "ci95": [
        -0.20133831127972593,
        -0.18852471121061984
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09771427442970174,
+      "ci95": [
+       -0.10357984397783862,
+       -0.09141452810357288
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -34194,6 +36133,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.0861918786560287,
+      "ci95": [
+       -0.09198136370468685,
+       -0.08040813108564743
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.07409280997007911,
@@ -34381,6 +36331,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1072390778964935,
+      "ci95": [
+       -0.11353066136565902,
+       -0.10114948793032558
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.1015364334340329,
@@ -34563,6 +36524,17 @@
       "ci95": [
        -0.1828793913441267,
        -0.17064014008747863
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.07979545443253971,
+      "ci95": [
+       -0.08560449731572228,
+       -0.07400165170543493
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -34832,6 +36804,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.04216689248031963,
+      "ci95": [
+       0.035989582486563275,
+       0.04882024901491827
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.0007915273761779917,
@@ -34937,6 +36920,17 @@
       "ci95": [
        0.27190254449894247,
        0.2838889141646292
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.18133188786657262,
+      "ci95": [
+       0.17545544703064483,
+       0.18643509882763676
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -35111,6 +37105,13 @@
       "ci95": [
        0.9445368517246675,
        0.9579369252386882
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.770194614072759,
+      "ci95": [
+       0.7650644110181452,
+       0.7752523076455318
       ]
      }
     },
@@ -35303,6 +37304,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.16768205994270535,
+      "ci95": [
+       -0.17333419875215522,
+       -0.1618740896244081
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.022185759643389313,
@@ -35485,6 +37497,17 @@
       "ci95": [
        -0.34864374320545655,
        -0.33452110363103815
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.16042752331216448,
+      "ci95": [
+       -0.16642975424794304,
+       -0.1546795858095678
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -35677,6 +37700,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1751758968277819,
+      "ci95": [
+       -0.1808108364553585,
+       -0.16935101413725567
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.014830414084681776,
@@ -35859,6 +37893,17 @@
       "ci95": [
        -0.3422568341904636,
        -0.3262203308065753
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.15307217775345694,
+      "ci95": [
+       -0.15944300192725938,
+       -0.14632233217443838
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -36051,6 +38096,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.13593120938988956,
+      "ci95": [
+       -0.14206190217083925,
+       -0.12960900377951334
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.03874700057465208,
@@ -36238,6 +38294,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.17698876424342724,
+      "ci95": [
+       -0.1835756582549719,
+       -0.17032820772557558
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.05289346781069504,
@@ -36420,6 +38487,17 @@
       "ci95": [
        -0.3803475691503812,
        -0.36410053176681656
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1911352314794702,
+      "ci95": [
+       -0.19773690853396111,
+       -0.1843545033031711
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -36689,6 +38767,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.05781076037006083,
+      "ci95": [
+       0.051216024742482685,
+       0.06478955326101049
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.01912742803499512,
@@ -36794,6 +38883,17 @@
       "ci95": [
        0.3127301003252272,
        0.3260446663413954
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.13824176366877516,
+      "ci95": [
+       0.13272278491791825,
+       0.1434848479525913
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -36970,6 +39070,13 @@
       "ci95": [
        0.35650416809450525,
        0.3666597796963937
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.4058090285547242,
+      "ci95": [
+       0.4008000859300202,
+       0.4108881793426922
       ]
      }
     },
@@ -37162,6 +39269,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.005729059601011499,
+      "ci95": [
+       -0.0017639585290052356,
+       0.012876741293498452
+      ],
+      "p_boot_two_sided": 0.128,
+      "excludes_0": false
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.015007494865371451,
@@ -37344,6 +39462,17 @@
       "ci95": [
        0.057814074354322814,
        0.07183895870909368
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.020506460008192118,
+      "ci95": [
+       0.013438265577986303,
+       0.02780952150185855
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -37536,6 +39665,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.03257225196327579,
+      "ci95": [
+       0.025642281804575257,
+       0.03979020257254671
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.028622194745076435,
@@ -37718,6 +39858,17 @@
       "ci95": [
        0.07054900788131463,
        0.08593930673027965
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0341211598878971,
+      "ci95": [
+       0.026898882344621722,
+       0.04131946470891094
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -37910,6 +40061,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.039910772086475865,
+      "ci95": [
+       0.03294895365925226,
+       0.04666355111207399
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.0608748197900591,
@@ -38097,6 +40259,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.06637378493287976,
+      "ci95": [
+       0.05895479105631021,
+       0.07392195790725169
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.08604144752832116,
@@ -38279,6 +40452,17 @@
       "ci95": [
        0.1279015431876543,
        0.1429798944145055
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.09154041267114182,
+      "ci95": [
+       0.08435193124580526,
+       0.09871549124099159
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -38548,6 +40732,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.006623472400182129,
+      "ci95": [
+       -0.0010726557148725306,
+       0.014108638287318348
+      ],
+      "p_boot_two_sided": 0.086,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.01045616576972469,
@@ -38656,6 +40851,17 @@
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.0054989651428206665,
+      "ci95": [
+       -0.012250701983929042,
+       0.0011973048930246685
+      ],
+      "p_boot_two_sided": 0.107,
+      "excludes_0": false
      }
     ]
    },
@@ -38827,6 +41033,13 @@
       "ci95": [
        0.39697157475741995,
        0.40685151086170823
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.4534259768849752,
+      "ci95": [
+       0.4483431121434376,
+       0.45839669573236
       ]
      }
     },
@@ -39019,6 +41232,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.01940011007154646,
+      "ci95": [
+       -0.027294956332993992,
+       -0.011978386460129152
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.0016281416253898229,
@@ -39201,6 +41425,17 @@
       "ci95": [
        0.06848520925563478,
        0.08198115302696359
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.023688314070812733,
+      "ci95": [
+       0.016902515098193707,
+       0.030911433965498145
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -39393,6 +41628,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.01064024949550546,
+      "ci95": [
+       0.0029985589035002452,
+       0.01814674330443066
+      ],
+      "p_boot_two_sided": 0.005,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.006535498073747925,
@@ -39575,6 +41821,17 @@
       "ci95": [
        0.06291750852338007,
        0.07729797328981225
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.01878095762245463,
+      "ci95": [
+       0.01146534987092893,
+       0.026172634073355298
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -39767,6 +42024,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.025408181984956923,
+      "ci95": [
+       0.018349598394556264,
+       0.03229326433772911
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.03180609062557327,
@@ -39954,6 +42222,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.057122546321775824,
+      "ci95": [
+       0.04959084941338321,
+       0.06482278259871875
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.04496881306182354,
@@ -40136,6 +42415,17 @@
       "ci95": [
        0.11399807238282786,
        0.12873984850797174
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.0702852687580261,
+      "ci95": [
+       0.06294486131409027,
+       0.07736027412159083
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -40405,6 +42695,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.016235553109521184,
+      "ci95": [
+       0.008868482355738491,
+       0.023650666054312253
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.044235002751788655,
@@ -40510,6 +42811,17 @@
       "ci95": [
        -0.08253590019522117,
        -0.07089837514774593
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.025316455696202556,
+      "ci95": [
+       -0.0317991233350521,
+       -0.018894148253863277
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -40684,6 +42996,13 @@
       "ci95": [
        0.36133376898298314,
        0.3720188473582702
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.25274012913997584,
+      "ci95": [
+       0.24749718537258214,
+       0.2576249591251233
       ]
      }
     },
@@ -40876,6 +43195,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.17658766110818983,
+      "ci95": [
+       -0.18377764062344012,
+       -0.16925233394499217
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.04255356031673145,
@@ -41058,6 +43388,17 @@
       "ci95": [
        -0.24035696937317363,
        -0.2258831088989049
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.11913816193480672,
+      "ci95": [
+       -0.12638365472618232,
+       -0.11211562400181768
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -41250,6 +43591,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.11126839136407371,
+      "ci95": [
+       -0.11866349427872147,
+       -0.10423727839721768
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.09946532202277784,
@@ -41432,6 +43784,17 @@
       "ci95": [
        -0.18392997752123733,
        -0.16805514214676254
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.06222640022876033,
+      "ci95": [
+       -0.06971022721031767,
+       -0.05475961770516271
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -41624,6 +43987,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.050679665371565236,
+      "ci95": [
+       -0.057659500329003674,
+       -0.04365209517454838
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.08797887379184878,
@@ -41811,6 +44185,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.0737128484596894,
+      "ci95": [
+       -0.08130409162953083,
+       -0.06640248560303667
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.12230275861446795,
@@ -41993,6 +44378,17 @@
       "ci95": [
        -0.16076739525869427,
        -0.14531261940008128
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.03938896363707023,
+      "ci95": [
+       -0.04660824700265935,
+       -0.03220956397058676
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -42262,6 +44658,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.031067394989050645,
+      "ci95": [
+       0.023319354686893626,
+       0.03891302584161215
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.003731121331081097,
@@ -42367,6 +44774,17 @@
       "ci95": [
        0.26728116586974454,
        0.2819763542727365
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.16169172225153816,
+      "ci95": [
+       0.15380823146912706,
+       0.16775827352065065
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -42541,6 +44959,13 @@
       "ci95": [
        0.9451741724342166,
        0.961464950795674
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.7498342818096078,
+      "ci95": [
+       0.7438527122336703,
+       0.7561119776303433
       ]
      }
     },
@@ -42733,6 +45158,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.12718891133923793,
+      "ci95": [
+       -0.13370563883151024,
+       -0.12068813338145669
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.005962903238061146,
@@ -42915,6 +45351,17 @@
       "ci95": [
        -0.3273676554974482,
        -0.30991677860834926
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.11525431839969857,
+      "ci95": [
+       -0.12214787659362922,
+       -0.10877117926119614
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -43107,6 +45554,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.1235983746243916,
+      "ci95": [
+       -0.13048093479411282,
+       -0.11667833584060623
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.018074167177857814,
@@ -43289,6 +45747,17 @@
       "ci95": [
        -0.3047010905591034,
        -0.2844244697706859
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.09121724798377961,
+      "ci95": [
+       -0.0985547065220974,
+       -0.08376674046712236
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -43481,6 +45950,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.06980036754991592,
+      "ci95": [
+       -0.0767199341676027,
+       -0.06233732456648541
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.0003227912783309028,
@@ -43668,6 +46148,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.10896862388330653,
+      "ci95": [
+       -0.11708082984373883,
+       -0.10120400218915793
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.005512739819244827,
@@ -43850,6 +46341,17 @@
       "ci95": [
        -0.32809513483017677,
        -0.3080825082620599
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.11480415498088226,
+      "ci95": [
+       -0.12260578704203601,
+       -0.10688150353127153
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -44119,6 +46621,17 @@
       "excludes_0": false
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.04121716110767126,
+      "ci95": [
+       0.033546884960025156,
+       0.04898826200774878
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.01381776347315622,
@@ -44224,6 +46737,17 @@
       "ci95": [
        0.30452195931409154,
        0.32089057594210874
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.10929141516163743,
+      "ci95": [
+       0.10286080885780215,
+       0.11553344538245319
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -44400,6 +46924,13 @@
       "ci95": [
        0.3449744778477189,
        0.35956337162171437
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.3921738384818127,
+      "ci95": [
+       0.3846626440512398,
+       0.3996735264784814
       ]
      }
     },
@@ -44592,6 +47123,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.07100818592367225,
+      "ci95": [
+       0.0606992611252302,
+       0.0812759046668855
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.06700589304152516,
@@ -44774,6 +47316,17 @@
       "ci95": [
        0.13184285063801204,
        0.1527183806554668
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.10240921310999507,
+      "ci95": [
+       0.0923725966028268,
+       0.11278599604393483
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -44966,6 +47519,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.13250561068382966,
+      "ci95": [
+       0.1220372111612882,
+       0.1433356087952762
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.12371131638447935,
@@ -45148,6 +47712,17 @@
       "ci95": [
        0.1880851121037077,
        0.2105711082566996
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.15911463645294927,
+      "ci95": [
+       0.14869646455241087,
+       0.16967385219152256
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -45340,6 +47915,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.17063773537959742,
+      "ci95": [
+       0.1604956287046509,
+       0.18134276800754026
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.16340224182973812,
@@ -45527,6 +48113,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.19880556189820803,
+      "ci95": [
+       0.18755422937234412,
+       0.20983058727413978
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.20267805479587314,
@@ -45709,6 +48306,17 @@
       "ci95": [
        0.26797535244455734,
        0.2877907407460495
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.23808137486434305,
+      "ci95": [
+       0.22757689227353448,
+       0.24846724457868716
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -45978,6 +48586,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.004770611119546686,
+      "ci95": [
+       -0.01623792378323064,
+       0.006232286802311077
+      ],
+      "p_boot_two_sided": 0.399,
+      "excludes_0": false
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.04205900943693813,
@@ -46083,6 +48702,17 @@
       "ci95": [
        -0.08537199962322749,
        -0.06537537207945375
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.03540332006846991,
+      "ci95": [
+       -0.045417496288388884,
+       -0.02578465255001119
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -46257,6 +48887,13 @@
       "ci95": [
        0.28288412651068434,
        0.2954760919605872
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.2977849293026122,
+      "ci95": [
+       0.2919623191449467,
+       0.3033916295863307
       ]
      }
     },
@@ -46449,6 +49086,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.2637543222979219,
+      "ci95": [
+       0.2513890578914082,
+       0.2750837460030291
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.10674792016159396,
@@ -46631,6 +49279,17 @@
       "ci95": [
        0.20082547787130814,
        0.22706098686985612
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.20527919476873563,
+      "ci95": [
+       0.192195055000306,
+       0.21869267235559037
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -46823,6 +49482,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.2679311171214352,
+      "ci95": [
+       0.25734161997489896,
+       0.2786274166048855
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.26084426033071995,
@@ -47005,6 +49675,17 @@
       "ci95": [
        0.3584665138093629,
        0.37818361054642563
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.3593755349378616,
+      "ci95": [
+       0.34955159477726094,
+       0.3694258023608454
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -47197,6 +49878,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.35232291417029,
+      "ci95": [
+       0.34173079230692976,
+       0.36338845680062326
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.23342120579273506,
@@ -47384,6 +50076,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.33195248039987674,
+      "ci95": [
+       0.32232922354911897,
+       0.34162745218672563
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.2555376767434695,
@@ -47566,6 +50269,17 @@
       "ci95": [
        0.35167439922792565,
        0.37391120109955717
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": 0.35406895135061117,
+      "ci95": [
+       0.3446022290618707,
+       0.36404829494943314
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -47835,6 +50549,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": -0.2761819986990311,
+      "ci95": [
+       -0.2851437393068307,
+       -0.2672534488891064
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.21763839912355776,
@@ -47940,6 +50665,17 @@
       "ci95": [
        -0.11540310302130649,
        -0.09942938665530285
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": -0.09853127460714167,
+      "ci95": [
+       -0.10622167799656386,
+       -0.0904849184214561
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -48114,6 +50850,13 @@
       "ci95": [
        0.3641242044632843,
        0.37943285237057517
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.3113034647911321,
+      "ci95": [
+       0.30393422942995385,
+       0.31890106049412015
       ]
      }
     },
@@ -48306,6 +51049,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2576076821661033,
+      "ci95": [
+       -0.2671856855232725,
+       -0.24628016404672073
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.012827165915471284,
@@ -48488,6 +51242,17 @@
       "ci95": [
        -0.2778399067328784,
        -0.256192367871493
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.20648133265923777,
+      "ci95": [
+       -0.216846979111015,
+       -0.1963793556843695
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -48680,6 +51445,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.19700421308524707,
+      "ci95": [
+       -0.2076201493121528,
+       -0.18672787990125306
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.044703830042968795,
@@ -48862,6 +51638,17 @@
       "ci95": [
        -0.24671747376471467,
        -0.2243659321258839
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.17460466853174025,
+      "ci95": [
+       -0.18558426782054854,
+       -0.1644062818851794
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -49054,6 +51841,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.16313500743903261,
+      "ci95": [
+       -0.1737694714747511,
+       -0.15269470248314743
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.039429256898474124,
@@ -49241,6 +52039,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.17987924167623492,
+      "ci95": [
+       -0.19082725008641485,
+       -0.16880718036797415
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.051965647418654226,
@@ -49423,6 +52232,17 @@
       "ci95": [
        -0.2377883723306572,
        -0.21762282094950944
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.16734285115605482,
+      "ci95": [
+       -0.17788675351904698,
+       -0.15719323017688605
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -49692,6 +52512,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.06621580371140137,
+      "ci95": [
+       0.0550838587756248,
+       0.07767485490338297
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": 0.0060135181174684055,
@@ -49797,6 +52628,17 @@
       "ci95": [
        0.2690538401809547,
        0.2899945087383703
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.21930849857470905,
+      "ci95": [
+       0.20848907809496228,
+       0.22875093327170753
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -49971,6 +52813,13 @@
       "ci95": [
        0.9360622176128379,
        0.9585581021380238
+      ]
+     },
+     "chat-qwen3-0.6b-k2": {
+      "value": 0.8143086673095866,
+      "ci95": [
+       0.8040153776474842,
+       0.8245933313716902
       ]
      }
     },
@@ -50163,6 +53012,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-17m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2554172152502182,
+      "ci95": [
+       -0.2662866159286118,
+       -0.2443110939623203
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-32m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.05733528185493342,
@@ -50345,6 +53205,17 @@
       "ci95": [
        -0.4034789331925452,
        -0.3787774052428592
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-32m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2583028006225071,
+      "ci95": [
+       -0.26913737718931935,
+       -0.2467259819917293
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -50537,6 +53408,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-68m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.28692719493512775,
+      "ci95": [
+       -0.2984130328539481,
+       -0.27519493596863165
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-150m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.08612367348685068,
@@ -50719,6 +53601,17 @@
       "ci95": [
        -0.433445214552091,
        -0.40590668170903027
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-150m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.28709119225442437,
+      "ci95": [
+       -0.2996945432116345,
+       -0.2741291859548631
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -50911,6 +53804,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-150m-v1",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.2792147000431652,
+      "ci95": [
+       -0.291170990826645,
+       -0.2663427423473846
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-400m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.12339821625611519,
@@ -51098,6 +54002,17 @@
       "excludes_0": true
      },
      {
+      "a": "crivo-400m",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.3243657350236889,
+      "ci95": [
+       -0.3376039905647423,
+       -0.3112463968564858
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "crivo-1b",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.15555171179217048,
@@ -51280,6 +54195,17 @@
       "ci95": [
        -0.5023698542449633,
        -0.47538738547028364
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "crivo-1b",
+      "b": "chat-qwen3-0.6b-k2",
+      "diff": -0.35651923055974416,
+      "ci95": [
+       -0.3689054465354196,
+       -0.3439345331087798
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -51549,6 +54475,17 @@
       "excludes_0": true
      },
      {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "letter-qwen3-0.6b",
+      "diff": 0.09376355877190468,
+      "ci95": [
+       0.08072240743423147,
+       0.1070672493809127
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
       "a": "bekko-17m",
       "b": "nli-deberta-v3-large-zs2",
       "diff": -0.030631701252312515,
@@ -51654,6 +54591,17 @@
       "ci95": [
        0.3214323369553641,
        0.34634966426220837
+      ],
+      "p_boot_two_sided": 0.0,
+      "excludes_0": true
+     },
+     {
+      "a": "chat-qwen3-0.6b-k2",
+      "b": "nli-deberta-v3-large-zs2",
+      "diff": 0.20096751876757368,
+      "ci95": [
+       0.19019103335845744,
+       0.21153906450300208
       ],
       "p_boot_two_sided": 0.0,
       "excludes_0": true
@@ -51851,6 +54799,14 @@
      "unanswered_rate": 0
     },
     "chat-gemma-3-1b-k2": {
+     "n_questions": 0,
+     "accuracy": 0,
+     "accuracy_se": 0,
+     "brier": 0,
+     "ece": 0,
+     "unanswered_rate": 0
+    },
+    "chat-qwen3-0.6b-k2": {
      "n_questions": 0,
      "accuracy": 0,
      "accuracy_se": 0,
