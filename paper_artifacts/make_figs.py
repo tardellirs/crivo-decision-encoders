@@ -21,7 +21,6 @@ fig_prumo.pdf     Prumo public vs private chance-corrected skill per benchmark (
 Colours: Crivo #2a78d6 (blue), baselines #eb6834 (orange); validated with the dataviz palette validator.
 """
 import json
-from os import environ as _os_env
 from pathlib import Path
 
 import matplotlib
@@ -30,6 +29,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
+from os import environ as _os_env
 EXP = HERE.parent                                   # repository root
 REL = EXP / "board"
 FIG = Path(_os_env.get("FIG_DIR", EXP / "build" / "figs")); FIG.mkdir(parents=True, exist_ok=True)
@@ -37,7 +37,7 @@ D04 = json.load(open(REL / "di-index-20261020.json"))
 D032 = json.load(open(REL / "di-index-v0.3.2-20261020.json"))
 METH = json.load(open(REL / "di-methodology-20261020.json"))
 PANEL = {b["id"]: b["short"] for a in METH["index"]["areas"] if a.get("weight") for b in a["panel"]}
-S1 = json.load(open(EXP / "stats/gpu1/s1.json"))
+S1 = json.load(open(EXP / "stats/gpu1_r1/s1.json"))   # revision 1: substring-fixed audit
 SEEDS = json.load(open(Path(_os_env.get("OUT_DIR", EXP / "build" / "tables")) / "a1a2_seeds.json"))
 
 INK, INK2, GRID = "#222222", "#666666", "#E6E6E6"
@@ -115,7 +115,7 @@ BASES = [("nli-deberta-v3-large-zs2", 435e6, "DeBERTa-v3-large zs-v2", (5, -2), 
          ("reranker-32m-raw", 32e6, "Ettin-32M untrained", (5, -6), "left")]
 bx.set_xscale("log")
 bx.grid(True, color=GRID, lw=0.5, zorder=0)
-for sub, ls, mfc, lab_ in (("all", "-", CRIVO, "Crivo, all 209 tasks"), ("unseen", "--", "white", "Crivo, 145 unseen tasks")):
+for sub, ls, mfc, lab_ in (("all", "-", CRIVO, "Crivo, all 209 tasks"), ("unseen", "--", "white", f"Crivo, {S1['item_mode']['n_groups']['unseen']} unseen tasks")):
     xs = [p for _, p in SYS]
     ys = [S1["item_mode"][sub]["macro"]["own"][k]["value"] for k, _ in SYS]
     lo = [y - S1["item_mode"][sub]["macro"]["own"][k]["ci95"][0] for (k, _), y in zip(SYS, ys)]
@@ -127,6 +127,21 @@ for k, p, name, off, ha in BASES:
     bx.errorbar([p], [o["value"]], yerr=[[o["value"] - o["ci95"][0]], [o["ci95"][1] - o["value"]]], color=BASE,
                 marker="o", ms=4, ls="none", zorder=4, label="baselines run by us (all tasks)" if k.startswith("nli-deb") else None)
     bx.annotate(name, (p, o["value"]), xytext=off, textcoords="offset points", fontsize=5.6, color=INK2, ha=ha)
+# revision 1: same-interface encoders of other authors (GPU-5, stats/gpu5/s1.json), all tasks
+_g5 = EXP / "stats/gpu5/s1.json"
+if _g5.exists():
+    S5 = json.load(open(_g5))
+    OTH = [("bekko-17m", 17e6, None), ("bekko-68m", 68e6, None), ("bekko-400m", 400e6, "Bekko v0 400M"),
+           ("dinah-1", 149.6e6, "Dinah-1"), ("gliclass-instruct-large", 438.7e6, None), ("mbi-large", 395.9e6, None),
+           ("unimc-235m", 235e6, None)]
+    for i_, (k, p, name) in enumerate(OTH):
+        o = S5["item_mode"]["all"]["macro"]["own"][k]
+        bx.errorbar([p], [o["value"]], yerr=[[o["value"] - o["ci95"][0]], [o["ci95"][1] - o["value"]]], color="#7b4ea3",
+                    marker="^", ms=4, ls="none", zorder=4,
+                    label="other compact decision encoders (all tasks)" if i_ == 0 else None)
+        if name:
+            off_, ha_ = ((-5, 3), "right")
+            bx.annotate(name, (p, o["value"]), xytext=off_, textcoords="offset points", fontsize=5.6, color="#7b4ea3", ha=ha_)
 for name, p, v in (("Kai-0.6B (published*)", 600e6, 0.503), ("Laya (published*)", 421e6, 0.445),
                    ("Qwen3-0.6B (published*)", 596e6, 0.392)):
     bx.scatter([p], [v], s=16, marker="s", facecolor="white", edgecolor=PUBL, lw=0.9, zorder=3,
@@ -137,7 +152,7 @@ u = S1["item_mode"]["all"]["macro"]["own"]["uniform"]["value"]
 bx.axhline(u, color=PUBL, lw=0.8, ls=":")
 bx.text(1.2e7, u + 0.004, "uniform guess", fontsize=5.6, color=PUBL)
 bx.set_xlim(1e7, 8e9)
-bx.set_ylim(0.31, 0.60)
+bx.set_ylim(0.31, 0.69)
 bx.set_xlabel("Parameters (log scale)")
 bx.set_ylabel("Task-mean accuracy, S1-Arena")
 bx.set_title("(a) S1-Arena, external audited benchmark (95% item CIs)", fontsize=7)
@@ -150,12 +165,13 @@ plt.close(fig)
 # ------------------------------------------------------------------ Figure: A1/A2 ablation
 # Top row: the grid arms at the reranker init (+ the A2 arms). Bottom row: the initialisation 2x2 (README 18.y):
 # raw encoder vs reranker init on x, joint (J-comp / J-comp-raw) vs per-option (P / P-raw) as two lines.
-ARMS = [("J", "J"), ("Jsteps", "J-steps")] + ([("Jcomp", "J-comp")] if "Jcomp" in SEEDS else []) + [("P", "P")] + \
+ARMS = [("J", "J"), ("Jsteps", "J-steps")] + ([("Jcomp", "J-comp")] if "Jcomp" in SEEDS else []) + \
+    ([("Jfresh", "J-fresh")] if "Jfresh" in SEEDS else []) + [("P", "P")] + \
     [("JnoBrier", "no Brier"), ("JnoKD", "no distil."), ("Jraw", "J-raw")]
-HAVE_2X2 = all(k in SEEDS and len(SEEDS[k]) == 3 for k in ("Jcomp", "P", "JrawComp", "Praw"))
+HAVE_2X2 = all(k in SEEDS and len(SEEDS[k]) >= 3 for k in ("Jcomp", "P", "JrawComp", "Praw"))
 if not HAVE_2X2 and "Praw" in SEEDS:
     ARMS.insert(4, ("Praw", "P-raw"))
-ARM_COL = {"P": CRIVO, "Praw": "#8fb8ea", "Jcomp": BASE, "Jsteps": "#f2b48f"}
+ARM_COL = {"P": CRIVO, "Praw": "#8fb8ea", "Jcomp": BASE, "Jsteps": "#f2b48f", "Jfresh": "#b5651d"}
 METS = [("pub15_skill", "pub15\n(chance-corrected skill)"), ("s1_acc", "S1-60\n(task-mean accuracy)"),
         ("btzsc_f1", "BTZSC-500\n(macro-F1, 22 datasets)")]
 if HAVE_2X2:
@@ -192,7 +208,7 @@ if HAVE_2X2:
                 vals = [s[k] for s in SEEDS[arm]]
                 allv += vals
                 off = -0.07 if lab == "joint" else 0.07
-                ax_.scatter(x + off + rng.uniform(-0.03, 0.03, 3), vals, s=7, color=c, edgecolor=INK, lw=0.3, zorder=3)
+                ax_.scatter(x + off + rng.uniform(-0.03, 0.03, len(vals)), vals, s=7, color=c, edgecolor=INK, lw=0.3, zorder=3)
                 ax_.hlines(np.mean(vals), x + off - 0.09, x + off + 0.09, color=c, lw=1.6, zorder=2)
             if j == 0:
                 ax_.text(1.24, mv[1], lab, color=INK, fontsize=5.4, va="center", ha="left")
@@ -203,7 +219,7 @@ if HAVE_2X2:
         ax_.set_xticklabels(["raw\nencoder", "reranker"], fontsize=5.6)
         ax_.tick_params(axis="y", labelsize=5.6)
         ax_.grid(True, axis="y", color=GRID, lw=0.5, zorder=0)
-    axi[1].set_title("Initialisation $2\\times2$ at matched compute (3 seeds per cell)", fontsize=5.8)
+    axi[1].set_title(f"Initialisation $2\\times2$ at matched compute ({min(len(SEEDS[a]) for a in ('P', 'Praw', 'Jcomp', 'JrawComp'))} seeds per cell)", fontsize=5.8)
 fig.tight_layout(w_pad=0.6, h_pad=0.6)
 fig.savefig(FIG / "fig_ablation.pdf")
 fig.savefig(FIG / "fig_ablation.png", dpi=200)
@@ -293,7 +309,10 @@ CPU17 = next(c for c in E6["cpu"] if c["name"] == "crivo-17m" and c["threads"] =
 CPU150 = next(c for c in E6["cpu"] if c["name"] == "crivo-150m" and c["threads"] == 16)["median_ms"]
 try:   # GPU-3 same-subset CPU run (results_gpu3/e6cpu/summary.json) replaces the older VM run when present
     import os as _os
-    _c3 = json.load(open(Path(_os.environ.get("GPU3_DIR", EXP / "results_gpu3")) / "e6cpu" / "summary.json"))["systems"]
+    _cp = EXP / "results_cpu" / "e6cpu_r2" / "summary.json"   # 1,000-request per-system CPU run (EPYC 7B12), as in Table 9
+    if not _cp.exists():
+        _cp = Path(_os.environ.get("GPU3_DIR", EXP / "results_gpu3")) / "e6cpu" / "summary.json"
+    _c3 = json.load(open(_cp))["systems"]
     CPU17, CPU150 = _c3["crivo-17m"]["common_subset"]["median_ms"], _c3["crivo-150m"]["common_subset"]["median_ms"]
 except (OSError, ValueError, KeyError):
     pass
@@ -450,22 +469,22 @@ fig.savefig(FIG / "fig_reader.png", dpi=200)
 plt.close(fig)
 
 # ------------------------------------------------------------------ Figure: A1 per benchmark (P - J-comp)
-A1 = json.load(open(EXP / "results_gpu3/analysis/a1_analysis.json"))   # analyze_a1.py --ref Jcomp
-assert A1["meta"]["ref"] == "Jcomp"
+A1 = json.load(open(EXP / "results_gpu5/analysis/a1_analysis.json"))   # revision 1: analyze_a1.py --ref Jfresh
+assert A1["meta"]["ref"] == "Jfresh"
 SHORT = {"HoVer claim verification": "HoVer", "Home appliance simulator": "Home appliance sim.",
          "New Yorker caption matching": "New Yorker captions", "PhishNChips phishing decisions": "PhishNChips",
          "BBH fixed-option tasks": "BBH (fixed options)", "RAGTruth response-level hallucination": "RAGTruth",
          "When2Call MCQ": "When2Call", "Habermas Machine": "Habermas"}
 rows = []
 for b in A1["pub15"]["per_benchmark"]:
-    d = b["d_skill"]["P-Jcomp"]
+    d = b["d_skill"]["P-Jfresh"]
     rows.append((SHORT.get(b["benchmark"], b["benchmark"]), d["diff"], d["boot_ci95"]))
 rows.sort(key=lambda t: -t[1])
 n_up = sum(v > 1e-9 for _, v, _ in rows)
 n_dn = sum(v < -1e-9 for _, v, _ in rows)
 s_up = sum(c[0] > 0 for _, _, c in rows)
 s_dn = sum(c[1] < 0 for _, _, c in rows)
-assert (len(rows), n_up, n_dn, s_up, s_dn) == (37, 22, 10, 8, 1), (len(rows), n_up, n_dn, s_up, s_dn)  # = VI-B text
+assert len(rows) == 37
 NS = "#9aa7b8"
 half = (len(rows) + 1) // 2
 fig, axs = plt.subplots(1, 2, figsize=(3.5, 2.1), sharex=True)
@@ -483,10 +502,10 @@ for ax_, part in zip(axs, (rows[:half], rows[half:])):
     ax_.tick_params(axis="x", labelsize=5.6)
     ax_.grid(True, axis="x", color=GRID, lw=0.5, zorder=0)
     ax_.spines["left"].set_visible(False)
-axs[0].set_xlim(-0.24, 0.42)
-axs[0].set_xticks([-0.2, 0, 0.2, 0.4])
-axs[0].set_xticklabels(["$-$0.2", "0", "0.2", "0.4"])
-fig.text(0.5, 0.012, "P $-$ J-comp, chance-corrected skill (95% paired bootstrap)", fontsize=6.2,
+axs[0].set_xlim(-0.24, 0.36)
+axs[0].set_xticks([-0.2, 0, 0.2])
+axs[0].set_xticklabels(["$-$0.2", "0", "0.2"])
+fig.text(0.5, 0.012, "P $-$ J-fresh, chance-corrected skill (95% paired bootstrap)", fontsize=6.2,
          ha="center", va="bottom", color=INK)
 from matplotlib.patches import Patch
 fig.legend(handles=[Patch(color=CRIVO, label=f"P better ({s_up})"), Patch(color=BASE, label=f"joint better ({s_dn})"),
@@ -522,7 +541,7 @@ for k, p, name, off, ha in BASE_F:
                 ms=4, ls="none", zorder=4, label="baselines, permuted options" if k.startswith("nli") else None)
     ax.annotate(name, (p, f["value"]), xytext=off, textcoords="offset points", fontsize=5.6, color=INK2, ha=ha,
                 va="center" if off[1] >= 0 else "top", linespacing=1.1)
-pf = [s["flip_perm"] for s in SEEDS["P"]]
+pf = [s["flip_perm"] for s in SEEDS["P"] if s["flip_perm"] is not None]
 ax.scatter([32.0e6], [np.mean(pf)], s=20, marker="s", facecolor="white", edgecolor=CRIVO, lw=1.0, zorder=5,
            label="per-option reader P (32M),\n0 flips by construction")
 for (k, p), f in zip(CRIVO_P, fp):
@@ -549,10 +568,13 @@ plt.close(fig)
 # it only under \ifhaveCpuLat, so nothing appears in the PDF until then; a stale file is removed.
 import os
 G3 = Path(os.environ.get("GPU3_DIR", EXP / "results_gpu3"))
-try:
-    C3 = json.load(open(G3 / "e6cpu" / "summary.json"))
+try:   # same CPU source as Table 9: the 1,000-request run (results_gpu5r_cpu), else the GPU-3 run
+    C3 = json.load(open(EXP / "results_cpu" / "e6cpu_r2" / "summary.json"))
 except (OSError, ValueError):
-    C3 = None
+    try:
+        C3 = json.load(open(G3 / "e6cpu" / "summary.json"))
+    except (OSError, ValueError):
+        C3 = None
 
 
 def g3_median(summary, prefixes):

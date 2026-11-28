@@ -13,14 +13,13 @@ Inputs (read-only):
   s1arena/contamination.json             S1-Arena task classes (v2 family)
   results_cpu/prumo/*.json               Prumo on S1-Arena / BTZSC / E4 (CPU, full runs)
   results_gpu2/ev/<arm>_s<seed>/         A1/A2 grid, per-seed score files
-  results_gpu3/, results_gpu4/           compute-matched control and initialisation 2x2: score files, compare.json
 No number in the generated tables is typed by hand, except the static training facts in tab_models
 (layers/hidden, teacher, cost), which come from the model cards.
 """
 import json
 import math
-import os
 import re
+import os
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -34,14 +33,14 @@ D032 = json.load(open(REL / "di-index-v0.3.2-20261020.json"))
 METH = json.load(open(REL / "di-methodology-20261020.json"))
 AREAS = [a for a in METH["index"]["areas"] if a.get("weight")]
 NGROUPS = max(m["v03"]["rank_tie"] for m in D04["models"] if m.get("v03") and m["v03"].get("rank_tie"))
-S1 = json.load(open(EXP / "stats/gpu1/s1.json"))
-BT = json.load(open(EXP / "stats/gpu1/btzsc.json"))
+S1 = json.load(open(EXP / "stats/gpu1_r1/s1.json"))   # revision 1: unseen classes from the substring-fixed audit (exp/audit_r1)
+BT = json.load(open(EXP / "stats/gpu1_r1/btzsc.json"))
 E4 = json.load(open(EXP / "stats/gpu1/e4.json"))
 E6 = json.load(open(EXP / "stats/gpu1/e6.json"))
 BOARD = json.load(open(EXP / "stats/board_stats.json"))
 PUB = json.load(open(EXP / "btzsc/published.json"))
-S1C = json.load(open(EXP / "s1arena/contamination.json"))
-BTC = json.load(open(EXP / "btzsc/contamination.json"))
+S1C = json.load(open(EXP / "audit_r1/s1arena_contamination.json"))
+BTC = json.load(open(EXP / "audit_r1/btzsc_contamination.json"))
 CAL = json.load(open(EXP / "e5/out/calib.json"))
 
 MACROS = {}
@@ -262,6 +261,24 @@ S1SYS = [
     ("Ettin-32M reranker (untrained)", "reranker-32m-raw", 32e6, False),
     ("Uniform", "uniform", None, False),
 ]
+# revision 1 (GPU-5, blocks 3-5): same-interface comparators and best-case baselines, if their stats exist
+# (gpu5/tables5.py writes stats/gpu5/{s1,btzsc}.json in the paired_bootstrap format, with every system of GPU-1 too)
+G5S = EXP / "stats/gpu5"
+NEW_S1 = [("Bekko v0 17M$^{b}$", "bekko-17m", 16.9e6), ("Bekko v0 68M$^{b}$", "bekko-68m", 68.4e6),
+          ("Bekko v0 400M$^{b}$", "bekko-400m", 395.8e6), ("Dinah-1", "dinah-1", 149.6e6),
+          ("GLiClass-instruct base", "gliclass-instruct-base", 186.5e6), ("GLiClass-instruct large", "gliclass-instruct-large", 438.7e6),
+          ("ModernBERT-Large-Instruct", "mbi-large", 395.9e6), ("UniMC ALBERT (en)$^{a}$", "unimc-235m", 235e6),
+          ("DeBERTa-v3-large zs-v2, windows", "nli-deberta-v3-large-zs2-win", 435e6),
+          ("BART-large-MNLI, windows", "nli-bart-large-mnli-win", 407e6),
+          ("Gemma-3-1B-it (chat, 2 orders)", "chat-gemma-3-1b-k2", 1000e6),
+          ("Qwen3-0.6B (chat, 2 orders)", "chat-qwen3-0.6b-k2", 596e6)]
+if (G5S / "s1.json").exists():
+    S1 = json.load(open(G5S / "s1.json"))
+    _have = set(S1["item_mode"]["all"]["macro"]["own"])
+    _at = next(i for i, x in enumerate(S1SYS) if x[1] == "uniform")
+    S1SYS[_at:_at] = [(lab, key, p_, False) for lab, key, p_ in NEW_S1 if key in _have]
+if (G5S / "btzsc.json").exists():
+    BT = json.load(open(G5S / "btzsc.json"))
 REF = "nli-deberta-v3-large-zs2"
 
 
@@ -277,19 +294,21 @@ def pair(lst, a, b):
     return None
 
 
-lines = ["\\begin{tabular}{@{}lrllrll@{}}", "\\toprule",
+_NG = S1["item_mode"]["n_groups"]   # revision 1 (R5.4): unseen first, counts from the data
+lines = ["\\begin{tabular}{@{}lrlrlll@{}}", "\\toprule",
          " & & \\multicolumn{3}{c}{Task-mean accuracy} & \\multicolumn{2}{c}{$\\Delta$ vs DeBERTa zs-v2 [task CI]} \\\\",
          "\\cmidrule(lr){3-5}\\cmidrule(l){6-7}",
-         "System & Params & All (209) [item CI] & Unseen (145) [item CI] & Seen (64) & All tasks & Unseen tasks \\\\", "\\midrule"]
+         f"System & Params & Unseen ({_NG['unseen']}) [item CI] & Seen ({_NG['seen']}) & All ({_NG['all']}) [item CI] & Unseen tasks & All tasks \\\\", "\\midrule"]
 for i, (lab, key, p, ours) in enumerate(S1SYS):
     if lab == "DeBERTa-v3-large zs-v2":
         lines.append("\\midrule")
     cells = [f"\\textbf{{{lab}}}" if ours else lab, params(p)]
-    for sub in ("all", "unseen"):
-        o = S1["item_mode"][sub]["macro"]["own"][key]
-        cells.append(f"{o['value']:.3f} {ci(o['ci95'])}")
+    o = S1["item_mode"]["unseen"]["macro"]["own"][key]
+    cells.append(f"{o['value']:.3f} {ci(o['ci95'])}")
     cells.append(f"{S1['item_mode']['seen']['macro']['own'][key]['value']:.3f}")
-    for sub in ("all", "unseen"):
+    o = S1["item_mode"]["all"]["macro"]["own"][key]
+    cells.append(f"{o['value']:.3f} {ci(o['ci95'])}")
+    for sub in ("unseen", "all"):
         if key == REF or not ours:
             cells.append("--")
             continue
@@ -400,6 +419,41 @@ BTBASE = [("Qwen3-0.6B (letter)", "letter-qwen3-0.6b", 596e6), ("Gemma-3-1B-it (
           ("Ettin-32M reranker (untrained)", "reranker-32m-raw", 32e6)]
 BTSUP = [("DeBERTa-v3-large zs-v2$^\\S$", "nli-deberta-v3-large-zs2", 435e6),
          ("ModernBERT-large zs-v2$^\\S$", "nli-modernbert-large-zs2", 395e6)]
+# revision 1: paired item-bootstrap differences between same-size systems (stats/gpu5, paired_bootstrap format)
+def _pair(D, sub, a, b):
+    for x in D["item_mode"][sub]["macro"]["pairs"]:
+        if x["a"] == a and x["b"] == b:
+            return x["diff"], x["ci95"]
+        if x["a"] == b and x["b"] == a:
+            return -x["diff"], [-x["ci95"][1], -x["ci95"][0]]
+    return None
+
+
+CMPP = [("crivo-17m", "bekko-17m", "BekkoSeventeen"), ("crivo-68m", "bekko-68m", "BekkoSixtyEight"),
+        ("crivo-400m", "bekko-400m", "BekkoFourHundred"), ("crivo-150m", "dinah-1", "DinahOne"),
+        ("crivo-400m", "gliclass-instruct-large", "GliLarge"), ("crivo-400m", "mbi-large", "MbiLarge"),
+        ("crivo-150m", "unimc-235m", "UniMC"),
+        ("nli-deberta-v3-large-zs2-win", "nli-deberta-v3-large-zs2", "WinDeberta"),
+        ("nli-bart-large-mnli-win", "nli-bart-large-mnli", "WinBart"), ("chat-gemma-3-1b-k2", "letter-gemma-3-1b", "ChatGemma"),
+        ("chat-qwen3-0.6b-k2", "letter-qwen3-0.6b", "ChatQwen"), ("crivo-17m", "chat-qwen3-0.6b-k2", "QwenChatSeventeen"),
+        ("crivo-32m", "chat-qwen3-0.6b-k2", "QwenChatThirtyTwo")]
+for D_, subs_, tag in ((S1, ("unseen", "all"), "SOne"), (BT, ("unseen4", "all22"), "BT")):
+    for sub_ in subs_:
+        su = "U" if sub_.startswith("unseen") else ""
+        for a_, b_, nm in CMPP:
+            r_ = _pair(D_, sub_, a_, b_)
+            if r_:
+                mac(f"Cmp{tag}{su}{nm}", f"{r_[0]:+.3f}"); mac(f"Cmp{tag}{su}{nm}ci", f"[{r_[1][0]:+.3f}, {r_[1][1]:+.3f}]")
+        for k_ in ("bekko-400m", "bekko-68m", "bekko-17m", "dinah-1", "chat-gemma-3-1b-k2", "nli-deberta-v3-large-zs2-win", "chat-qwen3-0.6b-k2"):
+            if k_ in D_["item_mode"][sub_]["macro"]["own"]:
+                nmk = "".join(w.capitalize() for w in k_.replace("400m", "FourHundred").replace("68m", "SixtyEight")
+                              .replace("17m", "Seventeen").replace("dinah-1", "dinahOne").replace("3-1b-k2", "").replace("3-0.6b-k2", "").replace("-v3-large-zs2-win", "Win").split("-"))
+                mac(f"Val{tag}{su}{nmk}", f"{D_['item_mode'][sub_]['macro']['own'][k_]['value']:.3f}")
+
+
+if (G5S / "btzsc.json").exists():   # revision 1: GPU-5 comparators join the zero-shot baselines block
+    _hb = set(BT["item_mode"]["unseen4"]["macro"]["own"])
+    BTBASE += [(lab, key, p_) for lab, key, p_ in NEW_S1 if key in _hb]
 U4 = BT["unseen4"]
 PUBSEL = ["e5-mistral-7b-instruct", "Qwen3-Reranker-8B", "Qwen3-Embedding-8B", "gte-reranker-modernbert-base",
           "e5-base-v2", "Qwen3-Reranker-0.6B", "bart-large-mnli", "Qwen3-4B", "deberta-v3-large-nli",
@@ -416,7 +470,7 @@ lines = ["\\begin{tabular}{@{}lrlll@{}}", "\\toprule",
 for lab, key, p in BTSYS:
     lines.append(" & ".join([f"\\textbf{{{lab}}}", params(p), f"{btv(key, 'unseen4')['value']:.3f} {ci(btv(key, 'unseen4')['ci95'])}",
                              f"{btv(key, 'seen18')['value']:.3f}", f"{btv(key, 'all22')['value']:.3f}"]) + " \\\\")
-lines += ["\\midrule", "\\multicolumn{5}{@{}l}{\\textit{Zero-shot baselines run by us (same adapter)}} \\\\"]
+lines += ["\\midrule", "\\multicolumn{5}{@{}l}{\\textit{Baselines run by us (same request files)}} \\\\"]
 for lab, key, p in BTBASE:
     lines.append(" & ".join([lab, params(p), f"{btv(key, 'unseen4')['value']:.3f} {ci(btv(key, 'unseen4')['ci95'])}",
                              f"{btv(key, 'seen18')['value']:.3f}", f"{btv(key, 'all22')['value']:.3f}"]) + " \\\\")
@@ -476,18 +530,44 @@ E4SYS = [("Crivo-17M", "crivo-17m"), ("Crivo-32M", "crivo-32m"), ("Crivo-68M", "
          ("Crivo-150M", "crivo-150m"), ("Crivo-400M", "crivo-400m"), ("Crivo-1B", "crivo-1b"),
          ("DeBERTa-v3-large zs-v2", "nli-deberta-v3-large-zs2"), ("Qwen3-0.6B (letter)", "letter-qwen3-0.6b"),
          ("Gemma-3-1B-it (letter)", "letter-gemma-3-1b"), ("Ettin-32M (untrained)", "reranker-32m-raw")]
-lines = ["\\begin{tabular}{@{}lllll@{}}", "\\toprule",
-         "System & Permutation & Reversed & Yes/no swap & Unsupp. \\\\", "\\midrule"]
+CHF = json.load(open(EXP / "e4/chance_flips.json"))   # revision 1 (R5.6): flip rate of a same-accuracy guesser
+lines = ["\\begin{tabular}{@{}llllll@{}}", "\\toprule",
+         "System & Permutation & Same-acc. guess & Reversed & Yes/no swap & Unsupp. \\\\", "\\midrule"]
 for lab, key in E4SYS:
     s = E4["systems"][key]
     fp = s["flip_perm_mean"]
     uns = s["errors"]["orig"]["unsupported"]
     lines.append(" & ".join([f"\\textbf{{{lab}}}" if key.startswith("crivo") else lab,
-                             f"{fp['value']:.3f} {ci(fp['ci95'])}", f"{s['rev']['flip_rate']['value']:.3f}",
+                             f"{fp['value']:.3f} {ci(fp['ci95'])}", f"{CHF[key]['flip_expected_same_accuracy']:.3f}",
+                             f"{s['rev']['flip_rate']['value']:.3f}",
                              f"{s['yn']['flip_rate']['value']:.3f}", str(uns)]) + " \\\\")
     if key == "crivo-1b":
         lines.append("\\midrule")
-lines.append("Prumo (rules) & 0.000 & 0.000 & 0.000 & 0 \\\\")
+lines.append("Prumo (rules) & 0.000 & -- & 0.000 & 0.000 & 0 \\\\")
+_cr = [k for _, k in E4SYS if k.startswith("crivo")]
+mac("FlipRatioMin", f"{min(CHF[k]['ratio'] for k in _cr):.2f}")
+mac("FlipRatioMax", f"{max(CHF[k]['ratio'] for k in _cr):.2f}")
+# revision 1 (R4.5, R1.5): requests DeBERTa reads whole (512 tokens), stats/fit512.py on the tokenizer census
+F512 = json.load(open(EXP / "stats/fit512.json"))
+mac("FitReq", f"{F512['requests_fit']:,}"); mac("FitReqShare", f"{100 * F512['requests_fit'] / F512['requests']:.0f}")
+mac("FitTruncShare", f"{100 - 100 * F512['requests_fit'] / F512['requests']:.0f}")
+mac("FitNTasksU", str(F512["unseen"]["tasks"]))
+for key, lab in (("crivo-17m", "Seventeen"), ("crivo-68m", "SixtyEight"), ("crivo-150m", "OneFifty")):
+    _r = F512["unseen"]["systems"][key]
+    mac(f"FitUD{lab}", f"{_r['diff']:+.3f}"); mac(f"FitUD{lab}ci", ci(_r["item_ci95"], sign=True)); mac(f"FitUD{lab}tci", ci(_r["task_ci95"], sign=True))
+# revision 1 (R4.6): averaging the joint models' probabilities over option orders (e4/order_avg.py, existing E4 outputs)
+OAV = json.load(open(EXP / "e4/order_avg.json"))
+_dacc = [OAV[k][f"acc_{x}"] - OAV[k]["acc_k1"] for k in _cr for x in ("k2", "k4")]
+mac("OavAccDeltaMin", f"{min(_dacc):+.3f}"); mac("OavAccDeltaMax", f"{max(_dacc):+.3f}")
+mac("OavFlipOneMin", f"{100 * min(OAV[k]['flip_k1'] for k in _cr):.0f}"); mac("OavFlipOneMax", f"{100 * max(OAV[k]['flip_k1'] for k in _cr):.0f}")
+mac("OavFlipTwoMin", f"{100 * min(OAV[k]['flip_k2'] for k in _cr):.0f}"); mac("OavFlipTwoMax", f"{100 * max(OAV[k]['flip_k2'] for k in _cr):.0f}")
+mac("OavN", f"{OAV['crivo-17m']['questions']:,}")
+mac("FlipRatioQwen", f"{CHF['letter-qwen3-0.6b']['ratio']:.2f}")
+mac("FlipRatioGemma", f"{CHF['letter-gemma-3-1b']['ratio']:.2f}")
+mac("FlipRevMin", f"{min(E4['systems'][k]['rev']['flip_rate']['value'] for k in _cr):.3f}")
+mac("FlipRevMax", f"{max(E4['systems'][k]['rev']['flip_rate']['value'] for k in _cr):.3f}")
+mac("FlipPermMin", f"{min(E4['systems'][k]['flip_perm_mean']['value'] for k in _cr):.3f}")
+mac("FlipPermMax", f"{max(E4['systems'][k]['flip_perm_mean']['value'] for k in _cr):.3f}")
 lines += ["\\bottomrule", "\\end{tabular}"]
 write("tab_flips.tex", "\n".join(lines) + "\n")
 pf = json.load(open(EXP / "results_cpu/prumo/flips.json"))
@@ -505,12 +585,12 @@ CALSYS = [("Crivo-17M", "crivo-17m", "c17m"), ("Crivo-32M", "crivo-32m", "c32v2"
           ("Gemma-3-1B-it", "letter-gemma-3-1b", None), ("Uniform", "uniform", None)]
 ENG = {"c17m": "crivo-17m", "c32v2": "crivo-32m-v2", "c68m": "crivo-68m", "c150v2": "crivo-150m-v2",
        "c400m": "crivo-400m", "c1b": "crivo-1b"}
-lines = ["\\begin{tabular}{@{}lrrrrrrr@{}}", "\\toprule",
-         " & Board & \\multicolumn{3}{c}{S1-Arena} & \\multicolumn{3}{c}{BTZSC} \\\\",
-         "\\cmidrule(lr){3-5}\\cmidrule(l){6-8}",
-         " & & \\multicolumn{2}{c}{all 209} & unseen & all-22 & \\multicolumn{2}{c}{unseen-4} \\\\",
-         "\\cmidrule(lr){3-4}\\cmidrule(lr){5-5}\\cmidrule(lr){6-6}\\cmidrule(l){7-8}",
-         "System & ECE & ECE & Brier & Brier & ECE & ECE & Brier \\\\", "\\midrule"]
+lines = ["\\begin{tabular}{@{}lrrrrrrrrrr@{}}", "\\toprule",
+         " & \\multicolumn{4}{c}{Public suite} & \\multicolumn{3}{c}{S1-Arena} & \\multicolumn{3}{c}{BTZSC} \\\\",
+         "\\cmidrule(lr){2-5}\\cmidrule(lr){6-8}\\cmidrule(l){9-11}",
+         " & Board & \\multicolumn{3}{c}{ours, 35 benchmarks} & \\multicolumn{2}{c}{all 209} & unseen & all-22 & \\multicolumn{2}{c}{unseen-4} \\\\",
+         "\\cmidrule(lr){2-2}\\cmidrule(lr){3-5}\\cmidrule(lr){6-7}\\cmidrule(lr){8-8}\\cmidrule(lr){9-9}\\cmidrule(l){10-11}",
+         "System & ECE & ECE & Brier & AURC & ECE & Brier & Brier & ECE & ECE & Brier \\\\", "\\midrule"]
 for lab, key, ck in CALSYS:
     board = model(ENG[ck])["calibration"]["ece"] if ck else None
     s_e = S1["item_mode"]["all"]["ece10"]["own"][key]["value"]
@@ -522,12 +602,19 @@ for lab, key, ck in CALSYS:
         b_bu = BT["item_mode"]["unseen4"]["brier"]["own"][key]["value"]
     else:
         b_e = b_eu = b_bu = None
-    lines.append(" & ".join([f"\\textbf{{{lab}}}" if key.startswith("crivo") else lab, fmt(board, 3), fmt(s_e, 3),
+    pub = CAL["overall"][ck]["bench"] if ck else {}
+    lines.append(" & ".join([f"\\textbf{{{lab}}}" if key.startswith("crivo") else lab, fmt(board, 3),
+                             fmt(pub.get("ece10"), 3), fmt(pub.get("brier"), 3), fmt(pub.get("aurc"), 3), fmt(s_e, 3),
                              fmt(s_b, 3), fmt(s_bu, 3), fmt(b_e, 3), fmt(b_eu, 3), fmt(b_bu, 3)]) + " \\\\")
     if key == "crivo-1b":
         lines.append("\\midrule")
+        _p = CAL["overall"]["prumo"]["bench"]   # revision 1 (R3.2): Prumo's board ECE and public-suite calibration
+        lines.append(" & ".join(["Prumo (rules)", fmt(model("prumo")["calibration"]["ece"], 3), fmt(_p["ece10"], 3),
+                                 fmt(_p["brier"], 3), fmt(_p["aurc"], 3)] + ["--"] * 6) + " \\\\")
 lines += ["\\bottomrule", "\\end{tabular}"]
 write("tab_calib.tex", "\n".join(lines) + "\n")
+mac("PubEceTenSeventeen", f"{CAL['overall']['c17m']['bench']['ece10']:.3f}")
+mac("PubEceTenOneB", f"{CAL['overall']['c1b']['bench']['ece10']:.3f}")
 _cr = ["crivo-17m", "crivo-32m", "crivo-68m", "crivo-150m", "crivo-400m", "crivo-1b"]
 _bs = ["nli-deberta-v3-large-zs2", "nli-modernbert-large-zs2", "letter-qwen3-0.6b", "letter-gemma-3-1b", "reranker-32m-raw"]
 _u4 = BT["item_mode"]["unseen4"]["ece10"]["own"]
@@ -565,7 +652,10 @@ def _load(path):
 
 
 E6G3 = _load(G3 / "e6gpu" / "summary.json")
-E6C3 = _load(G3 / "e6cpu" / "summary.json")
+# revision 1 (Fable review, R4.10/R5.6): the per-system CPU columns come from the GPU-5r CPU run, all 1,000 lat1000
+# requests on one machine (AMD EPYC 7B12, 16 threads; common subset = requests every system answered); the GPU-3 run
+# (first 80 requests, EPYC 7J13) is kept as a fallback only
+E6C3 = _load(EXP / "results_cpu" / "e6cpu_r2" / "summary.json") or _load(G3 / "e6cpu" / "summary.json")
 
 
 def g3_pick(summary, prefixes):
@@ -669,10 +759,13 @@ if HAVE_CPU_LAT:   # every CPU macro below then comes from the GPU-3 same-subset
     _cp = g3_pick(E6C3, ["crivo-32m-per-option", "crivo-32m-v2-read-per-option", "P_s0"])
     _cr = g3_pick(E6C3, ["reranker-32m"])
     mac("CpuN", f"{_c17['n']}")
+    mac("CpuModel", next(iter(E6C3["systems"].values())).get("cpu_model", "").replace(" 64-Core Processor", ""))
+    mac("CpuNAll", "1,000")
     mac("CpuSkippedTotal", f"{sum(v.get('skipped_unsupported', 0) for v in E6C3['systems'].values())}")
     mac("CpuOneFifty", f"{_c150['median_ms']:.1f}")
     mac("CpuRerankerMedian", f"{_cr['median_ms']:.1f}")
     mac("CpuRerankerMean", thou(_cr['mean_ms']))
+    mac("CpuFoldOneB", f"{g3_pick(E6C3, ['crivo-1b'])['median_ms'] / _c17['median_ms']:.0f}")
 else:
     _c17 = CPU[('crivo-17m', 16)]
     _cd = CPU[('nli-deberta', 16)]
@@ -741,14 +834,36 @@ if HAVE_PRAW:
     SEEDS["Praw"] = [seed_metrics(d) for d in pr_dirs]
 if HAVE_JRAWCOMP:
     SEEDS["JrawComp"] = [seed_metrics(d) for d in jrc_dirs]
+# revision 1 (GPU-5, README 20): seeds 3-4 of the four 2x2 cells, J-fresh (3 seeds) and the 150M reader study
+G5 = EXP / "results_gpu5"; G5B = EXP / "results_gpu5b"
+for a_ in ("P", "Jcomp", "Praw", "JrawComp"):
+    for k_ in (3, 4):
+        d_ = G5 / "ev" / f"{a_}_s{k_}"
+        if (d_ / "pub15.score.json").exists() and a_ in SEEDS:
+            SEEDS[a_].append(seed_metrics(d_))
+HAVE_JFRESH = all((G5 / "ev" / f"Jfresh_s{k}" / "pub15.score.json").exists() for k in range(3))
+if HAVE_JFRESH:
+    SEEDS["Jfresh"] = [seed_metrics(G5 / "ev" / f"Jfresh_s{k}") for k in range(3)]
+    G5R = EXP / "results_gpu5r"   # GPU-5r (Fable review): J-fresh seeds 3-4; the recorded verdict uses seeds 0-2
+    SEEDS_JF3 = list(SEEDS["Jfresh"])
+    for k_ in (3, 4):
+        if (G5R / "ev" / f"Jfresh_s{k_}" / "pub15.score.json").exists():
+            SEEDS["Jfresh"].append(seed_metrics(G5R / "ev" / f"Jfresh_s{k_}"))
+A150 = [("J150", "J (150M)"), ("Jcomp150", "J-comp (150M)"), ("Jfresh150", "J-fresh (150M)"), ("P150", "P (150M)")]
+HAVE_150 = all((G5B / "ev" / f"{a}_s{k}" / "pub15.score.json").exists() for a, _ in A150 for k in range(3))
+if HAVE_150:
+    for a_, _ in A150:
+        SEEDS[a_] = [seed_metrics(G5B / "ev" / f"{a_}_s{k}") for k in range(3)]
 json.dump(SEEDS, open(OUT / "a1a2_seeds.json", "w"), indent=1)
-TAB_ARMS = ARMS[:2] + ([("Jcomp", "J-comp (compute matched to P)")] if HAVE_JCOMP else []) + ARMS[2:3] + \
+TAB_ARMS = ARMS[:2] + ([("Jcomp", "J-comp (compute matched to P)")] if HAVE_JCOMP else []) + \
+    ([("Jfresh", "J-fresh (P's steps, new rows)")] if HAVE_JFRESH else []) + ARMS[2:3] + \
     ([("JrawComp", "J-comp-raw (J-comp from raw encoder)")] if HAVE_JRAWCOMP else []) + \
     ([("Praw", "P-raw (P from raw encoder)" + ("" if len(pr_dirs) == 3 else "$^\\dagger$"))] if HAVE_PRAW else []) + \
-    ARMS[3:5] + [("Jraw", "J-raw (J from raw encoder)")]
+    []   # revision 1: the objective/initialisation arms of the joint reader (no Brier, no KD, J-raw) are in tab_a2 (Appendix D)
 
 
 def mean_sd(v):
+    v = [x for x in v if x is not None]
     n = len(v)
     mu = sum(v) / n
     sd = math.sqrt(sum((x - mu) ** 2 for x in v) / (n - 1))
@@ -758,6 +873,7 @@ def mean_sd(v):
 def welch(a, b):
     """Welch t 95% CI for mean(a) - mean(b)."""
     from scipy import stats as st
+    a = [x for x in a if x is not None]; b = [x for x in b if x is not None]   # revision 1: GPU-5 seeds without E4
     ma, sa = mean_sd(a)
     mb, sb = mean_sd(b)
     na, nb = len(a), len(b)
@@ -777,9 +893,9 @@ NM_ = {"pub15_skill": "Skill", "s1_acc": "SOne", "s1_unseen_acc": "SOneU", "btzs
 SHOW = ["pub15_skill", "s1_acc", "s1_unseen_acc", "btzsc_f1", "btzsc_unseen_f1", "s1_brier", "pub15_ece", "flip_perm"]
 lines = ["\\begin{tabular}{@{}l" + "r" * len(MET) + "@{}}", "\\toprule",
          "Arm & " + " & ".join(m[1] for m in MET) + " \\\\", "\\midrule",
-         f"\\multicolumn{{{len(MET) + 1}}}{{@{{}}l}}{{\\textit{{Mean $\\pm$ s.d. over 3 seeds}}}} \\\\"]
-for a, lab in TAB_ARMS:
-    cells = [lab]
+         f"\\multicolumn{{{len(MET) + 1}}}{{@{{}}l}}{{\\textit{{32M: mean $\\pm$ s.d. over seeds ($n$ in brackets)}}}} \\\\"]
+def arm_row(a, lab):
+    cells = [lab + f" [{len(SEEDS[a])}]"]
     for k, _, nd in MET:
         vv = [s[k] for s in SEEDS[a] if s[k] is not None]
         if not vv:   # not measured (GPU-4 runs: no E4)
@@ -790,7 +906,11 @@ for a, lab in TAB_ARMS:
             continue
         mu, sd = mean_sd(vv)
         cells.append(f"{mu:.{nd}f}$\\pm${sd:.{nd}f}" if k != "flip_perm" else f"{mu:.3f}$\\pm${sd:.3f}")
-    lines.append(" & ".join(cells) + " \\\\")
+    return " & ".join(cells) + " \\\\"
+
+
+for a, lab in TAB_ARMS:
+    lines.append(arm_row(a, lab))
 # Released Crivo-32M (full recipe, joint) on the same evaluation subsets: its GPU-1 S1/BTZSC outputs and its released
 # public-suite run restricted to the subset ids, official scorers (exp/a1a2/released_on_subsets.py). pub15 is on the
 # 12,833 of 13,358 requests present in the released run ("pub15c"; P on the same requests in the text macros).
@@ -812,7 +932,10 @@ if RS:
         mac(f"PMin{nm}", f"{min(pv):.3f}"); mac(f"PMax{nm}", f"{max(pv):.3f}")
     mac("RelSixtyEightPubc", f"{RS['models']['crivo-68m']['pub15c_skill']:.3f}")
     mac("PubcN", f"{RS['checks']['pub15_common_requests']:,}")
-lines += ["\\midrule", f"\\multicolumn{{{len(MET) + 1}}}{{@{{}}l}}{{\\textit{{Differences, Welch 95\\% CI over seeds (3 vs 3)}}}} \\\\"]
+if HAVE_150:
+    lines += ["\\midrule", f"\\multicolumn{{{len(MET) + 1}}}{{@{{}}l}}{{\\textit{{150M (Ettin 150M reranker): mean $\\pm$ s.d. over seeds}}}} \\\\"]
+    for a, lab in A150:
+        lines.append(arm_row(a, lab))
 CMP = ([("P", "Jcomp", "P $-$ J-comp (matched compute)")] if HAVE_JCOMP else []) + \
       [("P", "Jsteps", "P $-$ J-steps (matched steps)")] + \
       ([("Jcomp", "Jsteps", "J-comp $-$ J-steps")] if HAVE_JCOMP else []) + \
@@ -835,8 +958,127 @@ for a, b, lab in CMP:
                   "btzsc_unseen_f1": "BTU", "s1_brier": "SOneBrier", "pub15_ece": "Ece", "flip_perm": "Flip"}[k]
             mac(f"ATwo{a}{nm}", f"{d:+.3f}")
             mac(f"ATwo{a}{nm}ci", f"[{c[0]:+.3f}, {c[1]:+.3f}]")
-    if (a, b) in (("P", "Jcomp"), ("P", "Jsteps")):   # J-comp - J-steps and the A2 rows (all null) are in the text only
-        lines.append(" & ".join(cells) + " \\\\")
+
+
+# revision 1: contrast rows. Primary family (README 20.1a): P - J-comp, P - J-fresh (32M) and P150 - J-comp150 on pub15
+# skill, Holm-adjusted Welch p over the three; the other rows are descriptive (unadjusted intervals).
+def welch_p(a, b):
+    from scipy import stats as st
+    return st.ttest_ind(a, b, equal_var=False).pvalue
+
+
+def ci_cell(d, c):
+    sig = c[0] > 0 or c[1] < 0
+    return ("\\shortstack{" + ("\\textbf{" if sig else "") + f"{d:+.3f}" + ("}" if sig else "") +
+            f"\\\\{{\\tiny[{c[0]:+.3f}, {c[1]:+.3f}]}}}}")
+
+
+def crow(a, b, lab):
+    cells = [lab]
+    for k, _, nd in MET:
+        xa = [s_[k] for s_ in SEEDS[a] if s_[k] is not None]; xb = [s_[k] for s_ in SEEDS[b] if s_[k] is not None]
+        if len(xa) < 2 or len(xb) < 2:
+            cells.append("--")
+            continue
+        d, c = welch(xa, xb)
+        cells.append(ci_cell(d, c))
+    return " & ".join(cells) + " \\\\"
+
+
+PRIM = [("P", "Jcomp", "P $-$ J-comp"), ("P", "Jfresh", "P $-$ J-fresh"), ("P150", "Jcomp150", "P $-$ J-comp (150M)")]
+PRIM = [x for x in PRIM if x[0] in SEEDS and x[1] in SEEDS]
+_pv = sorted(((welch_p([s_["pub15_skill"] for s_ in SEEDS[a]], [s_["pub15_skill"] for s_ in SEEDS[b]]), a, b)
+              for a, b, _ in PRIM))
+HOLM, _prev = {}, 0.0
+for i_, (pv_, a_, b_) in enumerate(_pv):
+    _prev = max(_prev, min(1.0, pv_ * (len(_pv) - i_))); HOLM[(a_, b_)] = _prev
+lines += ["\\midrule", f"\\multicolumn{{{len(MET) + 1}}}{{@{{}}l}}{{\\textit{{Primary contrasts, Welch 95\\% CI over seeds; pub15 $p$ Holm-adjusted over the three}}}} \\\\"]
+for a, b, lab in PRIM:
+    hp = HOLM[(a, b)]
+    lines.append(crow(a, b, lab + (f" ($p_H$\\,{'$<$' if hp < 0.001 else '='}\\,{max(hp, 0.001):.3f})" if hp >= 0.001 else " ($p_H<$\\,0.001)")))
+SEC = [("P", "Jsteps", "P $-$ J-steps"), ("Jfresh", "Jcomp", "J-fresh $-$ J-comp"), ("P150", "Jfresh150", "P $-$ J-fresh (150M)"),
+       ("P150", "J150", "P $-$ J (150M)")]
+lines += ["\\midrule", f"\\multicolumn{{{len(MET) + 1}}}{{@{{}}l}}{{\\textit{{Secondary contrasts (descriptive)}}}} \\\\"]
+for a, b, lab in SEC:
+    if a in SEEDS and b in SEEDS:
+        lines.append(crow(a, b, lab))
+# macros for the text: AFresh* (P - J-fresh), FreshMinusComp*, AOneFifty* (P150 - J-comp150), AOneFiftyFresh*, Holm p
+_d, _c = welch([x["pub15_skill"] for x in SEEDS["P"]], [x["pub15_skill"] for x in SEEDS["J"]])   # P - J, fixed before the grid
+mac("PMinusJSkill", f"{_d:+.3f}")
+mac("PMinusJSkillci", f"[{_c[0]:+.3f}, {_c[1]:+.3f}]")
+for (a, b), pre in ((("P", "Jfresh"), "AFresh"), (("Jfresh", "Jcomp"), "FreshMinusComp"), (("P150", "Jcomp150"), "AOneFifty"),
+                    (("P150", "Jfresh150"), "AOneFiftyFresh"), (("P150", "J150"), "AOneFiftyJ"), (("Jcomp150", "J150"), "CompMinusJOneFifty")):
+    if a not in SEEDS or b not in SEEDS:
+        continue
+    for k, _, _ in MET:
+        xa = [s_[k] for s_ in SEEDS[a] if s_[k] is not None]; xb = [s_[k] for s_ in SEEDS[b] if s_[k] is not None]
+        if len(xa) < 2 or len(xb) < 2:
+            continue
+        d, c = welch(xa, xb)
+        mac(f"{pre}{NM_[k]}", f"{d:+.3f}"); mac(f"{pre}{NM_[k]}ci", f"[{c[0]:+.3f}, {c[1]:+.3f}]")
+        mac(f"{pre}{NM_[k]}Hi", f"{c[1]:+.3f}")
+if HAVE_JFRESH:   # the verdict recorded before the runs used J-fresh seeds 0-2
+    for k in ("pub15_skill", "s1_acc", "btzsc_f1", "s1_unseen_acc", "btzsc_unseen_f1"):
+        d_, c_ = welch([x[k] for x in SEEDS["P"]], [x[k] for x in SEEDS_JF3])
+        mac(f"AFreshThree{NM_[k]}", f"{d_:+.3f}"); mac(f"AFreshThree{NM_[k]}ci", f"[{c_[0]:+.3f}, {c_[1]:+.3f}]")
+    mac("NFresh", str(len(SEEDS["Jfresh"])))
+    _pv3 = welch_p([x["pub15_skill"] for x in SEEDS["P"]], [x["pub15_skill"] for x in SEEDS_JF3])
+for a_ in ("Jfresh", "J150", "Jcomp150", "Jfresh150", "P150"):
+    if a_ in SEEDS:
+        for k, _, _ in MET:
+            vv = [s_[k] for s_ in SEEDS[a_] if s_[k] is not None]
+            if vv:
+                mac(f"{a_.replace('150', 'OneFifty')}Mean{NM_[k]}", f"{sum(vv) / len(vv):.3f}")
+for (a, b), nm in ((("P", "Jcomp"), "HolmPJcomp"), (("P", "Jfresh"), "HolmPJfresh"), (("P150", "Jcomp150"), "HolmPOneFifty")):
+    if (a, b) in HOLM:
+        mac(nm, "$<$0.001" if HOLM[(a, b)] < 0.001 else f"{HOLM[(a, b)]:.2f}")
+mac("NSeedsFive", str(len(SEEDS["P"])))
+# revision 1: per-benchmark P - J-fresh on pub15 (a1a2/analyze_a1.py --ref Jfresh -> results_gpu5/analysis)
+_af = EXP / "results_gpu5/analysis/a1_analysis.json"
+if _af.exists():
+    import statistics as _stt
+    _r = [b["d_skill"]["P-Jfresh"] for b in json.load(open(_af))["pub15"]["per_benchmark"]]
+    mac("FbUp", str(sum(x["diff"] > 1e-9 for x in _r))); mac("FbDown", str(sum(x["diff"] < -1e-9 for x in _r)))
+    mac("FbSigUp", str(sum(x["boot_ci95"][0] > 0 for x in _r))); mac("FbSigDown", str(sum(x["boot_ci95"][1] < 0 for x in _r)))
+    mac("FbMedian", f"{_stt.median(x['diff'] for x in _r):+.3f}")
+# revision 1 (R4.10): batched throughput of the two 32M readers on the 1,000 latency requests (GPU-5 tp/), both passes
+_tp = {}
+for nm_ in ("joint", "peropt"):
+    f_ = G5 / "tp" / f"{nm_}.json"
+    if f_.exists():
+        rr = json.load(open(f_))["runs"]
+        _tp[nm_] = {b: sum(r["req_per_s"] for r in rr if r["batch"] == b) / sum(1 for r in rr if r["batch"] == b) for b in (1, 128)}
+if len(_tp) == 2:
+    mac("TpJointOne", f"{_tp['joint'][1]:.0f}"); mac("TpJointBig", f"{_tp['joint'][128]:.0f}")
+    mac("TpPerOne", f"{_tp['peropt'][1]:.0f}"); mac("TpPerBig", f"{_tp['peropt'][128]:.0f}")
+    mac("TpRatioBig", f"{_tp['joint'][128] / _tp['peropt'][128]:.1f}"); mac("TpRatioOne", f"{_tp['joint'][1] / _tp['peropt'][1]:.1f}")
+for nm_, key_ in (("BekkoFourHundred", "bekko-400m"), ("DinahOne", "dinah-1")):
+    f_ = G5 / "e6" / f"{key_}.gpu.json"
+    if f_.exists():
+        mac(f"GpuMed{nm_}", f"{json.load(open(f_))['median_ms']:.1f}")
+# cross-box sensitivity (README 20.1a): P - J-comp on the GPU-5 seeds only (s3, s4 of both arms)
+if len(SEEDS["P"]) == 5 and len(SEEDS["Jcomp"]) == 5:
+    d_, c_ = welch([x["pub15_skill"] for x in SEEDS["P"][3:]], [x["pub15_skill"] for x in SEEDS["Jcomp"][3:]])
+    mac("SensPJcompSkill", f"{d_:+.3f}"); mac("SensPJcompSkillci", f"[{c_[0]:+.3f}, {c_[1]:+.3f}]")
+    if "Jfresh" in SEEDS:   # J-fresh ran entirely in GPU-5: compare with the GPU-5 seeds of P and J-comp only
+        d_, c_ = welch([x["pub15_skill"] for x in SEEDS["P"][3:]], [x["pub15_skill"] for x in SEEDS["Jfresh"]])
+        mac("SensPJfreshSkill", f"{d_:+.3f}"); mac("SensPJfreshSkillci", f"[{c_[0]:+.3f}, {c_[1]:+.3f}]")
+        d_, c_ = welch([x["pub15_skill"] for x in SEEDS["Jfresh"]], [x["pub15_skill"] for x in SEEDS["Jcomp"][3:]])
+        mac("SensFreshCompSkill", f"{d_:+.3f}"); mac("SensFreshCompSkillci", f"[{c_[0]:+.3f}, {c_[1]:+.3f}]")
+# revision 1 (R4.5): Gemma-3-1B-it chat readout with four cyclic orders on S1-60, and its GPU latency (two orders)
+_gk4 = G5 / "inf" / "s1_60" / "chat-gemma-3-1b-k4.score.json"
+if _gk4.exists():
+    mac("GemmaKFourSOneSixty", f"{json.load(open(_gk4))['summary']['accuracy']:.3f}")
+_gl = G5 / "e6" / "chat-gemma-3-1b-k2.gpu.json"
+if _gl.exists():
+    _g = json.load(open(_gl)); mac("GemmaChatMed", f"{_g['median_ms']:.1f}"); mac("GemmaChatUnsup", str(_g["unsupported"]))
+# revision 1 (R1.5, R5.1): unanswered BTZSC questions per comparator (tables5.json)
+_t5 = EXP / "stats/gpu5/tables5.json"
+if _t5.exists():
+    _T5 = json.load(open(_t5))["btzsc"]
+    for k_, nm_ in (("gliclass-instruct-large", "GliLarge"), ("gliclass-instruct-base", "GliBase"), ("mbi-large", "Mbi"), ("dinah-1", "Dinah")):
+        if k_ in _T5:
+            mac(f"BTUnans{nm_}", f"{_T5[k_]['unanswered_questions']:,}")
 
 
 def welch4(a, b, c, d):
@@ -890,11 +1132,20 @@ if HAVE_2X2:
     _c4 = _load(G4 / "compare.json") or {}
     _tr4 = _c4.get("training_runs", {})
     TT["OomGpuFour"] = f"{sum(v.get('oom_skips', 0) for v in _tr4.values())}"
-    TT["TwoTwoN"] = "3"
+    TT["TwoTwoN"] = str(min(len(SEEDS[x]) for x in ("P", "Praw", "Jcomp", "JrawComp")))
 for k, v in TT.items():
     mac(k, v)
 lines += ["\\bottomrule", "\\end{tabular}"]
 write("tab_ablation.tex", "\n".join(lines) + "\n")
+# revision 1: objective and initialisation of the joint reader (A2), Appendix D: arm means and differences to J
+_a2 = ["\\begin{tabular}{@{}l" + "r" * len(MET) + "@{}}", "\\toprule", "Arm & " + " & ".join(m[1] for m in MET) + " \\\\", "\\midrule"]
+for a_, lab_ in [("J", "J (released reader)")] + ARMS[3:5] + [("Jraw", "J-raw (J from raw encoder)")]:
+    _a2.append(arm_row(a_, lab_))
+_a2 += ["\\midrule", f"\\multicolumn{{{len(MET) + 1}}}{{@{{}}l}}{{\\textit{{Differences to J, Welch 95\\% CI over seeds}}}} \\\\"]
+for a_, lab_ in (("JnoBrier", "no Brier $-$ J"), ("JnoKD", "no KD $-$ J"), ("Jraw", "raw init $-$ J")):
+    _a2.append(crow(a_, "J", lab_))
+_a2 += ["\\bottomrule", "\\end{tabular}"]
+write("tab_a2.tex", "\n".join(_a2) + "\n")
 for a, _ in ARMS:
     mu, _ = mean_sd([s["pub15_skill"] for s in SEEDS[a]])
     mac(f"ASkill{a}", f"{mu:.3f}")
@@ -971,18 +1222,19 @@ if HAVE_JCOMP:
         PEND[f"JcompMinusJsteps{NM[k]}ci"] = f"[{c[0]:+.3f}, {c[1]:+.3f}]"
 if HAVE_PRAW:   # reranker-initialisation gain at J's budget (descriptive; the 3-seed 2x2 contrasts are the \C* macros)
     PEND["InitGainJ"] = f"{mean_sd([x['pub15_skill'] for x in SEEDS['J']])[0] - mean_sd([x['pub15_skill'] for x in SEEDS['Jraw']])[0]:.3f}"
-ptxt = ["% generated by paper_artifacts/make_tables.py -- GPU-3 switches and numbers"]
+ptxt = ["% generated by tables/make_tables.py"]
 for sw, on in PSW.items():
-    ptxt.append(f"\\newif\\ifhave{sw} \\have{sw}{'true' if on else 'false'}")
+    pass   # revision 1: every result is in; no switches or placeholders are emitted
     # \when<sw>{text}: the text when the result exists; otherwise a \pending marker (nothing in final mode)
-    ptxt.append(f"\\newcommand{{\\when{sw}}}[1]{{\\ifhave{sw}#1\\else\\pending{{#1}}\\fi}}")
+    assert on, f"missing result: {sw}"
 for k, v in PEND.items():
-    ptxt.append(f"\\newcommand{{\\{k}}}{{{v if v is not None else chr(92) + 'pendingval'}}}")
+    assert v is not None, f"missing value: {k}"
+    ptxt.append(f"\\newcommand{{\\{k}}}{{{v}}}")
 write("pending.tex", "\n".join(ptxt) + "\n")
 print("GPU-3 switches:", PSW)
 
 # ===================================================================== v1 vs v2 (selection) and per-benchmark (appendix)
-PANELS = {  # internal panels (model cards) -- not board numbers
+PANELS = {  # internal panels (model cards; facts.md section 4) -- not board numbers
     "150M v1": (0.459, 0.150), "150M v2": (0.556, 0.224), "32M v1": (0.390, 0.019), "32M v2": (0.453, 0.126)}
 cols = [("150M v1", model("crivo-150m", D032), "0.3.2"), ("150M v2", model("crivo-150m-v2"), "0.4"),
         ("32M v1", model("crivo-32m", D032), "0.3.2"), ("32M v2", model("crivo-32m-v2"), "0.4")]
@@ -1042,6 +1294,157 @@ mac("RPrumoTransfer", f"{corr([t[0] for t in pp], [t[1] for t in pp]):.2f}")
 mac("NPrumoTransfer", len(pp))
 
 # ===================================================================== macros file
+
+# ===================================================================== revision 1 (R1.9b): related training sources of unseen sets
+S1S = json.load(open(EXP / "stats/gpu1_r1_strict/s1.json"))
+_S1CS = json.load(open(EXP / "audit_r1/s1arena_contamination_strict.json"))
+from collections import defaultdict  # noqa: E402
+_dom = defaultdict(lambda: [0, 0])
+for t, v in _S1CS.items():
+    c = v["class"] if isinstance(v, dict) else v
+    if c in ("unseen", "seen-related-type"):
+        _dom[t.split("/")[0]][0] += 1
+        _dom[t.split("/")[0]][1] += c == "seen-related-type"
+lines = ["\\begin{tabular}{@{}llr@{}}", "\\toprule", "Unseen set & Related training sources & Rows \\\\", "\\midrule"]
+for ds in ("appreviews", "empathetic", "trueteacher", "capsotu"):
+    rel = BTC[ds]["v2"].get("related") or {}
+    src = ", ".join(f"\\texttt{{{esc(k)}}}" for k in rel) if rel else "none"
+    lines.append(f"BTZSC {ds} & {src} & {thou(sum(rel.values())) if rel else '0'} \\\\")
+lines.append("\\midrule")
+lines.append("\\multicolumn{3}{@{}l}{S1-Arena: unseen tasks with a seen task of the same type (domain/type)} \\\\")
+for d in sorted(_dom):
+    n, r = _dom[d]
+    lines.append(f"\\quad {esc(d)} & {r} of {n} tasks & -- \\\\")
+_tot = sum(v[0] for v in _dom.values()); _rel = sum(v[1] for v in _dom.values())
+lines.append(f"\\quad all & {_rel} of {_tot} tasks & -- \\\\")
+lines += ["\\bottomrule", "\\end{tabular}"]
+write("tab_related.tex", "\n".join(lines) + "\n")
+mac("SOneNStrict", _tot - _rel)
+_S17 = json.load(open(EXP / "stats/gpu1_r1_17m/s1.json"))["item_mode"]   # R1.9d: 17M unseen counting its teacher's data
+mac("SOneNUnseenSeventeen", _S17["n_groups"]["unseen"])
+_p17 = [x for x in _S17["unseen"]["macro"]["pairs"] if x["a"] == "crivo-17m" and x["b"] == "nli-deberta-v3-large-zs2"][0]
+mac("SOneTeacherDSeventeen", fmt(_p17["diff"], 3, sign=True))
+mac("SOneTeacherDSeventeenci", f"[{fmt(_p17['ci95'][0], 3, sign=True)}, {fmt(_p17['ci95'][1], 3, sign=True)}]")
+for lab, key in (("Seventeen", "crivo-17m"), ("OneB", "crivo-1b")):
+    mac(f"SOneSeen{lab}", f"{S1['item_mode']['seen']['macro']['own'][key]['value']:.3f}")
+    mac(f"SOneUnseen{lab}", f"{S1['item_mode']['unseen']['macro']['own'][key]['value']:.3f}")
+mac("SOneNRelated", _rel)
+for lab, key in (("SixtyEight", "crivo-68m"), ("OneFifty", "crivo-150m"), ("Seventeen", "crivo-17m")):
+    _p = [x for x in S1S["item_mode"]["unseen"]["macro"]["pairs"] if x["a"] == key and x["b"] == "nli-deberta-v3-large-zs2"][0]
+    mac(f"SOneStrictD{lab}", f"{_p['diff']:+.3f}")
+    mac(f"SOneStrictD{lab}ci", f"[{_p['ci95'][0]:+.3f}, {_p['ci95'][1]:+.3f}]")
+
+# revision 1 (R5.4): seen sets with the overlapping items removed (stats/decontam.py)
+DEC = json.load(open(EXP / "stats/gpu1_r1/decontam.json"))
+mac("DecHitsSOne", f"{DEC['s1']['hit_items_in_seen']:,}")
+mac("DecHitsBT", f"{DEC['btzsc']['hit_items_in_seen']:,}")
+_dmax = max(abs(v["seen_full"] - v["seen_decontam"]) for b in ("s1", "btzsc") for v in DEC[b].values() if isinstance(v, dict))
+mac("DecMaxChange", f"{_dmax:.3f}")
+
+# revision 1 (R1.8): Crivo-150M v1 on BTZSC, on the datasets unseen for its own training data
+_v1u = [d for d, v in BTC.items() if v["150Mv1"]["class"].startswith("unseen")]
+_v1 = json.load(open(EXP / "results_gpu/btzsc/crivo-150m-v1.score.json"))["by_dataset"]
+_PUB = json.load(open(EXP / "btzsc/published.json"))
+def _pf(v):
+    return sum(v["by_dataset"][d] for d in _v1u) / len(_v1u)
+def _pp(v):
+    x = str(v.get("params", ""))
+    return float(x[:-1]) * (1e9 if x.endswith("B") else 1e6) if x[-1:] in "BM" and x[:-1].replace(".", "").isdigit() else None
+_sub1b = sorted(((_pf(v), m, v["params"]) for m, v in _PUB.items() if (_pp(v) or 9e9) < 1e9), reverse=True)
+mac("BTVoneNUnseen", len(_v1u))
+mac("BTVoneUnseen", f"{sum(_v1[d]['macro_f1'] for d in _v1u) / len(_v1u):.3f}")
+mac("BTVoneBestSubOneB", f"{_sub1b[0][0]:.3f}")
+mac("BTVoneBestSubOneBName", esc(_sub1b[0][1]))
+mac("BTVoneBestSubOneBParams", _sub1b[0][2])
+
+# revision 1 (R5 minor 2): published compact encoders above Crivo-68M/150M on unseen-4 (unpaired)
+_u4 = [d for d, v in BTC.items() if v["v2"]["class"] == "unseen"]
+for lab, m in (("GteRr", "gte-reranker-modernbert-base"), ("EFive", "e5-base-v2")):
+    mac(f"BTPub{lab}", f"{sum(_PUB[m]['by_dataset'][d] for d in _u4) / len(_u4):.3f}")
+    mac(f"BTPub{lab}Params", _PUB[m]["params"])
+
+# revision 1 (R5.5): v1 against the released 150M on calibration and BTZSC
+mac("EceOneFiftyVOne", f"{CAL['overall']['c150v1']['bench']['ece15']:.3f}")
+mac("EceOneFiftyVTwo", f"{CAL['overall']['c150v2']['bench']['ece15']:.3f}")
+_b22 = BT["score_mode"]["all22"]["macro_f1"]["own"]
+mac("BTAllOneFiftyVOne", f"{_b22['crivo-150m-v1']['value']:.3f}")
+mac("BTAllOneFiftyVTwo", f"{_b22['crivo-150m']['value']:.3f}")
+
+# revision 1 (R4.7): temperature scaling on unseen S1-Arena tasks (e5/temp_scale_s1.py)
+TSC = json.load(open(EXP / "e5/out/temp_scale_s1.json"))
+_cr = ["crivo-17m", "crivo-32m", "crivo-68m", "crivo-150m", "crivo-400m", "crivo-1b"]
+_m = TSC["models"]
+mac("TsCalibReq", f"{TSC['calibration_requests']:,}")
+mac("TsTMin", f"{min(_m[k]['T'] for k in _cr):.2f}"); mac("TsTMax", f"{max(_m[k]['T'] for k in _cr):.2f}")
+mac("TsBrierBeforeMin", f"{min(_m[k]['test_brier_before'] for k in _cr):.3f}")
+mac("TsBrierBeforeMax", f"{max(_m[k]['test_brier_before'] for k in _cr):.3f}")
+mac("TsBrierAfterMin", f"{min(_m[k]['test_brier_after'] for k in _cr):.3f}")
+mac("TsBrierAfterMax", f"{max(_m[k]['test_brier_after'] for k in _cr):.3f}")
+mac("TsBrierUniform", f"{TSC['uniform']['brier']:.3f}")
+mac("TsEceBeforeMin", f"{min(_m[k]['test_ece_before'] for k in _cr):.3f}")
+mac("TsEceBeforeMax", f"{max(_m[k]['test_ece_before'] for k in _cr):.3f}")
+mac("TsEceAfterMin", f"{min(_m[k]['test_ece_after'] for k in _cr):.3f}")
+mac("TsEceAfterMax", f"{max(_m[k]['test_ece_after'] for k in _cr):.3f}")
+mac("TsPTBrierMin", f"{min(_m[k]['per_task_brier_after'] for k in _cr):.3f}")
+mac("TsPTBrierMax", f"{max(_m[k]['per_task_brier_after'] for k in _cr):.3f}")
+mac("TsPTEceMin", f"{min(_m[k]['per_task_ece_after'] for k in _cr):.3f}")
+mac("TsPTEceMax", f"{max(_m[k]['per_task_ece_after'] for k in _cr):.3f}")
+mac("TsPTCalibN", f"{_m['crivo-17m']['calib_requests_per_task_median']:.0f}")
+
+# revision 1 (R4.10, R2.7): GPU latency by number of options and state length (e6/latency_strata.py)
+LST = json.load(open(EXP / "e6/latency_strata.json"))
+def _r(b, grp="by_options"):
+    v = LST[grp][b]
+    return v["per-option"]["mean"] / v["joint"]["mean"]
+mac("LatNSmall", LST["by_options"]["1-16"]["joint"]["n"] if "1-16" in LST["by_options"] else
+    LST["by_options"]["1-4"]["joint"]["n"] + LST["by_options"]["5-16"]["joint"]["n"])
+mac("LatRatioSmall", f"{max(_r('1-4'), _r('5-16')):.1f}")
+mac("LatRatioMid", f"{_r('17-64'):.0f}")
+mac("LatRatioMany", f"{_r('65-inf'):.0f}")
+mac("LatRatioLongState", f"{_r('8001-inf', 'by_state_chars'):.0f}")
+mac("LatPNineFivePerOptMid", f"{LST['by_options']['17-64']['per-option']['p95']:.0f}")
+mac("LatPNineFiveJointMid", f"{LST['by_options']['17-64']['joint']['p95']:.0f}")
+
+# revision 1 (R2.4): training mix of the v2 family by block and stage (exp/audit_raw/src_counts.json)
+_SRC = json.load(open(EXP / "audit_raw/src_counts.json"))
+_BLK = [("bekko", "Bekko System One data (subsets capped at 1,200 rows)"),
+        ("t3", "tasksource families"),
+        ("t2", "rows of other blocks rewritten into other request layouts (opaque labels, none-of-the-above added or removed)"),
+        ("src400", "sibling sources of the suite's skills, rewritten"),
+        ("gen400", "code-generated decision families with exact labels"),
+        ("proc", "procedural typed decisions"),
+        ("pub", "train splits of the public suite's source datasets (capped at 5,000 rows per source)"),
+        ("extra", "further train sources of suite skills (CLadder, function calling, SentFin) and smart-home cases built from the suite's templates"),
+        ("apibank_syn", "synthetic tool-use dialogues built from public function-calling data"),
+        ("t1", "Project Gutenberg text items")]
+_cnt = {}
+for st in (1, 2, 3):
+    c = defaultdict(int)
+    for k, n in _SRC[f"mix400_s{st}.train.jsonl.gz"].items():
+        c[k.split("/")[0]] += n
+    _cnt[st] = c
+lines = ["\\begin{tabular}{@{}p{0.52\\columnwidth}rrr@{}}", "\\toprule", "Block & Stage 1 & Stage 2 & Stage 3 \\\\", "\\midrule"]
+for key, desc in _BLK:
+    lines.append(f"{desc} & " + " & ".join(thou(_cnt[st][key]) if _cnt[st][key] else "--" for st in (1, 2, 3)) + " \\\\")
+_known = {k for k, _ in _BLK}
+assert all(set(_cnt[st]) <= _known for st in (1, 2, 3)), {st: set(_cnt[st]) - _known for st in (1, 2, 3)}
+lines += ["\\midrule", "Total & " + " & ".join(thou(sum(_cnt[st].values())) for st in (1, 2, 3)) + " \\\\",
+          "\\bottomrule", "\\end{tabular}"]
+write("tab_mix.tex", "\n".join(lines) + "\n")
+
+# revision 1 (R4.10, R5.6): paired CPU latency on 1,000 requests with bootstrap intervals (e6/cpu_r1_stats.py)
+CR1 = json.load(open(EXP / "results_cpu/e6cpu_r1/stats.json"))
+mac("CpuROneN", f"{CR1['requests']:,}")
+mac("CpuROneCpu", CR1["cpu"].replace(" 64-Core Processor", ""))
+for k, lab in (("ratio_median", "Median"), ("ratio_mean", "Mean"), ("ratio_p95", "PNineFive")):
+    _f = ".2f" if CR1[k] < 10 else ".1f"   # the median ratio is near 2: two decimals, so its interval is not collapsed
+    mac(f"CpuROneRatio{lab}", f"{CR1[k]:{_f}}")
+    mac(f"CpuROneRatio{lab}ci", f"[{CR1[k + '_ci'][0]:{_f}}, {CR1[k + '_ci'][1]:{_f}}]")
+mac("CpuROneJointMedian", f"{CR1['joint']['median_ms']:.0f}")
+mac("CpuROnePerMedian", f"{CR1['per_option']['median_ms']:.0f}")
+mac("CpuROneJointMean", f"{CR1['joint']['mean_ms']:.0f}")
+mac("CpuROnePerMean", f"{CR1['per_option']['mean_ms']:,.0f}")
+
 txt = "".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in MACROS.items())
 write("stats.tex", txt)
 print(len(MACROS), "macros")

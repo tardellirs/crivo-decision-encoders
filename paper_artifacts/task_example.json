@@ -33,7 +33,7 @@
  "note": "invented request; answers are each model's real output",
  "runs": {
   "Crivo-17M": {
-   "weights": "tardellirs/crivo-17m",
+   "weights": "runs/crivo17m-final",
    "sha256": "f7fa05c95a905b140bdba722ba69297c48b8ed09737271dd950921ecea783346",
    "device": "cpu",
    "threads": 4,
@@ -67,7 +67,7 @@
    }
   },
   "Crivo-150M": {
-   "weights": "tardellirs/crivo-150m",
+   "weights": "runs/crivo150mv2-final",
    "sha256": "9022e370bb7ddf91297a64c0b538540acdd5c09dee5848ea854bb177577daab8",
    "device": "cpu",
    "threads": 4,
